@@ -1,0 +1,83 @@
+[
+    {
+        "file": "game:itemtypes/food/cheese.json",
+        "op": "replace",
+        "path": "/class",
+        "side": "server",
+        "value": "DAR.Sliceable",
+        "dependsOn": [ { "modid": "aculinaryartillery", "invert": true } ]
+    },
+    {
+        "file": "game:blocktypes/food/cheese.json",
+        "op": "replace",
+        "path": "/class",
+        "side": "server",
+        "value": "DAR.BlockSliceable",
+        "dependsOn": [ { "modid": "aculinaryartillery", "invert": true } ]
+    },
+    {
+        "file": "game:blocktypes/food/cheese.json",
+        "op": "replace",
+        "path": "/entityClass",
+        "side": "server",
+        "value": "DAR.Sliceable",
+        "dependsOn": [ { "modid": "aculinaryartillery", "invert": true } ]
+    },
+    {
+        "file": "game:itemtypes/food/cheese.json",
+        "op": "addmerge",
+        "path": "/attributes",
+        "side": "server",
+        "value": {
+            "placeBlock": "cheese",
+            "shearsToByType": {
+                "*-waxedcheddar-*": "cheese-cheddar-4slice"
+            }
+        },
+        "dependsOn": [ { "modid": "aculinaryartillery", "invert": true } ]
+    },
+    {
+        "file": "game:itemtypes/food/rawcheese.json",
+        "op": "replace",
+        "path": "/class",
+        "side": "server",
+        "value": "DAR.Sliceable",
+        "dependsOn": [ { "modid": "aculinaryartillery", "invert": true } ]
+    },
+    {
+        "file": "game:itemtypes/food/rawcheese.json",
+        "op": "addmerge",
+        "path": "/attributes",
+        "side": "server",
+        "value": {
+            "placeBlock": "cheese",
+            "isSliceable": false,
+            "blueCheeseOutput": "cheese-blue-4slice"
+        },
+        "dependsOn": [ { "modid": "aculinaryartillery", "invert": true } ]
+    },
+    {
+        "file": "game:blocktypes/cloth/curdbundle.json",
+        "op": "replace",
+        "path": "/class",
+        "value": "DAR.BlockExpandedCheeseCurdsBundle",
+        "dependsOn": [ { "modid": "aculinaryartillery", "invert": true } ]
+    },
+    {
+        "file": "game:blocktypes/cloth/curdbundle.json",
+        "op": "replace",
+        "path": "/entityClass",
+        "value": "DAR.ExpandedCheeseCurdsBundle",
+        "dependsOn": [ { "modid": "aculinaryartillery", "invert": true } ]
+    },
+    {
+        "file": "game:blocktypes/cloth/curdbundle.json",
+        "op": "addmerge",
+        "path": "/attributes",
+        "side": "server",
+        "value": {
+            "saltStack": { "type": "item", "code": "game:salt", "quantity": 5 }
+        },
+        "dependsOn": [ { "modid": "aculinaryartillery", "invert": true } ]
+    }
+]

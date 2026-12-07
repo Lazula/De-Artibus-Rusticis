@@ -1,6 +1,6 @@
 {
 	code: "herbrawcheese",
-	class: "DAR.ExpandedCheese",
+	class: "DAR.Sliceable",
 	maxstacksize: 4,
 	attributes: {
 		onDisplayTransform: {
