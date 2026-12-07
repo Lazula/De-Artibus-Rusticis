@@ -44,8 +44,7 @@ public class DeArtibusRusticisRecipeNames : VanillaCookingRecipeNames
                 {
                     List<string> ExtraIngredientNames = [];
                     CookingRecipeIngredient? ingred = null;
-                    int typesOfGreen = quantitiesByStack.Count(val => recipe.GetIngrendientFor(val.Key)?.Code == "poachedlettuce");
-                    int max = 0;
+                    int max = quantitiesByStack.Sum(val => recipe.GetIngrendientFor(val.Key)?.Code == "poachedlettuce" ? val.Value : 0);
 
                     foreach ((ItemStack stack, int quantity) in quantitiesByStack)
                     {
