@@ -1,0 +1,16 @@
+[
+    {
+        "file": "itemtypes/liquid/herbcottagecheeseportion",
+        "op": "replace",
+        "path": "/class",
+        "value": "BlockExpandedCheeseCurdsBundle",
+        "dependsOn": [ { "modid": "aculinaryartillery" } ]
+    },
+    {
+        "file": "itemtypes/liquid/herbcottagecheeseportion",
+        "op": "replace",
+        "path": "/entityClass",
+        "value": "ExpandedCheeseCurdsBundle",
+        "dependsOn": [ { "modid": "aculinaryartillery" } ]
+    }
+]
