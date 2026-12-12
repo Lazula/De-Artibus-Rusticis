@@ -12,7 +12,8 @@ namespace DeArtibusRusticis;
 
 public class SeasoningProperties
 {
-    public string Sound = "sounds/block/plant";
+    public string? Sound;
+    public string Verb = "deartibusrusticis:meal-seasoningtext-seasonedwith";
 
     public bool IsLiquid = false;
     public int PortionSize = 1;
@@ -33,7 +34,7 @@ public class SeasoningProperties
     /// <summary>
     /// Nutrition properties that override nutritionPropertiesWhenInMeal.
     /// </summary>
-    public FoodNutritionProperties? nutritionProperties;
+    public FoodNutritionProperties? NutritionProperties;
 
     public bool CanUseOnRecipe(string? code)
     {
@@ -263,12 +264,12 @@ public static class BlockMealPatch
                     return false;
                 }
 
-                heldSlot.TakeOut(totalSeasoning);
-
                 // Preserve the perish timer
                 ItemStack stackForAttr = heldStack.Clone();
                 stackForAttr.StackSize = seasoningProps.PortionSize;
                 mealStack.Attributes.SetItemstack("seasoning", stackForAttr);
+
+                heldSlot.TakeOut(totalSeasoning);
             }
 
             be.Api.World.PlaySoundFor(seasoningProps.Sound, byPlayer);
@@ -306,7 +307,7 @@ public static class BlockMealPatch
         if (seasoningStack?.ItemAttributes["seasoningProps"]?.AsObject<SeasoningProperties>() is not SeasoningProperties seasoningProps) return;
         if (!seasoningProps.CanUseOnRecipe(mealStack.Attributes.GetString("recipeCode"))) return;
 
-        FoodNutritionProperties? seasoningNutritionProps = seasoningProps.nutritionProperties;
+        FoodNutritionProperties? seasoningNutritionProps = seasoningProps.NutritionProperties;
         seasoningNutritionProps ??= BlockMeal.GetIngredientStackNutritionProperties(world, seasoningStack, forEntity);
         if (seasoningNutritionProps == null) return;
 
@@ -336,10 +337,11 @@ public static class BlockMealPatch
     [HarmonyPatch(nameof(BlockMeal.GetHeldItemInfo))]
     public static void AddInfoSeasonedText(ItemSlot inSlot, StringBuilder dsc, IWorldAccessor world, bool withDebugInfo)
     {
-        if (inSlot.Itemstack?.Attributes.GetItemstack("seasoning") is ItemStack seasoning)
+        if (inSlot.Itemstack?.Attributes.GetItemstack("seasoning") is ItemStack seasoning
+            && seasoning.ItemAttributes["seasoningProps"]?.AsObject<SeasoningProperties>() is SeasoningProperties seasoningProps)
         {
             seasoning.ResolveBlockOrItem(world);
-            dsc.AppendLine(Lang.Get("deartibusrusticis:meal-seasoned", SeasoningUtil.LangStringForStack(seasoning).ToLowerInvariant()));
+            dsc.AppendLine(Lang.Get("deartibusrusticis:meal-seasoned", Lang.Get(seasoningProps.Verb, SeasoningUtil.LangStringForStack(seasoning).ToLowerInvariant())));
         }
     }
 }
@@ -414,12 +416,12 @@ public static class BlockCookedContainerBasePatch
                     return false;
                 }
 
-                heldSlot.TakeOut(totalSeasoning);
-
                 // Preserve the perish timer
                 ItemStack stackForAttr = heldStack.Clone();
                 stackForAttr.StackSize = seasoningProps.PortionSize;
                 potStack.Attributes.SetItemstack("seasoning", stackForAttr);
+
+                heldSlot.TakeOut(totalSeasoning);
             }
 
 
@@ -629,17 +631,18 @@ public static class BlockCookedContainerPatch
     [HarmonyPatch(nameof(BlockCookedContainer.GetHeldItemInfo))]
     public static void AddInfoSeasonedText(ItemSlot inSlot, StringBuilder dsc, IWorldAccessor world, bool withDebugInfo)
     {
-        if (inSlot.Itemstack?.Attributes.GetItemstack("seasoning") is ItemStack seasoning)
+        if (inSlot.Itemstack?.Attributes.GetItemstack("seasoning") is ItemStack seasoning
+            && seasoning.ItemAttributes["seasoningProps"]?.AsObject<SeasoningProperties>() is SeasoningProperties seasoningProps)
         {
             seasoning.ResolveBlockOrItem(world);
-            dsc.AppendLine(Lang.Get("deartibusrusticis:meal-seasoned", SeasoningUtil.LangStringForStack(seasoning).ToLowerInvariant()));
+            dsc.AppendLine(Lang.Get("deartibusrusticis:meal-seasoned", Lang.Get(seasoningProps.Verb, SeasoningUtil.LangStringForStack(seasoning).ToLowerInvariant())));
         }
     }
 }
 
 [HarmonyPatchCategory("seasoning")]
 [HarmonyPatch(typeof(BlockFirepit))]
-public static class BlockFirepitPatch
+public static class BlockFirepitSeasoningPatch
 {
     [HarmonyPrefix]
     [HarmonyPatch(nameof(BlockFirepit.OnBlockInteractStart))]
@@ -705,12 +708,12 @@ public static class BlockFirepitPatch
                     return false;
                 }
 
-                heldSlot.TakeOut(totalSeasoning);
-
                 // Preserve the perish timer
                 ItemStack stackForAttr = heldSlot.Itemstack.Clone();
                 stackForAttr.StackSize = seasoningProps.PortionSize;
                 potSlot.Itemstack.Attributes.SetItemstack("seasoning", stackForAttr);
+
+                heldSlot.TakeOut(totalSeasoning);
             }
 
             world.PlaySoundAt(seasoningProps.Sound, byPlayer);
