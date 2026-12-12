@@ -42,26 +42,49 @@ public class DeArtibusRusticisRecipeNames : VanillaCookingRecipeNames
                 }
             case "poachmeal":
                 {
+                    List<string> MainIngredientNames = [];
                     List<string> ExtraIngredientNames = [];
-                    CookingRecipeIngredient? ingred = null;
-                    int max = quantitiesByStack.Sum(val => recipe.GetIngrendientFor(val.Key)?.Code == "poachedlettuce" ? val.Value : 0);
+                    int typesOfGreen = quantitiesByStack.Count(val => recipe.GetIngrendientFor(val.Key)?.Code == "poachedlettuce");
+
+                    int max = 0;
 
                     foreach ((ItemStack stack, int quantity) in quantitiesByStack)
                     {
                         string itemName;
 
-                        ingred = recipe.GetIngrendientFor(stack);
+                        if (recipe.GetIngrendientFor(stack) is not CookingRecipeIngredient ingred) continue;
 
-                        if (ingred?.Code is "poachedlettuce" or "alcohol") continue;
+                        if (ingred.Code == "alcohol") continue;
+
+                        if (ingred.Code == "poachedlettuce")
+                        {
+                            if (typesOfGreen < 3)
+                            {
+                                if (MainIngredientNames.Count < 2)
+                                {
+                                    itemName = getMainIngredientName(stack, recipeCode, MainIngredientNames.Count > 0);
+                                    if (!MainIngredientNames.Contains(itemName)) MainIngredientNames.Add(itemName);
+                                }
+                            }
+                            else
+                            {
+                                itemName = ingredientName(stack);
+                                if (!MainIngredientNames.Contains(itemName)) MainIngredientNames.Add(itemName);
+                            }
+
+                            max += quantity;
+                            continue;
+                        }
 
                         itemName = ingredientName(stack, EnumIngredientNameType.InsturmentalCase);
                         if (!ExtraIngredientNames.Contains(itemName)) ExtraIngredientNames.Add(itemName);
                     }
 
+                    string MainIngredientFormat = $"meal-poachmeal-{MainIngredientNames.Count}-main-format";
                     string ExtraIngredientsFormat = "meal-adds-generic";
 
-                    string MealFormat = getMaxMealFormat("meal", recipeCode, max);
-                    MealFormat = Lang.Get(MealFormat, getMealAddsString(ExtraIngredientsFormat, ExtraIngredientNames));
+                    string MealFormat = getMaxMealFormat("meal", recipeCode, typesOfGreen);
+                    MealFormat = Lang.Get(MealFormat, getMainIngredientsString(MainIngredientNames, MainIngredientFormat), getMealAddsString(ExtraIngredientsFormat, ExtraIngredientNames));
 
                     return MealFormat.Trim().UcFirst();
                 }
