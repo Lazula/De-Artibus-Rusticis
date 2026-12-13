@@ -171,7 +171,7 @@ public static class CollectibleObjectPatch
                 op.SinkSlot.Itemstack?.Attributes.SetItemstack("seasoning", stackForAttr);
             }
 
-            op.World.PlaySoundFor(seasoningProps.Sound, op.ActingPlayer);
+            if (seasoningProps.Sound != null) op.World.PlaySoundFor(seasoningProps.Sound, op.ActingPlayer);
 
             ItemStack seasoningStackForAudit = sinkStack.Attributes.GetItemstack("seasoning");
             seasoningStackForAudit.ResolveBlockOrItem(op.World);
@@ -272,7 +272,7 @@ public static class BlockMealPatch
                 heldSlot.TakeOut(totalSeasoning);
             }
 
-            be.Api.World.PlaySoundFor(seasoningProps.Sound, byPlayer);
+            if (seasoningProps.Sound != null) be.Api.World.PlaySoundFor(seasoningProps.Sound, byPlayer);
 
             ItemStack seasoningStackForAudit = mealStack.Attributes.GetItemstack("seasoning");
             seasoningStackForAudit.ResolveBlockOrItem(be.Api.World);
@@ -425,7 +425,7 @@ public static class BlockCookedContainerBasePatch
             }
 
 
-            be.Api.World.PlaySoundFor(seasoningProps.Sound, byPlayer);
+            if (seasoningProps.Sound != null) be.Api.World.PlaySoundFor(seasoningProps.Sound, byPlayer);
 
             ItemStack seasoningStackForAudit = potStack.Attributes.GetItemstack("seasoning");
             seasoningStackForAudit.ResolveBlockOrItem(be.Api.World);
@@ -543,7 +543,7 @@ public static class BlockCookedContainerBasePatch
                 op.SinkSlot.Itemstack?.Attributes.SetItemstack("seasoning", stackForAttr);
             }
 
-            op.World.PlaySoundFor(seasoningProps.Sound, op.ActingPlayer);
+            if (seasoningProps.Sound != null) op.World.PlaySoundFor(seasoningProps.Sound, op.ActingPlayer);
 
             ItemStack? seasoningStackForAudit = op.SinkSlot.Itemstack?.Attributes.GetItemstack("seasoning");
             seasoningStackForAudit?.ResolveBlockOrItem(op.World);
