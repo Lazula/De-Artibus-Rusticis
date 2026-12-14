@@ -1,11 +1,14 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Runtime.CompilerServices;
 using System.Text;
 using HarmonyLib;
 using Vintagestory.API.Client;
 using Vintagestory.API.Common;
 using Vintagestory.API.Config;
+using Vintagestory.API.MathTools;
+using Vintagestory.API.Util;
 using Vintagestory.GameContent;
 
 namespace DeArtibusRusticis;
@@ -43,11 +46,28 @@ public class SeasoningProperties
 
         return RecipeCodeBlacklist ? !RecipeCodes.Contains(code) : RecipeCodes.Contains(code);
     }
+
+    /// <summary>
+    /// Default shape to use if not defined in ShapeLocByRecipeCode.
+    /// </summary>
+    public string? ShapeLoc = null;
+
+    public Dictionary<string, string>? ShapeLocByRecipeCode = null;
+
+    public string? GetShapeLocForMeal(string? mealName)
+    {
+        if (mealName != null && ShapeLocByRecipeCode?.TryGetValue(mealName, out string? loc) == true)
+        {
+            return loc;
+        }
+
+        return ShapeLoc;
+    }
 }
 
 public class SeasoningUtil
 {
-    public static string LangStringForStack(ItemStack stack)
+    public static string LangKeyForStack(ItemStack stack)
     {
         return Lang.Get($"{stack.Collectible.Code.Domain}:{(stack.Class == EnumItemClass.Block ? "block" : "item")}-{stack.Collectible.Code.Path}");
     }
@@ -67,7 +87,7 @@ public class SeasoningUtil
 // we just match on the class instead.
 [HarmonyPatchCategory("seasoning")]
 [HarmonyPatch(typeof(CollectibleObject))]
-public static class CollectibleObjectPatch
+public static class CollectibleObjectSeasoningPatch
 {
     [HarmonyPrefix]
     [HarmonyPatch(nameof(CollectibleObject.GetMergableQuantity))]
@@ -122,7 +142,7 @@ public static class CollectibleObjectPatch
                     "seasoningwrongrecipe",
                     Lang.Get("deartibusrusticis:seasoning-wrong-recipe",
                         Lang.Get($"mealrecipe-name-{sinkStack.Attributes.GetString("recipeCode")}").ToLowerInvariant(),
-                        SeasoningUtil.LangStringForStack(seasoningStack).ToLowerInvariant()
+                        SeasoningUtil.LangKeyForStack(seasoningStack).ToLowerInvariant()
                     )
                 );
                 return false;
@@ -194,7 +214,7 @@ public static class CollectibleObjectPatch
 
 [HarmonyPatchCategory("seasoning")]
 [HarmonyPatch(typeof(BlockMeal))]
-public static class BlockMealPatch
+public static class BlockMealSeasoningPatch
 {
     [HarmonyPrefix]
     [HarmonyPatch(nameof(BlockCookedContainerBase.OnContainedInteractStart))]
@@ -222,7 +242,7 @@ public static class BlockMealPatch
                     "seasoningwrongrecipe",
                     Lang.Get("deartibusrusticis:seasoning-wrong-recipe",
                         Lang.Get($"mealrecipe-name-{mealStack.Attributes.GetString("recipeCode")}").ToLowerInvariant(),
-                        SeasoningUtil.LangStringForStack(heldStack).ToLowerInvariant()
+                        SeasoningUtil.LangKeyForStack(heldStack).ToLowerInvariant()
                     )
                 );
                 __result = true;
@@ -338,17 +358,131 @@ public static class BlockMealPatch
     public static void AddInfoSeasonedText(ItemSlot inSlot, StringBuilder dsc, IWorldAccessor world, bool withDebugInfo)
     {
         if (inSlot.Itemstack?.Attributes.GetItemstack("seasoning") is ItemStack seasoning
+            && seasoning.ResolveBlockOrItem(world)
             && seasoning.ItemAttributes["seasoningProps"]?.AsObject<SeasoningProperties>() is SeasoningProperties seasoningProps)
         {
             seasoning.ResolveBlockOrItem(world);
-            dsc.AppendLine(Lang.Get("deartibusrusticis:meal-seasoned", Lang.Get(seasoningProps.Verb, SeasoningUtil.LangStringForStack(seasoning).ToLowerInvariant())));
+            dsc.AppendLine(Lang.Get("deartibusrusticis:meal-seasoned", Lang.Get(seasoningProps.Verb, SeasoningUtil.LangKeyForStack(seasoning).ToLowerInvariant())));
         }
+    }
+
+    public static int GetMealHashCodeWithSeasoning(ICoreClientAPI capi, ItemStack stack, Block block, ItemStack?[] contentStacks, Vec3f? translate = null, string? extraKey = null)
+    {
+        string shapestring = block.Shape.ToString() + block.Code.ToShortString();
+        if (translate != null) shapestring += translate.X + "/" + translate.Y + "/" + translate.Z;
+
+        string contentstring = "";
+        for (int i = 0; i < contentStacks.Length; i++)
+        {
+            if (contentStacks[i] == null) continue;
+
+            if (contentStacks[i]!.Collectible.Code.Path == "rot")
+            {
+                return (shapestring + "rotten").GetHashCode();
+            }
+
+            contentstring += contentStacks[i]!.Collectible.Code.ToShortString();
+        }
+
+        string seasoningKey = "";
+        if (stack.Attributes?.GetItemstack("seasoning") is ItemStack seasoning
+            && seasoning.ResolveBlockOrItem(capi.World)
+            && seasoning.ItemAttributes?["seasoningProps"]?.AsObject<SeasoningProperties>() is SeasoningProperties seasoningProps
+            && seasoningProps.GetShapeLocForMeal(stack.Attributes?.GetString("recipeCode")) is string shapeLoc)
+        {
+            seasoningKey = "-" + shapeLoc;
+        }
+
+        return (shapestring + contentstring + extraKey + seasoningKey).GetHashCode();
+    }
+
+    [HarmonyPrefix]
+    [HarmonyPatch(nameof(BlockMeal.OnBeforeRender))]
+    public static bool AddSeasoningShapeOnBeforeRender(BlockMeal __instance, ICoreClientAPI capi, ItemStack itemstack, EnumItemRenderTarget target, ref ItemRenderInfo renderinfo)
+    {
+        if (itemstack.Attributes?.GetItemstack("seasoning") is not ItemStack seasoning
+            || !seasoning.ResolveBlockOrItem(capi.World)
+            || seasoning.ItemAttributes?["seasoningProps"]?.AsObject<SeasoningProperties>() is not SeasoningProperties seasoningProps
+            || seasoningProps.GetShapeLocForMeal(itemstack.Attributes?.GetString("recipeCode")) is not string shapeLoc
+            || Shape.TryGet(capi, new AssetLocation(shapeLoc).CopyWithPathPrefixAndAppendixOnce("shapes/", ".json")) is not Shape shape)
+        {
+            return true;
+        }
+
+        ItemStack?[]? contentStacks = __instance.GetNonEmptyContents(capi.World, itemstack);
+        if (contentStacks == null) return true;
+
+        int mealhashcode = GetMealHashCodeWithSeasoning(capi, itemstack, __instance, contentStacks);
+        Dictionary<int, MultiTextureMeshRef> meshrefs = ObjectCacheUtil.GetOrCreate<Dictionary<int, MultiTextureMeshRef>>(capi, "seasoned-meal-meshref", () => []);
+
+        if (!meshrefs.TryGetValue(mealhashcode, out MultiTextureMeshRef? mealMeshRef))
+        {
+            MeshData? seasoningMesh = __instance.GenMesh(new DummySlot(itemstack), capi.BlockTextureAtlas, null);
+            meshrefs[mealhashcode] = mealMeshRef = capi.Render.UploadMultiTextureMesh(seasoningMesh);
+        }
+
+        renderinfo.ModelRef = mealMeshRef;
+        return false;
+    }
+
+    [HarmonyPostfix]
+    [HarmonyPatch(nameof(BlockMeal.GenMesh))]
+    public static void AddSeasoningShapeGenMesh(ref MeshData? __result, ref ICoreAPI ___api, ItemSlot slot, ITextureAtlasAPI targetAtlas, BlockPos? forBlockPos)
+    {
+        if (___api is not ICoreClientAPI capi
+            || __result == null
+            || slot.Itemstack?.Attributes?.GetItemstack("seasoning") is not ItemStack seasoning
+            || !seasoning.ResolveBlockOrItem(___api.World)
+            || seasoning.ItemAttributes?["seasoningProps"]?.AsObject<SeasoningProperties>() is not SeasoningProperties seasoningProps
+            || seasoningProps.GetShapeLocForMeal(slot.Itemstack.Attributes?.GetString("recipeCode") ?? "") is not string shapeLoc
+            || Shape.TryGet(capi, new AssetLocation(shapeLoc).CopyWithPathPrefixAndAppendixOnce("shapes/", ".json")) is not Shape shape)
+        {
+            return;
+        }
+
+
+        Dictionary<string, CompositeTexture> stackTextures = [];
+        if (slot.Itemstack.Collectible.ItemClass == EnumItemClass.Block)
+        {
+            stackTextures.AddRange(slot.Itemstack.Block.Textures);
+        }
+        else
+        {
+            stackTextures.AddRange(slot.Itemstack.Item.Textures);
+        }
+
+        Dictionary<string, AssetLocation> stackTextureLocs = [];
+        foreach ((string name, CompositeTexture texture) in stackTextures)
+        {
+            stackTextureLocs[name] = texture.Base;
+        }
+
+        shape.Textures.AddRange(stackTextureLocs);
+
+        capi.Tesselator.TesselateShape(seasoning.Collectible.Code + "-seasoning", shape, out MeshData? seasoningMesh, new ShapeTextureSource(capi, shape, "seasoningprops0shape"));
+
+        if (seasoningMesh != null) __result.AddMeshData(seasoningMesh);
+    }
+
+    [HarmonyPostfix]
+    [HarmonyPatch(nameof(BlockMeal.GetMeshCacheKey))]
+    public static void AddSeasoningCacheKey(ref string __result, ref ICoreAPI ___api, ItemSlot slot)
+    {
+        if (slot.Itemstack?.Attributes?.GetItemstack("seasoning") is not ItemStack seasoning
+            || !seasoning.ResolveBlockOrItem(___api.World)
+            || seasoning.ItemAttributes?["seasoningProps"]?.AsObject<SeasoningProperties>() is not SeasoningProperties seasoningProps
+            || seasoningProps.GetShapeLocForMeal(slot.Itemstack.Attributes?.GetString("recipeCode") ?? "") == null)
+        {
+            return;
+        }
+
+        __result += "-seasoning-shape-" + seasoning.Collectible.Code;
     }
 }
 
 [HarmonyPatchCategory("seasoning")]
 [HarmonyPatch(typeof(BlockCookedContainerBase))]
-public static class BlockCookedContainerBasePatch
+public static class BlockCookedContainerBaseSeasoningPatch
 {
     [HarmonyPrefix]
     [HarmonyPatch(nameof(BlockCookedContainerBase.OnContainedInteractStart))]
@@ -375,7 +509,7 @@ public static class BlockCookedContainerBasePatch
                     "seasoningwrongrecipe",
                     Lang.Get("deartibusrusticis:seasoning-wrong-recipe",
                         Lang.Get($"mealrecipe-name-{potStack.Attributes.GetString("recipeCode")}").ToLowerInvariant(),
-                        SeasoningUtil.LangStringForStack(heldStack).ToLowerInvariant()
+                        SeasoningUtil.LangKeyForStack(heldStack).ToLowerInvariant()
                     )
                 );
                 return false;
@@ -427,14 +561,14 @@ public static class BlockCookedContainerBasePatch
 
             if (seasoningProps.Sound != null) be.Api.World.PlaySoundFor(seasoningProps.Sound, byPlayer);
 
-            ItemStack seasoningStackForAudit = potStack.Attributes.GetItemstack("seasoning");
-            seasoningStackForAudit.ResolveBlockOrItem(be.Api.World);
+            ItemStack? seasoningStackForAudit = potStack.Attributes.GetItemstack("seasoning");
+            seasoningStackForAudit?.ResolveBlockOrItem(be.Api.World);
 
             byPlayer.Entity.World.Logger.Audit(
                 "{0} added {1}x{2} seasoning to cooked container with {3} meals with recipe {4} at {5}",
                 byPlayer.PlayerName,
                 totalSeasoning,
-                seasoningStackForAudit.Collectible.Code,
+                seasoningStackForAudit?.Collectible.Code,
                 servings,
                 potStack.Attributes["recipeCode"],
                 blockSel.Position
@@ -625,18 +759,130 @@ public static class BlockCookedContainerBasePatch
 
 [HarmonyPatchCategory("seasoning")]
 [HarmonyPatch(typeof(BlockCookedContainer))]
-public static class BlockCookedContainerPatch
+public static class BlockCookedContainerSeasoningPatch
 {
     [HarmonyPostfix]
     [HarmonyPatch(nameof(BlockCookedContainer.GetHeldItemInfo))]
     public static void AddInfoSeasonedText(ItemSlot inSlot, StringBuilder dsc, IWorldAccessor world, bool withDebugInfo)
     {
         if (inSlot.Itemstack?.Attributes.GetItemstack("seasoning") is ItemStack seasoning
+            && seasoning.ResolveBlockOrItem(world)
             && seasoning.ItemAttributes["seasoningProps"]?.AsObject<SeasoningProperties>() is SeasoningProperties seasoningProps)
         {
             seasoning.ResolveBlockOrItem(world);
-            dsc.AppendLine(Lang.Get("deartibusrusticis:meal-seasoned", Lang.Get(seasoningProps.Verb, SeasoningUtil.LangStringForStack(seasoning).ToLowerInvariant())));
+            dsc.AppendLine(Lang.Get("deartibusrusticis:meal-seasoned", Lang.Get(seasoningProps.Verb, SeasoningUtil.LangKeyForStack(seasoning).ToLowerInvariant())));
         }
+    }
+
+    [HarmonyPrefix]
+    [HarmonyPatch(nameof(BlockCookedContainer.OnBeforeRender))]
+    public static bool AddSeasoningShapeOnBeforeRender(BlockCookedContainer __instance, ref float ___yoff, ICoreClientAPI capi, ItemStack itemstack, EnumItemRenderTarget target, ref ItemRenderInfo renderinfo)
+    {
+        if (itemstack.Attributes?.GetItemstack("seasoning") is not ItemStack seasoning
+            || !seasoning.ResolveBlockOrItem(capi.World)
+            || seasoning.ItemAttributes?["seasoningProps"]?.AsObject<SeasoningProperties>() is not SeasoningProperties seasoningProps
+            || seasoningProps.GetShapeLocForMeal(itemstack.Attributes?.GetString("recipeCode")) is not string shapeLoc
+            || Shape.TryGet(capi, new AssetLocation(shapeLoc).CopyWithPathPrefixAndAppendixOnce("shapes/", ".json")) is not Shape shape)
+        {
+            return true;
+        }
+
+        ItemStack?[]? contentStacks = __instance.GetNonEmptyContents(capi.World, itemstack);
+        if (contentStacks == null) return true;
+
+        int mealhashcode = BlockMealSeasoningPatch.GetMealHashCodeWithSeasoning(capi, itemstack, __instance, contentStacks, new Vec3f(0, ___yoff / 16f, 0));
+        Dictionary<int, MultiTextureMeshRef> meshrefs = ObjectCacheUtil.GetOrCreate<Dictionary<int, MultiTextureMeshRef>>(capi, "seasoned-cookedcontainer-meshref", () => []);
+
+        if (!meshrefs.TryGetValue(mealhashcode, out MultiTextureMeshRef? mealMeshRef))
+        {
+            MeshData? seasoningMesh = __instance.GenMesh(new DummySlot(itemstack), capi.BlockTextureAtlas, null);
+            meshrefs[mealhashcode] = mealMeshRef = capi.Render.UploadMultiTextureMesh(seasoningMesh);
+        }
+
+        renderinfo.ModelRef = mealMeshRef;
+        return false;
+    }
+
+    [HarmonyPostfix]
+    [HarmonyPatch(nameof(BlockCookedContainer.GenMesh))]
+    public static void AddSeasoningShapeGenMesh(ref MeshData? __result, ref ICoreAPI ___api, ref float ___yoff, ItemSlot slot, ITextureAtlasAPI targetAtlas, BlockPos? forBlockPos)
+    {
+        if (___api is not ICoreClientAPI capi
+            || __result == null
+            || slot.Itemstack?.Attributes?.GetItemstack("seasoning") is not ItemStack seasoning
+            || !seasoning.ResolveBlockOrItem(___api.World)
+            || seasoning.ItemAttributes?["seasoningProps"]?.AsObject<SeasoningProperties>() is not SeasoningProperties seasoningProps
+            || seasoningProps.GetShapeLocForMeal(slot.Itemstack.Attributes?.GetString("recipeCode") ?? "") is not string shapeLoc
+            || Shape.TryGet(capi, new AssetLocation(shapeLoc).CopyWithPathPrefixAndAppendixOnce("shapes/", ".json")) is not Shape shape)
+        {
+            return;
+        }
+
+        Dictionary<string, CompositeTexture> stackTextures = [];
+        if (slot.Itemstack.Collectible.ItemClass == EnumItemClass.Block)
+        {
+            stackTextures.AddRange(slot.Itemstack.Block.Textures);
+        }
+        else
+        {
+            stackTextures.AddRange(slot.Itemstack.Item.Textures);
+        }
+
+        Dictionary<string, AssetLocation> stackTextureLocs = [];
+        foreach ((string name, CompositeTexture texture) in stackTextures)
+        {
+            stackTextureLocs[name] = texture.Base;
+        }
+
+        shape.Textures.AddRange(stackTextureLocs);
+
+        capi.Tesselator.TesselateShape(seasoning.Collectible.Code + "-seasoning", shape, out MeshData? seasoningMesh, new ShapeTextureSource(capi, shape, "seasoningprops-texturesource"));
+        seasoningMesh?.Translate(new Vec3f(0, ___yoff / 16f, 0));
+
+        if (seasoningMesh != null) __result.AddMeshData(seasoningMesh);
+    }
+
+    [HarmonyPostfix]
+    [HarmonyPatch(nameof(BlockCookedContainer.GetMeshCacheKey))]
+    public static void AddSeasoningCacheKey(ref string __result, ref ICoreAPI ___api, ItemSlot slot)
+    {
+        if (slot.Itemstack?.Attributes?.GetItemstack("seasoning") is not ItemStack seasoning
+            || !seasoning.ResolveBlockOrItem(___api.World)
+            || seasoning.ItemAttributes?["seasoningProps"]?.AsObject<SeasoningProperties>() is not SeasoningProperties seasoningProps
+            || seasoningProps.GetShapeLocForMeal(slot.Itemstack.Attributes?.GetString("recipeCode") ?? "") == null)
+        {
+            return;
+        }
+
+        __result += "-seasoning-shape-" + seasoning.Collectible.Code;
+    }
+}
+
+[HarmonyPatchCategory("seasoning")]
+[HarmonyPatch(typeof(PotInFirepitRenderer))]
+public static class PotInFirepitRendererSeasoningPatch
+{
+    [HarmonyPostfix]
+    [HarmonyPatch(MethodType.Constructor, [typeof(ICoreClientAPI), typeof(ItemStack), typeof(BlockPos), typeof(bool)])]
+    public static void SetSeasonedMealMeshRef(ref MultiTextureMeshRef ___potWithFoodRef, ICoreClientAPI capi, ItemStack stack, BlockPos pos, bool isInOutputSlot)
+    {
+        if (!isInOutputSlot) return;
+
+        BlockCookedContainer potBlock = (BlockCookedContainer)capi.World.GetBlock(stack.Collectible.CodeWithVariant("type", "cooked"))!;
+
+        ItemStack?[]? contentStacks = potBlock.GetNonEmptyContents(capi.World, stack);
+        if (contentStacks == null) return;
+
+        int mealhashcode = BlockMealSeasoningPatch.GetMealHashCodeWithSeasoning(capi, stack, potBlock, contentStacks);
+        Dictionary<int, MultiTextureMeshRef> meshrefs = ObjectCacheUtil.GetOrCreate<Dictionary<int, MultiTextureMeshRef>>(capi, "seasoned-potinfirepitrenderer-meshref", () => []);
+
+        if (!meshrefs.TryGetValue(mealhashcode, out MultiTextureMeshRef? mealMeshRef))
+        {
+            MeshData? seasoningMesh = potBlock.GenMesh(new DummySlot(stack), capi.BlockTextureAtlas, null);
+            meshrefs[mealhashcode] = mealMeshRef = capi.Render.UploadMultiTextureMesh(seasoningMesh);
+        }
+
+        ___potWithFoodRef = mealMeshRef;
     }
 }
 
@@ -667,7 +913,7 @@ public static class BlockFirepitSeasoningPatch
                     "seasoningwrongrecipe",
                     Lang.Get("deartibusrusticis:seasoning-wrong-recipe",
                         Lang.Get($"mealrecipe-name-{potSlot.Itemstack.Attributes.GetString("recipeCode")}").ToLowerInvariant(),
-                        SeasoningUtil.LangStringForStack(heldSlot.Itemstack).ToLowerInvariant()
+                        SeasoningUtil.LangKeyForStack(heldSlot.Itemstack).ToLowerInvariant()
                     )
                 );
                 return false;
@@ -716,7 +962,7 @@ public static class BlockFirepitSeasoningPatch
                 heldSlot.TakeOut(totalSeasoning);
             }
 
-            world.PlaySoundAt(seasoningProps.Sound, byPlayer);
+            if (seasoningProps.Sound != null) world.PlaySoundAt(seasoningProps.Sound, byPlayer);
 
             ItemStack? seasoningStackForAudit = bef.outputSlot?.Itemstack?.Attributes.GetItemstack("seasoning");
             seasoningStackForAudit?.ResolveBlockOrItem(world);
