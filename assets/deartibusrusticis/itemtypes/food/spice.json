@@ -12,7 +12,7 @@ code: "spice",
 		]
 	},
 	variantgroups: [
-		{ code: "type", states: ["blackcumin", "bearleek", "cress", "meum", "whitemustard", "eruca", "anise", "chervil"]}
+		{ code: "type", states: ["blackcumin", "bearleek", "cress", "meum", "whitemustard", "eruca", "anise", "chervil", "lovage"]}
 	],
 	shapebytype: {
 		"*-anise": { base: "item/food/spice/spice-normal"},
@@ -22,14 +22,15 @@ code: "spice",
 		"*-cress": { base: "item/food/spice/spice-normal"},
 		"*-eruca": { base: "item/food/spice/spice-normal"},
 		"*-meum": { base: "item/food/spice/spice-normal"},
-		"*-whitemustard": { base: "item/food/spice/spice-normal"}
+		"*-whitemustard": { base: "item/food/spice/spice-normal"},
+		"*-lovage": { base: "item/food/spice/spice-normal"}
 	},
 	texture: { base: "item/food/spice/{type}" },
 	attributes: {
 		shelvable: true,
 		foodTags: ["{type}"],
 		nutritionPropsWhenInMeal: { 
-				satietyByType: { "*": 100 }, 
+				satietyByType: { "*": 60 }, 
 				foodcategoryByType: { "*": "NoNutrition"} 
 			},
 			groundStorageTransform: { translation: { x: 0, y: -0.2, z: 0 }, scale: 0.6 },
@@ -40,7 +41,16 @@ code: "spice",
 				liquidStack: { type: "item", code: "blackcuminoilportion", stacksize: 1 },
 				pressedStack: { type: "item", code: "presscakemash", stacksize: 1 },
 				returnStack: { type: "item", code: "presscake", stacksize: 5 } }
+			},
+			seasoningProps: {
+			isLiquid: false,
+			portionSize: 1,
+			recipeCodeBlacklist: true,
+			recipeCodes: ["jam"],
+			nutritionPropertiesByType: {
+				"*": { satiety: 60, foodcategory: "NoNutrition" }
 			}
+		}
 	},
 	creativeinventory: { "general": ["*"], "deartibusrusticis": [ "*" ] },
 	storageFlags: 33,

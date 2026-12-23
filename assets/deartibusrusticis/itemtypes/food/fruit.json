@@ -1,0 +1,174 @@
+{
+	code: "fruit",
+	behaviors: [
+		{ name: "GroundStorable", properties: { layout: 'Quadrants', collisionBox: { x1: 0, y1: 0, z1: 0, x2: 1, y2: 0.125, z2: 1 } } }
+	],
+	variantgroups: [
+		{ code: "type", states: ["quince", "fig", "leafygoosefoot"] }
+	],
+	shapebytype: {
+		"*": { base: "deartibusrusticis:item/food/fruit/fruit-{type}" }
+	},
+	attributes: {
+		foodTags: ["{fruit}", "fruit"],
+		shelvable: true,
+		handbook: {
+			groupBy: ["fruit-*"]
+		},
+		nutritionPropsWhenInMeal: {
+			satietyByType:  {
+				"*-quince": 120,
+				"*-fig": 120,
+				"*-leafygoosefoot": 60
+			},
+			foodcategory: "Fruit"
+		},
+		eatHealthEffectDurationSec: 10,
+		eatHealthEffectTicks: 10,
+		inContainerTexture: { base: "deartibusrusticis:block/wood/barrel/{type}" },
+		inPiePropertiesByType: {
+			"*-quince": { texture: "deartibusrusticis:block/food/pie/fill-{type}", partType: 'Filling' },
+			"*-fig": { texture: "deartibusrusticis:block/food/pie/fill-{type}", partType: 'Filling' }
+		},
+		onshelfTransformByType: {
+					"*-quince": { translation: { x: 0, y: -0.25, z: 0 }, scale: 0.5 },
+					"*-fig": { translation: { x: 0, y: -0.25, z: 0 }, scale: 0.5 },
+					"*-leafygoosefoot": { translation: { x: 0, y: -0.1, z: 0 }, scale: 0.8 }
+				},
+		groundStorageTransformByType: {
+			"*-leafygoosefoot": { origin: { x: 0.5, y: 0, z: 0.5 } },
+			"*-quince": { origin: { x: 0.5, y: 0, z: 0.5 }, scale: 0.59 },
+			"*-fig": { origin: { x: 0.5, y: 0, z: 0.5 }, scale: 0.55 }
+		},
+		inTrapTransformByType: {
+			"*": {
+				"small": {
+					translation: { x: 0, y: -0.075, z: -0.03 },
+					rotation: { x: 0, y: -17, z: 0 },
+					scale: 0.6
+				},
+				"large": {
+					translation: { x: -0.33, y: 0.44, z: 0.02 },
+					rotation: { x: 0, y: 31, z: 11 },
+					scale: 0.6
+				}
+			}
+		},
+		inMouthTransformByType: {
+			"*": {
+				translation: { x: -1.3899, y: -1.06, z: -0.98 },
+				rotation: { x: -27, y: 0, z: -90 },
+				scale: 0.56
+			}
+		},
+		juiceablePropertiesByType: {
+				"*-quince": {
+				litresPerItem: 0.3125,
+				liquidStack: { type: "item", code: "deartibusrusticis:juiceportion-quince", stacksize: 1 },
+				pressedStack: { type: "item", code: "deartibusrusticis:pressedmash-quince", stacksize: 1 } 
+				},
+				"*-fig": {
+				litresPerItem: 0.3125,
+				liquidStack: { type: "item", code: "deartibusrusticis:juiceportion-fig", stacksize: 1 },
+				pressedStack: { type: "item", code: "deartibusrusticis:pressedmash-fig", stacksize: 1 }
+				}
+			},
+        displayable: {
+            shelf: {
+                size: { width: 4, height: 4, length: 4 }
+            }
+        }
+	},
+	creativeinventory: { "general": ["*"], "deartibusrusticis": ["*"] },
+	maxstacksize: 64,
+	materialDensity: 600,
+	nutritionPropsByType: {
+		"*-leafygoosefoot": { satiety: 50, foodcategory: "Fruit" },
+		"*": { satiety: 80, foodcategory: "Fruit" }
+	},
+	transitionablePropsByType: {
+		"*-quince": [{
+			type: "Perish",
+			freshHours: { avg: 960 },
+			transitionHours: { avg: 48 },
+			transitionedStack: { type: "item", code: "game:rot" },
+			transitionRatio: 1
+		}],
+		"*-fig": [{
+			type: "Perish",
+			freshHours: { avg: 72 },
+			transitionHours: { avg: 12 },
+			transitionedStack: { type: "item", code: "game:rot" },
+			transitionRatio: 1
+		}],
+		"*-leafygoosefoot": [{
+			type: "Perish",
+			freshHours: { avg: 96 },
+			transitionHours: { avg: 12 },
+			transitionedStack: { type: "item", code: "game:rot" },
+			transitionRatio: 0.25
+		}],
+	},
+	guiTransformByType: {
+		"*-quince": {
+			rotation: { x: 162, y: -175, z: -15 },
+    		origin: { x: 0.55, y: 0.19, z: 0.4 },
+    		scale: 3
+		},
+		"*-fig": {
+			rotation: { x: 156, y: -21, z: 6 },
+    		origin: { x: 0.48, y: 0.15, z: 0.5 },
+    		scale: 4
+		},
+		"*-leafygoosefoot": {
+			rotation: { x: 125, y: 83, z: 3 },
+			origin: { x: 0.5, y: 0.15, z: 0.5 }, 
+			scale: 4
+		}
+	},
+	tpHandTransformByType: {
+		"*-quince": {
+			translation: { x: -1.3899, y: -0.96, z: -0.86 },
+			rotation: { x: -27, y: 0, z: -90 },
+			scale: 0.56
+		},
+		"*-fig": {
+			translation: { x: -2.6, y: -0.9, z: -0.8 },
+    		rotation: { x: 0, y: 9, z: -90 },
+    		origin: { x: 1.4, y: 0, z: 0.5 },
+    		scale: 0.55
+		},
+		"*-leafygoosefoot": {
+			translation: { x: -0.8, y: -0.25, z: -0.45 },
+    		rotation: { x: 174, y: -30, z: -90 },
+    		origin: { x: 0.48, y: 0.15, z: 0.5 },
+    		scale: 0.8
+		}
+	},
+	groundTransformByType: {
+		"*-quince": {
+			translation: { x: 0, y: 0, z: 0 },
+    		rotation: { x: 0, y: 0, z: 0 },
+    		origin: { x: 0.6, y: 0.2, z: 0.41 },
+    		scale: 2.5
+		},
+		"*-fig": {
+			translation: { x: 0, y: 0, z: 0 },
+    		rotation: { x: 2, y: 0, z: 0 },
+    		origin: { x: 0.5, y: 0, z: 0.5 },
+    		scale: 2.49
+		},
+		"*-leafygoosefoot": {
+			translation: { x: 0, y: 0.475, z: 0 },
+    		rotation: { x: 0, y: 0, z: 0 },
+   			origin: { x: 0.5, y: 0.5, z: 0.5299 },
+   			scale: 4.5
+		}
+	},
+	heldRightReadyAnimationByType: {
+		"*-leafygoosefoot": "holdbothhands"
+	},
+	heldTpIdleAnimationByType: {
+		"*-leafygoosefoot": "holdbothhands"
+    }
+}

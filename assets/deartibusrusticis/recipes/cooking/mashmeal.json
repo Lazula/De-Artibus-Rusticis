@@ -12,6 +12,8 @@
 			code: "vegetable", 
 			validStacks: [  
 				{ type: "item", code: "deartibusrusticis:legume-peas",  shapeElement: "bowl/vegetable1/*", textureMapping: ["vegetable", "peas"] },
+				{ type: "item", code: "deartibusrusticis:processed-pea",  shapeElement: "bowl/vegetable1/*", textureMapping: ["vegetable", "peas"] },
+				{ type: "item", code: "deartibusrusticis:processed-splitpea",  shapeElement: "bowl/vegetable1/*", textureMapping: ["vegetable", "peas"] },
 				{ type: "item", code: "deartibusrusticis:legume-favabeans",  shapeElement: "bowl/vegetable1/*", textureMapping: ["vegetable", "favabeans"] },
 				{ type: "item", code: "deartibusrusticis:legume-lentils",  shapeElement: "bowl/vegetable1/*", textureMapping: ["vegetable", "lentils"] },
 				{ type: "item", code: "deartibusrusticis:vegetable-leek",  shapeElement: "bowl/vegetable1/*", textureMapping: ["vegetable", "leek"] },
@@ -39,7 +41,8 @@
 		{
 			code: "mashoil", 
 			validStacks: [ 
-				{ type: "item", code: "game:oilportion-olive",  shapeElement: "bowl/base/*" }
+				{ type: "item", code: "game:oilportion-olive",  shapeElement: "bowl/base/*" },
+				{ type: "item", code: "deartibusrusticis:almondbutterportion",  shapeElement: "bowl/base/*" }
 			],
 			minQuantity: 0,
 			maxQuantity: 1,
@@ -49,7 +52,11 @@
 		{
 			code: "mashbroth", 
 			validStacks: [ 
-				{ type: "item", code: "deartibusrusticis:herbbrothportion",  shapeElement: "bowl/base/*" }
+				{ type: "item", code: "deartibusrusticis:herbbrothportion",  shapeElement: "bowl/base/*" },
+      			{ "type": "item", "code": "deartibusrusticis:portable-stock-meat", "shapeElement": "bowl/water/*", "textureMapping": [ "water", "meat-stock" ] },
+      			{ "type": "item", "code": "deartibusrusticis:portable-stock-marrow", "shapeElement": "bowl/water/*", "textureMapping": [ "water", "marrow-stock" ] },
+				{ "type": "item", "code": "deartibusrusticis:strained-meatbrothportion", "shapeElement": "bowl/water/*", "textureMapping": [ "water", "meat-stock" ] },
+      			{ "type": "item", "code": "deartibusrusticis:strained-marrowbrothportion", "shapeElement": "bowl/water/*", "textureMapping": [ "water", "marrow-stock" ] }
 			],
 			minQuantity: 0,
 			maxQuantity: 1,
@@ -59,7 +66,8 @@
         {
 			code: "thickener", 
 			validStacks: [ 
-				{ type: "item", code: "game:flour-*",  shapeElement: "bowl/thickener/*" }
+				{ type: "item", code: "game:flour-*",  shapeElement: "bowl/thickener/*" },
+				{ type: "item", code: "deartibusrusticis:ground-peasemeal",  shapeElement: "bowl/thickener/*" }
 			],
 			minQuantity: 1,
 			maxQuantity: 1,

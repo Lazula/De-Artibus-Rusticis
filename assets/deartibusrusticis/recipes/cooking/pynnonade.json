@@ -1,0 +1,58 @@
+{
+	code: "pynnonade",
+	perishableProps: {
+		freshHours: { avg: 24 },
+		transitionHours: { avg: 12 },
+		transitionRatio: 1,
+		transitionedStack: { type: "item", code: "game:rot" }
+	},
+	shape: { base: "deartibusrusticis:block/food/meal/pynnonade" },
+	ingredients: [
+		{ 
+			code: "nuts1", 
+			validStacks: [  
+				{ type: "item", code: "deartibusrusticis:roasted-nut-chestnut",  shapeElement: "bowl/nuts/*", textureMapping: ["vegetable", "chestnut"] },
+				{ type: "item", code: "deartibusrusticis:roasted-nut-hazel",  shapeElement: "bowl/nuts/*", textureMapping: ["vegetable", "hazel"] },
+				{ type: "item", code: "deartibusrusticis:roasted-nut-almond",  shapeElement: "bowl/nuts/*", textureMapping: ["vegetable", "almond"] },
+				{ type: "item", code: "deartibusrusticis:roasted-nut-peanut",  shapeElement: "bowl/nuts/*", textureMapping: ["vegetable", "group12"] }
+			],
+			minQuantity: 1,
+			maxQuantity: 1,
+			typeName: "nuts"
+		},
+		{ 
+			code: "nuts2", 
+			validStacks: [  
+				{ type: "item", code: "deartibusrusticis:roasted-nut-chestnut",  shapeElement: "bowl/nuts2/*", textureMapping: ["vegetable", "chestnut"] },
+				{ type: "item", code: "deartibusrusticis:roasted-nut-hazel",  shapeElement: "bowl/nuts2/*", textureMapping: ["vegetable", "hazel"] },
+				{ type: "item", code: "deartibusrusticis:roasted-nut-almond",  shapeElement: "bowl/nuts2/*", textureMapping: ["vegetable", "almond"] },
+				{ type: "item", code: "deartibusrusticis:roasted-nut-peanut",  shapeElement: "bowl/nuts2/*", textureMapping: ["vegetable", "group12"] }
+			],
+			minQuantity: 1,
+			maxQuantity: 1,
+			typeName: "nuts"
+		},
+		{ 
+			code: "milk", 
+			validStacks: [  
+				{ type: "item", code: "game:milkportion",  shapeElement: "bowl/main/*", textureMapping: ["grain", "pynnonade"] },
+				{ type: "item", code: "deartibusrusticis:almondmilkportion",  shapeElement: "bowl/main/*", textureMapping: ["grain", "pynnonade"] }
+			],
+			minQuantity: 1,
+			maxQuantity: 1,
+			portionSizeLitres: 0.5,
+			typeName: "milk"
+		},
+		{
+			code: "egg", 
+			validStacks: [ 
+				{ type: "item", code: "game:egg-chicken-raw",  shapeElement: "bowl/main/*"},
+				{ type: "item", code: "deartibusrusticis:flaxeggportion",  shapeElement: "bowl/main/*"}
+			],
+			minQuantity: 1,
+			maxQuantity: 1,
+			portionSizeLitres: 0.2,
+			typeName: "egg"
+		}
+	]
+}

@@ -877,5 +877,188 @@
     ],
         "dependsOn": [ { "modid": "aldiclasses" }, { "modid": "cropsv2", "invert":true }, { "modid": "farmingrevamped", "invert":true }, { "modid": "ksrealisticfarming", "invert":true }, { "modid": "artofgrowingpatch", "invert":true }  ],
         "side": "Server"
+    },
+
+    //Ginger
+    {
+        "dependsOn": [ { "modid": "aldiclasses" } ],
+        "op": "replace",
+        "path": "/dropsByType/*-10",
+        "value": [
+		    { type: "item", code: "deartibusrusticis:seeds-ginger", quantity: { avg: 1.2}  },
+		    { type: "item", code: "deartibusrusticis:vegetable-ginger", "dropModbyStat": "produceDropRate", quantity: { avg: 2.0, var: 1  }  },
+		],
+        "file": "deartibusrusticis:blocktypes/plant/crop/ginger.json",
+        "side": "server"
+    },
+    {
+        "op": "addmerge",
+        "file": "deartibusrusticis:blocktypes/plant/crop/ginger.json",
+        "path": "/dropsByType/*-8",
+        "value": [
+        {
+            "type": "item",
+            "code": "deartibusrusticis:seeds-ginger",
+            "quantity": {
+            "avg": 2.5,
+            "var": 0.5
+        }
+      }
+    ],
+        "dependsOn": [ { "modid": "aldiclasses" }, { "modid": "cropsv2", "invert":true }, { "modid": "farmingrevamped", "invert":true }, { "modid": "ksrealisticfarming", "invert":true }, { "modid": "artofgrowingpatch", "invert":true }  ],
+        "side": "Server"
+    },
+
+    //Leafy Goosefoot
+    {
+        "dependsOn": [ { "modid": "aldiclasses" } ],
+        "op": "replace",
+        "path": "/dropsByType/*-9",
+        "value": [
+		    { type: "item", code: "deartibusrusticis:seeds-leafygoosefoot", quantity: { avg: 1.2}  },
+		    { type: "item", code: "deartibusrusticis:fruit-leafygoosefoot", "dropModbyStat": "produceDropRate", quantity: { avg: 6.0, var: 1  }  },
+		],
+        "file": "deartibusrusticis:blocktypes/plant/crop/leafygoosefoot.json",
+        "side": "server"
+    },
+    {
+        "op": "addmerge",
+        "file": "deartibusrusticis:blocktypes/plant/crop/leafygoosefoot.json",
+        "path": "/dropsByType/*-7",
+        "value": [
+        {
+            "type": "item",
+            "code": "deartibusrusticis:seeds-leafygoosefoot",
+            "quantity": {
+            "avg": 2.5,
+            "var": 0.5
+        }
+      }
+    ],
+        "dependsOn": [ { "modid": "aldiclasses" }, { "modid": "cropsv2", "invert":true }, { "modid": "farmingrevamped", "invert":true }, { "modid": "ksrealisticfarming", "invert":true }, { "modid": "artofgrowingpatch", "invert":true }  ],
+        "side": "Server"
+    },
+
+    //Lovage
+    {
+        "dependsOn": [ { "modid": "aldiclasses" } ],
+        "op": "replace",
+        "path": "/dropsByType/*-12",
+        "value": [
+		    { type: "item", code: "spice-lovage", "dropModbyStat": "produceDropRate", quantity: { avg: 6.0, var: 1  }  },
+			{ type: "item", code: "herb-lovage", "dropModbyStat": "produceDropRate", quantity: { avg: 7.0, var: 2  }  },
+			{ type: "item", code: "vegetable-lovageroot", "dropModbyStat": "produceDropRate", quantity: { avg: 4.0, var: 1  }  },
+			{ type: "item", code: "seeds-lovage", quantity: { avg: 1.2, var: 1  }  },
+		],
+        "file": "deartibusrusticis:blocktypes/plant/crop/lovage.json",
+        "side": "server"
+    },
+    {
+        "op": "addmerge",
+        "file": "deartibusrusticis:blocktypes/plant/crop/lovage.json",
+        "path": "/dropsByType/*-10",
+        "value": [
+        {
+            "type": "item",
+            "code": "deartibusrusticis:seeds-lovage",
+            "quantity": {
+            "avg": 2.5,
+            "var": 0.5
+        }
+      }
+    ],
+        "dependsOn": [ { "modid": "aldiclasses" }, { "modid": "cropsv2", "invert":true }, { "modid": "farmingrevamped", "invert":true }, { "modid": "ksrealisticfarming", "invert":true }, { "modid": "artofgrowingpatch", "invert":true }  ],
+        "side": "Server"
+    },
+
+    //Marshmallow
+    {
+        "dependsOn": [ { "modid": "aldiclasses" } ],
+        "op": "replace",
+        "path": "/dropsByType/*-12",
+        "value": [
+		    { type: "item", code: "vegetable-marshmallowroot", "dropModbyStat": "produceDropRate", quantity: { avg: 4.0, var: 1  }  },
+			{ type: "item", code: "seeds-marshmallow", quantity: { avg: 1.2, var: 1  }  }
+		],
+        "file": "deartibusrusticis:blocktypes/plant/crop/marshmallow.json",
+        "side": "server"
+    },
+    {
+        "op": "addmerge",
+        "file": "deartibusrusticis:blocktypes/plant/crop/marshmallow.json",
+        "path": "/dropsByType/*-10",
+        "value": [
+        {
+            "type": "item",
+            "code": "deartibusrusticis:seeds-marshmallow",
+            "quantity": {
+            "avg": 2.5,
+            "var": 0.5
+        }
+      }
+    ],
+        "dependsOn": [ { "modid": "aldiclasses" }, { "modid": "cropsv2", "invert":true }, { "modid": "farmingrevamped", "invert":true }, { "modid": "ksrealisticfarming", "invert":true }, { "modid": "artofgrowingpatch", "invert":true }  ],
+        "side": "Server"
+    },
+
+    //Rampion
+    {
+        "dependsOn": [ { "modid": "aldiclasses" } ],
+        "op": "replace",
+        "path": "/dropsByType/*-6",
+        "value": [
+		    { type: "item", code: "vegetable-rampionleaf", "dropModbyStat": "produceDropRate", quantity: { avg: 7.0, var: 2  }  },
+			{ type: "item", code: "vegetable-rampion", "dropModbyStat": "produceDropRate", quantity: { avg: 4.0, var: 1  }  },
+			{ type: "item", code: "seeds-rampion", "dropModbyStat": "produceDropRate", quantity: { avg: 1.2, var: 1  }  },
+		],
+        "file": "deartibusrusticis:blocktypes/plant/crop/rampion.json",
+        "side": "server"
+    },
+    {
+        "op": "addmerge",
+        "file": "deartibusrusticis:blocktypes/plant/crop/rampion.json",
+        "path": "/dropsByType/*-4",
+        "value": [
+        {
+            "type": "item",
+            "code": "deartibusrusticis:seeds-rampion",
+            "quantity": {
+            "avg": 2.5,
+            "var": 0.5
+        }
+      }
+    ],
+        "dependsOn": [ { "modid": "aldiclasses" }, { "modid": "cropsv2", "invert":true }, { "modid": "farmingrevamped", "invert":true }, { "modid": "ksrealisticfarming", "invert":true }, { "modid": "artofgrowingpatch", "invert":true }  ],
+        "side": "Server"
+    },
+
+    //Skirret
+    {
+        "dependsOn": [ { "modid": "aldiclasses" } ],
+        "op": "replace",
+        "path": "/dropsByType/*-12",
+        "value": [
+		    { type: "item", code: "vegetable-skirret", "dropModbyStat": "produceDropRate", quantity: { avg: 12.0, var: 3  }  },
+			{ type: "item", code: "seeds-skirret", quantity: { avg: 1.2, var: 1  }  }
+		],
+        "file": "deartibusrusticis:blocktypes/plant/crop/skirret.json",
+        "side": "server"
+    },
+    {
+        "op": "addmerge",
+        "file": "deartibusrusticis:blocktypes/plant/crop/skirret.json",
+        "path": "/dropsByType/*-10",
+        "value": [
+        {
+            "type": "item",
+            "code": "deartibusrusticis:seeds-skirret",
+            "quantity": {
+            "avg": 2.5,
+            "var": 0.5
+        }
+      }
+    ],
+        "dependsOn": [ { "modid": "aldiclasses" }, { "modid": "cropsv2", "invert":true }, { "modid": "farmingrevamped", "invert":true }, { "modid": "ksrealisticfarming", "invert":true }, { "modid": "artofgrowingpatch", "invert":true }  ],
+        "side": "Server"
     }
 ]

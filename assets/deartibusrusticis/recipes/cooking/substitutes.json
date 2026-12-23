@@ -1,0 +1,85 @@
+[
+     {
+		code: "almond-milk",
+		perishableProps: {
+			freshHours: { avg: 96 },
+			transitionHours: { avg: 24 },
+			transitionRatio: 1.0,
+			transitionedStack: { type: "item", code: "rot" }
+		},
+		shape: { base: "game:block/food/meal/liquid" },
+		ingredients: [
+			{ 
+				code: "water", 
+				validStacks: [ { type: "item",  code: "game:waterportion" } ],
+				minQuantity: 1,
+				maxQuantity: 1,
+				portionSizeLitres: 1
+			},
+			{ 
+				code: "almonds", 
+				validStacks: [ { type: "item",  code: "deartibusrusticis:ground-almond" } ],
+				minQuantity: 3,
+				maxQuantity: 3
+			}	
+		],
+        isFood: true,
+		cooksInto: { type: "Item", code: "deartibusrusticis:almondmilkportion", quantity: 100 }
+	},
+    {
+		code: "almond-butter",
+		perishableProps: {
+			freshHours: { avg: 96 },
+			transitionHours: { avg: 24 },
+			transitionRatio: 1.0,
+			transitionedStack: { type: "item", code: "rot" }
+		},
+		shape: { base: "game:block/food/meal/liquid" },
+		ingredients: [
+			{ 
+				code: "almondmilk", 
+				validStacks: [ { type: "item",  code: "deartibusrusticis:almondmilkportion" } ],
+				minQuantity: 1,
+				maxQuantity: 1,
+				portionSizeLitres: 2
+			},
+			{ 
+				code: "acid", 
+				validStacks: [ { type: "item", code: "deartibusrusticis:ciderportion-fig"}, { type: "item", code: "deartibusrusticis:ciderportion-quince"}, { type: "item", code: "game:ciderportion-apple"}, { type: "item", code: "game:ciderportion-peach"}, { type: "item", code: "game:ciderportion-mango"}, { type: "item", code: "game:ciderportion-cherry"}, { type: "item", code: "game:ciderportion-orange"}, { type: "item", code: "game:ciderportion-lychee"}, { type: "item", code: "game:ciderportion-pear"}, { type: "item", code: "game:ciderportion-saguaro"}, { type: "item", code: "game:ciderportion-blueberry"}, { type: "item", code: "game:ciderportion-cranberry"}, { type: "item", code: "game:ciderportion-pineapple"}, { type: "item", code: "game:ciderportion-raspberry"}, { type: "item", code: "game:ciderportion-redcurrant"}, { type: "item", code: "game:ciderportion-strawberry"}, { type: "item", code: "game:ciderportion-blackberry"}, { type: "item", code: "game:ciderportion-beautyberry"}, { type: "item", code: "game:ciderportion-cloudberry"}, { type: "item", code: "game:ciderportion-pomegranate"}, { type: "item", code: "game:ciderportion-whitecurrant"}, { type: "item", code: "game:ciderportion-mead"}, { type: "item", code: "game:ciderportion-cassava"}, { type: "item", code: "game:ciderportion-amaranth"}, { type: "item", code: "game:ciderportion-rye"}, { type: "item", code: "game:ciderportion-rice"}, { type: "item", code: "game:ciderportion-spelt"}, { type: "item", code: "game:vinegarportion"} ],
+				minQuantity: 1,
+				maxQuantity: 1,
+				portionSizeLitres: 0.1
+			}
+		],
+        isFood: true,
+		cooksInto: { type: "Item", code: "deartibusrusticis:almondbutterportion", quantity: 200 }
+	},
+    {
+		code: "flax-egg",
+		perishableProps: {
+			freshHours: { avg: 96 },
+			transitionHours: { avg: 24 },
+			transitionRatio: 1.0,
+			transitionedStack: { type: "item", code: "rot" }
+		},
+		shape: { base: "game:block/food/meal/liquid" },
+		ingredients: [
+			{ 
+				code: "water", 
+				validStacks: [ { type: "item",  code: "game:waterportion" } ],
+				minQuantity: 1,
+				maxQuantity: 1,
+				portionSizeLitres: 0.4
+			},
+			{ 
+				code: "flax", 
+				validStacks: [ { type: "item",  code: "game:flour-flax" } ],
+				minQuantity: 1,
+				maxQuantity: 1,
+				portionSizeLitres: 1
+			}
+		],
+        isFood: true,
+		cooksInto: { type: "Item", code: "deartibusrusticis:flaxeggportion", quantity: 40 }
+	}
+]

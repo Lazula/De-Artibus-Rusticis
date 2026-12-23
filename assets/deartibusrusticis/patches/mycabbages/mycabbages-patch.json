@@ -45,38 +45,6 @@
 	{
         "op": "replace",
         "file": "recipes/grid/raw-sauerkraut.json",
-        "path": "/12/enabled",
-        "value": true,
-        "dependsOn": [ { "modid": "cabbagenerfpumpkinbuff" }, { "modid": "expandedfoods", "invert": true } ],
-        "side": "Server"
-    },
-	{
-        "op": "replace",
-        "file": "recipes/grid/raw-sauerkraut.json",
-        "path": "/13/enabled",
-        "value": true,
-        "dependsOn": [ { "modid": "cabbagenerfpumpkinbuff" }, { "modid": "expandedfoods", "invert": true } ],
-        "side": "Server"
-    },
-	{
-        "op": "replace",
-        "file": "recipes/grid/raw-sauerkraut.json",
-        "path": "/14/enabled",
-        "value": true,
-        "dependsOn": [ { "modid": "cabbagenerfpumpkinbuff" }, { "modid": "expandedfoods", "invert": true } ],
-        "side": "Server"
-    },
-	{
-        "op": "replace",
-        "file": "recipes/grid/raw-sauerkraut.json",
-        "path": "/15/enabled",
-        "value": true,
-        "dependsOn": [ { "modid": "cabbagenerfpumpkinbuff" }, { "modid": "expandedfoods", "invert": true } ],
-        "side": "Server"
-    },
-	{
-        "op": "replace",
-        "file": "recipes/grid/raw-sauerkraut.json",
         "path": "/16/enabled",
         "value": true,
         "dependsOn": [ { "modid": "cabbagenerfpumpkinbuff" }, { "modid": "expandedfoods", "invert": true } ],
@@ -134,6 +102,70 @@
         "op": "replace",
         "file": "recipes/grid/raw-sauerkraut.json",
         "path": "/23/enabled",
+        "value": true,
+        "dependsOn": [ { "modid": "cabbagenerfpumpkinbuff" }, { "modid": "expandedfoods", "invert": true } ],
+        "side": "Server"
+    },
+	{
+        "op": "replace",
+        "file": "recipes/grid/raw-sauerkraut.json",
+        "path": "/24/enabled",
+        "value": true,
+        "dependsOn": [ { "modid": "cabbagenerfpumpkinbuff" }, { "modid": "expandedfoods", "invert": true } ],
+        "side": "Server"
+    },
+	{
+        "op": "replace",
+        "file": "recipes/grid/raw-sauerkraut.json",
+        "path": "/25/enabled",
+        "value": true,
+        "dependsOn": [ { "modid": "cabbagenerfpumpkinbuff" }, { "modid": "expandedfoods", "invert": true } ],
+        "side": "Server"
+    },
+	{
+        "op": "replace",
+        "file": "recipes/grid/raw-sauerkraut.json",
+        "path": "/26/enabled",
+        "value": true,
+        "dependsOn": [ { "modid": "cabbagenerfpumpkinbuff" }, { "modid": "expandedfoods", "invert": true } ],
+        "side": "Server"
+    },
+	{
+        "op": "replace",
+        "file": "recipes/grid/raw-sauerkraut.json",
+        "path": "/27/enabled",
+        "value": true,
+        "dependsOn": [ { "modid": "cabbagenerfpumpkinbuff" }, { "modid": "expandedfoods", "invert": true } ],
+        "side": "Server"
+    },
+	{
+        "op": "replace",
+        "file": "recipes/grid/raw-sauerkraut.json",
+        "path": "/28/enabled",
+        "value": true,
+        "dependsOn": [ { "modid": "cabbagenerfpumpkinbuff" }, { "modid": "expandedfoods", "invert": true } ],
+        "side": "Server"
+    },
+	{
+        "op": "replace",
+        "file": "recipes/grid/raw-sauerkraut.json",
+        "path": "/29/enabled",
+        "value": true,
+        "dependsOn": [ { "modid": "cabbagenerfpumpkinbuff" }, { "modid": "expandedfoods", "invert": true } ],
+        "side": "Server"
+    },
+	{
+        "op": "replace",
+        "file": "recipes/grid/raw-sauerkraut.json",
+        "path": "/30/enabled",
+        "value": true,
+        "dependsOn": [ { "modid": "cabbagenerfpumpkinbuff" }, { "modid": "expandedfoods", "invert": true } ],
+        "side": "Server"
+    },
+	{
+        "op": "replace",
+        "file": "recipes/grid/raw-sauerkraut.json",
+        "path": "/31/enabled",
         "value": true,
         "dependsOn": [ { "modid": "cabbagenerfpumpkinbuff" }, { "modid": "expandedfoods", "invert": true } ],
         "side": "Server"

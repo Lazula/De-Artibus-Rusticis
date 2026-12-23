@@ -5,7 +5,7 @@
 	"maxstacksize": 64,
 	"variantgroups": [
 		{ "code": "type",	"states": [ "flax", "rice", "rye", "spelt", "cassava", "amaranth", "sunflower", "birch", "pine", "maple" ]},
-		{ "code": "veggie", "states": ["horseradish", "garlic", "leek", "beetroot", "cucumber", "pickledhorseradish", "pickledgarlic", "pickledleek", "pickledbeetroot", "pickledcucumber"]},	
+		{ "code": "veggie", "states": ["horseradish", "garlic", "leek", "beetroot", "cucumber", "pickledhorseradish", "pickledgarlic", "pickledleek", "pickledbeetroot", "pickledcucumber", "rampion", "pickledrampion"]},	
 		{ "code": "state", "states": ["raw", "partbaked", "cooked", "charred", "syruppartbaked", "syrupv", "syrupcharred", "oiled"] }
 	],
 	"attributes": {
@@ -137,12 +137,14 @@
 				"deartibusrusticis:pickledvegetable-horseradish": "deartibusrusticis:shapes/item/food/pickledvegetable/pickled-horseradish.json",
 				"deartibusrusticis:pickledvegetable-cucumber": "deartibusrusticis:shapes/item/food/pickledvegetable/vegetable-cucumber.json",
 				"deartibusrusticis:pickledvegetable-garlic": "deartibusrusticis:item/food/pickledvegetable/pickled-garlic.json",
+				"deartibusrusticis:pickledvegetable-rampion": "deartibusrusticis:item/food/pickledvegetable/vegetable-rampion.json",
 				"deartibusrusticis:pickledvegetable-beetroot": "game:shapes/item/food/pickledvegetable/turnip.json",
 				"deartibusrusticis:vegetable-leek": "deartibusrusticis:shapes/item/food/vegetable/vegetable-leek.json",
 				"deartibusrusticis:vegetable-horseradish": "deartibusrusticis:shapes/item/food/vegetable/vegetable-horseradish.json",
 				"deartibusrusticis:vegetable-cucumber": "deartibusrusticis:shapes/item/food/vegetable/vegetable-cucumber.json",
 				"deartibusrusticis:vegetable-garlic": "deartibusrusticis:shapes/item/food/vegetable/vegetable-garlic.json",
-				"deartibusrusticis:vegetable-beetroot": "deartibusrusticis:shapes/item/EF/friedbeetroot.json"
+				"deartibusrusticis:vegetable-beetroot": "deartibusrusticis:shapes/item/EF/friedbeetroot.json",
+				"deartibusrusticis:vegetable-rampion": "deartibusrusticis:item/food/pickledvegetable/vegetable-rampion.json"
 			}
 		},
 		"satMultByType": {
@@ -161,7 +163,9 @@
 		"*-horseradish-*": { "base": "deartibusrusticis:item/food/vegetable/vegetable-horseradish.json"},
 		"*-cucumber-*": { "base": "deartibusrusticis:item/food/vegetable/vegetable-cucumber.json"},
 		"*-garlic-*": { "base": "deartibusrusticis:item/food/vegetable/vegetable-garlic.json"},
-		"*-beetroot-*": { "base": "deartibusrusticis:shapes/item/EF/friedbeetroot.json"}
+		"*-beetroot-*": { "base": "deartibusrusticis:shapes/item/EF/friedbeetroot.json"},
+		"*-pickledrampion-*": { "base":"deartibusrusticis:item/food/pickledvegetable/vegetable-rampion.json"},
+		"*-rampion-*": { "base": "deartibusrusticis:item/food/pickledvegetable/vegetable-rampion.json"}
 	},
 	"texturesByType": { 
 		"@*-(syruppartbaked|syrupv|syrupcharred)": {
@@ -175,6 +179,8 @@
 			"pickledhorseradish": {"base": "expandedfoods:item/food/grain/breading/{type}-fish"},
 			"pickledcucumber": {"base": "expandedfoods:item/food/grain/breading/{type}-fish"},
 			"pickledleek": {"base": "expandedfoods:item/food/grain/breading/{type}-fish"},
+			"rampion": {"base": "expandedfoods:item/food/grain/breading/{type}-fish"},
+			"pickledrampion": {"base": "expandedfoods:item/food/grain/breading/{type}-fish"},
 			"breading-syrup": { "base": "expandedfoods:item/food/grain/breading/{type}-fish" }, 
 		},
 		"*": {
@@ -188,6 +194,8 @@
 			"pickledhorseradish": {"base": "expandedfoods:item/food/grain/breading/{type}-{state}"},
 			"pickledcucumber": {"base": "expandedfoods:item/food/grain/breading/{type}-{state}"},
 			"pickledleek": {"base": "expandedfoods:item/food/grain/breading/{type}-{state}"},
+			"rampion": {"base": "expandedfoods:item/food/grain/breading/{type}-{state}"},
+			"pickledrampion": {"base": "expandedfoods:item/food/grain/breading/{type}-{state}"},
 			"breading-cooked": { "base": "expandedfoods:item/food/grain/breading/{type}-{state}" } 
 		}
 	},
@@ -288,7 +296,17 @@
 		"*-pickledcucumber-*": {
     	rotation: { x: 90, y: 40, z: 0 },
     	scale: 2.5
- 		}
+ 		},
+		"*-rampion-*": {
+		rotation: { x: 0, y: -45, z: 33 },
+    	origin: { x: 0.45, y: 0.05, z: 0.55 },
+    	scale: 2.26
+		},
+		"*-pickledrampion-*": {
+		rotation: { x: 0, y: -45, z: 33 },
+    	origin: { x: 0.45, y: 0.05, z: 0.55 },
+    	scale: 2.26
+		},
 	},
 	tpHandTransformByType: {
 		"*-leek-*": {
@@ -344,7 +362,17 @@
     	translation: { x: -1, y: -0.2, z: -0.675 },
     	rotation: { x: 0, y: 90, z: 0 },
     	scale: 0.75
- 		}
+ 		},
+		"*-rampion-*": {
+		translation: { x: -1.2, y: -0.85, z: -1.1 },
+   		rotation: { x: 0, y: -180, z: 0 },
+    	scale: 0.42
+		},
+		"*-pickledrampion-*": {
+		translation: { x: -1.2, y: -0.85, z: -1.1 },
+   		rotation: { x: 0, y: -180, z: 0 },
+    	scale: 0.42
+		},
 	},
 		heldRightReadyAnimationByType: {
 		"*-garlic-*": "holdbothhands",
@@ -426,7 +454,19 @@
     	rotation: { x: 0, y: 0, z: 0 },
     	origin: { x: 0.5, y: 0.5, z: 0.5299 },
     	scale: 3.5
-  		}
+  		},
+		"*-rampion-*": {
+		translation: { x: 0, y: 0.05, z: 0 },
+    	rotation: { x: 90, y: 0, z: 0 },
+   		origin: { x: 0.5, y: 0.5, z: 0.5299 },
+    	scale: 2.01
+		},
+		"*-pickledrampion-*": {
+		translation: { x: 0, y: 0.05, z: 0 },
+    	rotation: { x: 90, y: 0, z: 0 },
+   		origin: { x: 0.5, y: 0.5, z: 0.5299 },
+    	scale: 2.01
+		},
 	},
 	"combustiblePropsByType": {
 		"@*-(raw|partbaked|cooked|oiled)": {

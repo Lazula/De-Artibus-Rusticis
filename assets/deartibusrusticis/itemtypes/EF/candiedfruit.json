@@ -1,0 +1,105 @@
+﻿{
+	"code": "candiedfruit",
+    "behaviors": [
+      { "name": "GroundStorable", "properties": { "layout": "messy12", "collisionBox": { "x1": 0, "y1": 0, "z1": 0, "x2": 1, "y2": 0.125, "z2": 1 } } }
+    ],
+	"maxstacksize": 64,
+	"attributes": {
+		"displaycaseable": true,
+		"shelvable": true,
+		"handbook": { 
+          "groupBy": [ "candiedfruit-*" ],
+          "extraSections": [{ "title": "expandedfoods:item-handbooktitle-candiedfruit", "text": "expandedfoods:item-handbooktext-candiedfruit" }]
+        },
+        "displayable": {
+          "shelf": { "size": { "width": 4, "height": 4, "length": 4 } }
+        },
+        "onDisplayTransformByType": {
+          "*-quince": {
+            "translation": { "x": 0.0, "y": -0.1, "z": -0.05 },
+            "rotation": { "x": 0, "y": 45, "z": 0 },
+            "scale": 0.8
+          },
+          "*-fig": {
+            "translation": { "x": 0, "y": -0.15, "z": 0 },
+            "scale": 0.7
+          }
+        },
+        "groundStorageTransformByType": {
+          "*-quince": {
+            "origin": { "x": 0.5, "y": -0, "z": 0.5 },
+            "scale": 0.4
+          },
+          "*-fig": {
+            "origin": { "x": 0.5, "y": -0, "z": 0.5 },
+            "scale": 0.55
+          }
+        },
+        "inPieProperties": { "texture": "game:item/gelatin/{fruit}", "partType": "Topping", "toppingShapeElement": "expandedfoods:origin/base/topping candy/*", "mixingCodes": [
+            "cottage{fruit}","cottagefruit",
+            "walnut{fruit}", "peanut{fruit}", "nutfruit",
+            "bushmeat{fruit}", "poultry{fruit}","redmeat{fruit}","fish{fruit}","bug{fruit}", "bushmeatfruit", "poultryfruit","redmeatfruit","fishfruit","bugfruit", "meatfruit",
+            "fruitmushroom",
+            "soyfruit",
+            "soyfruitnut",
+            "meatfruitveg",
+            "nutfruitmeatveg"
+          ]
+        }
+    },
+	"variantgroups": [
+		{ "code": "fruit", "states": ["quince", "fig"] }
+	],
+	"shape": { "base": "item/EF/candy/fruit/{fruit}" },
+	"creativeinventory": { "general": ["*"], "items": ["*"], "expandedfoods": ["*"] },
+	"materialDensity": 600,
+	"heldTpIdleAnimation":"holdbothhands",
+	"nutritionPropsByType": {
+		"candiedfruit-*": { "satiety": 200, "health": 1, "foodcategory": "Fruit" }
+	},
+	"transitionableProps": [{
+			"type": "Perish",
+			"freshHours": { "avg": 720 },
+			"transitionHours": { "avg": 12 },
+			"transitionedStack": { "type": "item", "code": "game:rot" },
+			"transitionRatio": 0.25
+	}],
+	"guiTransformByType": {
+		"*-quince": {
+            "translation": { "x": 3, "y": 0, "z": 0 },
+            "rotation": { "x": 180, "y": -86, "z": 36 },
+            "origin": { "x": 0.5, "y": 0.1, "z": 0.5 },
+            "scale": 1.7
+		},
+		"*-fig": {
+			"rotation": { "x": 151, "y": 31, "z": -14 },
+			"origin": { "x": 0.4, "y": 0.05, "z": 0.5 },
+			"scale": 2.8
+		},
+  },
+	"tpHandTransformByType": {
+		"*-fig": {
+          "translation": { "x": -1.75, "y": 0, "z": -1.3 },
+          "rotation": { "x": 0, "y": 18, "z": -98 },
+          "origin": { "x": 0.5, "y": 0, "z": 0.5 }
+		},
+		"*-quince": {
+          "translation": { "x": -1.8, "y": -0.3, "z": -1.25 },
+          "rotation": { "x": 0, "y": 24, "z": -90 },
+          "origin": { "x": 0.5, "y": 0.1, "z": 0.5 }
+		},
+	},
+	"groundTransformByType": {
+		"*-quince": {
+            "translation": { "x": 0, "y": 0.2, "z": 0 },
+            "rotation": { "x": 0, "y": 0, "z": 0 },
+            "scale": 1.6
+		},
+		"*-fig": {
+			"translation": { "x": 0, "y": 0, "z": 0 },
+			"rotation": { "x": 0, "y": 0, "z": -3 },
+			"origin": { "x": 0.47, "y": 0, "z": 0.5 },
+			"scale": 2.2
+		}
+	}
+}

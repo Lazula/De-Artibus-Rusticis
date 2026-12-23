@@ -1,0 +1,183 @@
+{
+	code: "processed",
+	maxstacksize: 64,
+	materialDensity: 600,
+	behaviorsByType: {
+	"*": [ { name: "GroundStorable", properties: { layout: 'Quadrants', collisionBox: { x1: 0, y1: 0, z1: 0, x2: 1, y2: 0.125, z2: 1 } } } ]
+	},
+	variantgroups: [
+		{ code: "type", states: ["lettuce", "goosefootleaf", "rampionleaf", "ginger", "lovageroot", "marshmallowroot", "meumroot", "pea", "splitpea", "mustard"]}
+	],
+	shapebytype: {
+		"*-lettuce": { base: "item/food/processed/processed-lettuce"},
+		"*-goosefootleaf": { base: "item/food/processed/processed-goosefoot"},
+		"*-rampionleaf": { base: "item/food/processed/processed-rampion"},
+		"*-ginger": { base: "item/food/processed/processed-ginger"},
+		"*-lovageroot": { base: "item/food/processed/processed-lovageroot"},
+		"*-marshmallowroot": { base: "item/food/processed/processed-marshmallowroot"},
+		"*-meumroot": { base: "item/food/processed/processed-meumroot"},
+		"*-pea": { base: "item/food/processed/processed-peas"},
+		"*-splitpea": { base: "item/food/processed/processed-splitpeas"},
+		"*-mustard": { base: "item/food/processed/processed-mustard"}
+	},
+	attributes: {
+		shelvable: true,
+		foodTags: ["{type}"],
+		nutritionPropsWhenInMealByType: {
+			"*-lettuce": { satiety: 150, foodcategory: "Vegetable" },
+			"*-goosefootleaf": { satiety: 150, foodcategory: "Vegetable" },
+			"*-rampionleaf": { satiety: 150, foodcategory: "Vegetable" },
+			"*-ginger": { satiety: 150, foodcategory: "Vegetable" },
+			"*-lovageroot": { satiety: 150, foodcategory: "Vegetable" },
+			"*-marshmallowroot": { satiety: 120, foodcategory: "Vegetable" },
+			"*-meumroot": { satiety: 120, foodcategory: "Vegetable" },
+			"*-pea": { satiety: 150, foodcategory: "Vegetable" },
+			"*-splitpea": { satiety: 150, foodcategory: "Vegetable" },
+			"*-mustard": { satiety: 75, foodcategory: "NoNutrition" }
+		},
+				inContainerTexture: { base: "deartibusrusticis:block/wood/barrel/{type}" },
+                inPiePropertiesByType: {
+                    "*-ginger": { texture: "deartibusrusticis:block/food/pie/fill-{type}", partType: "Filling", mixingCodes: ["potpie"] },
+					"*-pea": { texture: "deartibusrusticis:block/food/pie/fill-peas", partType: "Filling", mixingCodes: ["potpie"] },
+					"*-splitpea": { texture: "deartibusrusticis:block/food/pie/fill-peas", partType: "Filling", mixingCodes: ["potpie"] }
+				},
+				groundStorageTransformByType: {
+					"*-lettuce": { translation: { x: 0, y: -0.175, z: 0 }, scale: 0.55 },
+					"*-goosefootleaf": { translation: { x: 0, y: -0.175, z: 0 }, scale: 0.55 },
+					"*-rampionleaf": { translation: { x: 0, y: -0.175, z: 0 }, scale: 0.55 },
+					"*-ginger": { translation: { x: 0, y: -0.3, z: 0 }, scale: 0.4 },
+					"*-lovageroot": { translation: { x: 0, y: -0.3, z: 0 }, scale: 0.4 },
+					"*-marshmallowroot": { translation: { x: 0, y: -0.3, z: 0 }, scale: 0.4 },
+					"*-meumroot": { translation: { x: 0, y: -0.3, z: 0 }, scale: 0.4 },
+					"*-pea": { translation: { x: 0, y: -0.3, z: 0 }, scale: 0.4 },
+					"*-splitpea": { translation: { x: 0, y: -0.3, z: 0 }, scale: 0.4 },
+					"*-mustard": { translation: { x: 0, y: -0.2, z: 0 }, scale: 0.6 }
+      			},
+				onshelfTransformByType: {
+					"*-lettuce": { translation: { x: 0, y: -0.25, z: 0 }, scale: 0.5 },
+					"*-goosefootleaf": { translation: { x: 0, y: -0.25, z: 0 }, scale: 0.5 },
+					"*-rampionleaf": { translation: { x: 0, y: -0.25, z: 0 }, scale: 0.5 },
+					"*-ginger": { translation: { x: 0, y: -0.3, z: 0 }, scale: 0.4 },
+					"*-lovageroot": { translation: { x: 0, y: -0.3, z: 0 }, scale: 0.4 },
+					"*-marshmallowroot": { translation: { x: 0, y: -0.3, z: 0 }, scale: 0.4 },
+					"*-meumroot": { translation: { x: 0, y: -0.3, z: 0 }, scale: 0.4 },
+					"*-pea": { translation: { x: 0, y: -0.3, z: 0 }, scale: 0.4 },
+					"*-splitpea": { translation: { x: 0, y: -0.3, z: 0 }, scale: 0.4 },
+					"*-mustard": { translation: { x: 0, y: -0.2, z: 0 }, scale: 0.6 }
+				},
+				inTrapTransformByType: {
+					"*-lettuce": { translation: { x: 0, y: -0.15, z: -0.2 }, rotation: { x: -11, y: 0, z: 0 }, scale: 0.5 },
+					"*-goosefootleaf": { translation: { x: 0, y: -0.15, z: -0.2 }, rotation: { x: -11, y: 0, z: 0 }, scale: 0.5 },
+					"*-rampionleaf": { translation: { x: 0, y: -0.15, z: -0.2 }, rotation: { x: -11, y: 0, z: 0 }, scale: 0.5 }
+				}
+			},
+	creativeinventory: { "general": ["*"], "deartibusrusticis": [ "*" ] },
+	nutritionPropsByType: {
+		"*-lettuce": { satiety: 100, foodcategory: "Vegetable" },
+		"*-goosefootleaf": { satiety: 100, foodcategory: "Vegetable" },
+		"*-rampionleaf": { satiety: 100, foodcategory: "Vegetable" },
+		"*-ginger": { satiety: 50, foodcategory: "Vegetable" },
+		"*-pea": { satiety: 100, foodcategory: "Vegetable" },
+		"*-splitpeas": { satiety: 100, foodcategory: "Vegetable" }
+	},
+	storageFlags: 33,
+	grindingPropsByType: {
+		"*-splitpea": {groundStack: { type: "item", code: "ground-peasemeal" } },
+		"*-lovageroot": {groundStack: { type: "item", code: "ground-lovageroot" } },
+		"*-meumroot": {groundStack: { type: "item", code: "ground-meumroot" } },
+		"*-marshmallowroot": {groundStack: { type: "item", code: "ground-marshmallowroot" } }
+	},
+	transitionablePropsByType: {
+		"*-pea": [ {
+				type: "Dry",
+				freshHours: { avg: 0 },
+				transitionHours: { avg: 16 },
+				transitionedStack: { type: "item", code: "deartibusrusticis:processed-splitpea" },
+				transitionRatio: 1
+			}
+        ],
+		"*-splitpea": [ {
+				type: "Perish",
+				freshHours: { avg: 2592 },
+				transitionHours: { avg: 256 },
+				transitionedStack: { type: "item", code: "game:rot" },
+				transitionRatio: 1
+			}
+        ],
+		"*": [ {
+				type: "Perish",
+				freshHours: { avg: 72 },
+				transitionHours: { avg: 48 },
+				transitionedStack: { type: "item", code: "game:rot" },
+				transitionRatio: 0.5
+			}
+        ]
+	},
+	guiTransformByType: {
+		"*-lettuce": {
+    	rotation: { x: -43, y: 21, z: -2 },
+    	origin: { x: 0.45, y: -0.1, z: 0.45 },
+    	scale: 1.78
+ 		},
+		"*-rampionleaf": {
+    	rotation: { x: -43, y: 21, z: -2 },
+    	origin: { x: 0.45, y: -0.1, z: 0.45 },
+    	scale: 1.78
+ 		},
+		"*-goosefootleaf": {
+    	rotation: { x: -43, y: 21, z: -2 },
+    	origin: { x: 0.45, y: -0.1, z: 0.45 },
+    	scale: 1.78
+ 		},
+		"*": {
+    	rotation: { x: 142, y: -40, z: -7 },
+    	origin: { x: 0.45, y: 0.1, z: 0.5 },
+    	scale: 2.03
+ 		}
+	},
+	groundTransformByType: {
+		"*-lettuce": {
+    	translation: { x: 0, y: 0.22, z: 0 },
+    	rotation: { x: 0, y: 0, z: 0 },
+    	origin: { x: 0.5, y: 0.5, z: 0.5299 },
+    	scale: 3
+  		},
+		"*-goosefootleaf": {
+    	translation: { x: 0, y: 0.22, z: 0 },
+    	rotation: { x: 0, y: 0, z: 0 },
+    	origin: { x: 0.5, y: 0.5, z: 0.5299 },
+    	scale: 3
+  		},
+		"*-rampionleaf": {
+    	translation: { x: 0, y: 0.22, z: 0 },
+    	rotation: { x: 0, y: 0, z: 0 },
+    	origin: { x: 0.5, y: 0.5, z: 0.5299 },
+    	scale: 3
+  		},
+		"*": {
+    	translation: { x: 0, y: -0.15, z: 0 },
+    	rotation: { x: 180, y: 0, z: 0 },
+    	origin: { x: 0.5, y: 0.5, z: 0.5299 },
+    	scale: 2.01
+  		}
+	},
+	tpHandTransformByType: {
+		"*-lettuce": {
+   	 	translation: { x: -2.3, y: -1.5, z: -1.2 },
+    	rotation: { x: 2, y: 12, z: -90 }
+ 		},
+		"*-goosefootleaf": {
+   	 	translation: { x: -2.3, y: -1.5, z: -1.2 },
+    	rotation: { x: 2, y: 12, z: -90 }
+ 		},
+		"*-rampionleaf": {
+   	 	translation: { x: -2.3, y: -1.5, z: -1.2 },
+    	rotation: { x: 2, y: 12, z: -90 }
+ 		},
+		"*": {
+   	 	translation: { x: -2.4, y: -1.5, z: -1.6 },
+    	rotation: { x: 0, y: 0, z: -90 },
+    	scale: 0.31
+ 		}
+	}
+}

@@ -1,0 +1,50 @@
+{
+	code: "paynefondewe",
+	perishableProps: {
+		freshHours: { avg: 48 },
+		transitionHours: { avg: 12 },
+		transitionRatio: 1,
+		transitionedStack: { type: "item", code: "game:rot" }
+	},
+	shape: { base: "deartibusrusticis:block/food/meal/paynefoundewe" },
+	ingredients: [
+		{ 
+			code: "bread", 
+			validStacks: [  
+				{ "type": "item", "code": "game:bread-*-perfect" },
+				{ "type": "item", "code": "deartibusrusticis:herbalbread-*-perfect" }
+			],
+			minQuantity: 1,
+			maxQuantity: 1,
+			typeName: "bread"
+		},
+		{ 
+			code: "wine", 
+			validStacks: [  
+				 { type: "item", code: "deartibusrusticis:ciderportion-fig"}, { type: "item", code: "deartibusrusticis:ciderportion-quince"}, { type: "item", code: "game:ciderportion-apple"}, { type: "item", code: "game:ciderportion-peach"}, { type: "item", code: "game:ciderportion-mango"}, { type: "item", code: "game:ciderportion-cherry"}, { type: "item", code: "game:ciderportion-orange"}, { type: "item", code: "game:ciderportion-lychee"}, { type: "item", code: "game:ciderportion-pear"}, { type: "item", code: "game:ciderportion-saguaro"}, { type: "item", code: "game:ciderportion-blueberry"}, { type: "item", code: "game:ciderportion-cranberry"}, { type: "item", code: "game:ciderportion-pineapple"}, { type: "item", code: "game:ciderportion-raspberry"}, { type: "item", code: "game:ciderportion-redcurrant"}, { type: "item", code: "game:ciderportion-strawberry"}, { type: "item", code: "game:ciderportion-blackberry"}, { type: "item", code: "game:ciderportion-beautyberry"}, { type: "item", code: "game:ciderportion-cloudberry"}, { type: "item", code: "game:ciderportion-pomegranate"}, { type: "item", code: "game:ciderportion-whitecurrant"}, { type: "item", code: "game:ciderportion-mead"}, { type: "item", code: "game:ciderportion-cassava"}, { type: "item", code: "game:ciderportion-amaranth"}, { type: "item", code: "game:ciderportion-rye"}, { type: "item", code: "game:ciderportion-rice"}, { type: "item", code: "game:ciderportion-spelt"},
+			],
+			minQuantity: 1,
+			maxQuantity: 1,
+			typeName: "alcohol",
+			portionSizeLitres: 0.5
+		},
+		{ 
+			code: "honey", 
+			validStacks: [  { type: "item",  code: "game:honeyportion", "shapeElement": "bowl/base/*", "textureMapping": [ "vegetable", "paynefondewe" ]  },
+			],
+			minQuantity: 1,
+			maxQuantity: 1,
+			typeName: "topping",
+			portionSizeLitres: 0.2
+		},
+		{ 
+			code: "egg", 
+			validStacks: [   { type: "item",  code: "game:egg-chicken-raw" }, { type: "item",  code: "deartibusrusticis:flaxeggportion" },
+			],
+			minQuantity: 1,
+			maxQuantity: 1,
+			typeName: "egg",
+			portionSizeLitres: 0.2
+		}
+	]
+}

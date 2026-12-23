@@ -1,0 +1,409 @@
+[
+	{
+		enabled: false,
+		ingredientPattern: "WFC",
+		ingredients: {
+			"W": { 
+				type: "item", 
+				code: "deartibusrusticis:pastry-shells"
+			},
+			"F": { 
+				type: "item", 
+				code: "floralzonescaperegion:vegetable-*",
+                quantity: 1 
+			},
+            "C": { 
+				type: "item", 
+				code: "game:cheese-*-1slice",
+                quantity: 1 
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "vegetabletart",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:tart-vegetable-dough", quantity: 2  }
+	},
+	{
+		enabled: false,
+		ingredientPattern: "WFC",
+		ingredients: {
+			"W": { 
+				type: "item", 
+				code: "deartibusrusticis:pastry-shells"
+			},
+			"F": { 
+				type: "item", 
+				code: "floralzonescaperegion:fruit-*",
+                quantity: 1 
+			},
+            "C": { 
+				type: "item", 
+				code: "deartibusrusticis:processed-ginger",
+                quantity: 2 
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "fruittart",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:tart-fruit-dough", quantity: 2  }
+	},
+
+	{
+		enabled: false,
+		ingredientPattern: "WFC",
+		ingredients: {
+			"W": { 
+				type: "item", 
+				code: "deartibusrusticis:pastry-shells"
+			},
+			"F": { 
+				type: "item", 
+				code: "floralzonescaribbeanregion:vegetable-*",
+                quantity: 1 
+			},
+            "C": { 
+				type: "item", 
+				code: "game:cheese-*-1slice",
+                quantity: 1 
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "vegetabletart",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:tart-vegetable-dough", quantity: 2  }
+	},
+	{
+		enabled: false,
+		ingredientPattern: "WFC",
+		ingredients: {
+			"W": { 
+				type: "item", 
+				code: "deartibusrusticis:pastry-shells"
+			},
+			"F": { 
+				type: "item", 
+				code: "floralzonescaribbeanregion:fruit-*",
+                quantity: 1 
+			},
+            "C": { 
+				type: "item", 
+				code: "deartibusrusticis:processed-ginger",
+                quantity: 2 
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "fruittart",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:tart-fruit-dough", quantity: 2  }
+	},
+
+	{
+		enabled: false,
+		ingredientPattern: "WFC",
+		ingredients: {
+			"W": { 
+				type: "item", 
+				code: "deartibusrusticis:pastry-shells"
+			},
+			"F": { 
+				type: "item", 
+				code: "floralzonescentralaustralianregion:vegetable-*",
+                quantity: 1 
+			},
+            "C": { 
+				type: "item", 
+				code: "game:cheese-*-1slice",
+                quantity: 1 
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "vegetabletart",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:tart-vegetable-dough", quantity: 2  }
+	},
+	{
+		enabled: false,
+		ingredientPattern: "WFC",
+		ingredients: {
+			"W": { 
+				type: "item", 
+				code: "deartibusrusticis:pastry-shells"
+			},
+			"F": { 
+				type: "item", 
+				code: "floralzonescentralaustralianregion:fruit-*",
+                quantity: 1 
+			},
+            "C": { 
+				type: "item", 
+				code: "deartibusrusticis:processed-ginger",
+                quantity: 2 
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "fruittart",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:tart-fruit-dough", quantity: 2  }
+	},
+
+	{
+		enabled: false,
+		ingredientPattern: "WFC",
+		ingredients: {
+			"W": { 
+				type: "item", 
+				code: "deartibusrusticis:pastry-shells"
+			},
+			"F": { 
+				type: "item", 
+				code: "floralzonescircumborealregion:vegetable-*",
+                quantity: 1 
+			},
+            "C": { 
+				type: "item", 
+				code: "game:cheese-*-1slice",
+                quantity: 1 
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "vegetabletart",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:tart-vegetable-dough", quantity: 2  }
+	},
+	{
+		enabled: false,
+		ingredientPattern: "WFC",
+		ingredients: {
+			"W": { 
+				type: "item", 
+				code: "deartibusrusticis:pastry-shells"
+			},
+			"F": { 
+				type: "item", 
+				code: "floralzonescircumborealregion:fruit-*",
+                quantity: 1 
+			},
+            "C": { 
+				type: "item", 
+				code: "deartibusrusticis:processed-ginger",
+                quantity: 2 
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "fruittart",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:tart-fruit-dough", quantity: 2  }
+	},
+
+	{
+		enabled: false,
+		ingredientPattern: "WFC",
+		ingredients: {
+			"W": { 
+				type: "item", 
+				code: "deartibusrusticis:pastry-shells"
+			},
+			"F": { 
+				type: "item", 
+				code: "floralzonescosmopolitanregion:vegetable-*",
+                quantity: 1 
+			},
+            "C": { 
+				type: "item", 
+				code: "game:cheese-*-1slice",
+                quantity: 1 
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "vegetabletart",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:tart-vegetable-dough", quantity: 2  }
+	},
+	{
+		enabled: false,
+		ingredientPattern: "WFC",
+		ingredients: {
+			"W": { 
+				type: "item", 
+				code: "deartibusrusticis:pastry-shells"
+			},
+			"F": { 
+				type: "item", 
+				code: "floralzonescosmopolitanregion:fruit-*",
+                quantity: 1 
+			},
+            "C": { 
+				type: "item", 
+				code: "deartibusrusticis:processed-ginger",
+                quantity: 2 
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "fruittart",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:tart-fruit-dough", quantity: 2  }
+	},
+
+	{
+		enabled: false,
+		ingredientPattern: "WFC",
+		ingredients: {
+			"W": { 
+				type: "item", 
+				code: "deartibusrusticis:pastry-shells"
+			},
+			"F": { 
+				type: "item", 
+				code: "floralzoneseastasiaticregion:vegetable-*",
+                quantity: 1 
+			},
+            "C": { 
+				type: "item", 
+				code: "game:cheese-*-1slice",
+                quantity: 1 
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "vegetabletart",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:tart-vegetable-dough", quantity: 2  }
+	},
+	{
+		enabled: false,
+		ingredientPattern: "WFC",
+		ingredients: {
+			"W": { 
+				type: "item", 
+				code: "deartibusrusticis:pastry-shells"
+			},
+			"F": { 
+				type: "item", 
+				code: "floralzoneseastasiaticregion:fruit-*",
+                quantity: 1 
+			},
+            "C": { 
+				type: "item", 
+				code: "deartibusrusticis:processed-ginger",
+                quantity: 2 
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "fruittart",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:tart-fruit-dough", quantity: 2  }
+	},
+
+	{
+		enabled: false,
+		ingredientPattern: "WFC",
+		ingredients: {
+			"W": { 
+				type: "item", 
+				code: "deartibusrusticis:pastry-shells"
+			},
+			"F": { 
+				type: "item", 
+				code: "floralzonesmediterraneanregion:vegetable-*",
+                quantity: 1 
+			},
+            "C": { 
+				type: "item", 
+				code: "game:cheese-*-1slice",
+                quantity: 1 
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "vegetabletart",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:tart-vegetable-dough", quantity: 2  }
+	},
+	{
+		enabled: false,
+		ingredientPattern: "WFC",
+		ingredients: {
+			"W": { 
+				type: "item", 
+				code: "deartibusrusticis:pastry-shells"
+			},
+			"F": { 
+				type: "item", 
+				code: "floralzonesmediterraneanregion:fruit-*",
+                quantity: 1 
+			},
+            "C": { 
+				type: "item", 
+				code: "deartibusrusticis:processed-ginger",
+                quantity: 2 
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "fruittart",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:tart-fruit-dough", quantity: 2  }
+	},
+
+	{
+		enabled: false,
+		ingredientPattern: "WFC",
+		ingredients: {
+			"W": { 
+				type: "item", 
+				code: "deartibusrusticis:pastry-shells"
+			},
+			"F": { 
+				type: "item", 
+				code: "floralzonesneozeylandicregion:vegetable-*",
+                quantity: 1 
+			},
+            "C": { 
+				type: "item", 
+				code: "game:cheese-*-1slice",
+                quantity: 1 
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "vegetabletart",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:tart-vegetable-dough", quantity: 2  }
+	},
+	{
+		enabled: false,
+		ingredientPattern: "WFC",
+		ingredients: {
+			"W": { 
+				type: "item", 
+				code: "deartibusrusticis:pastry-shells"
+			},
+			"F": { 
+				type: "item", 
+				code: "floralzonesneozeylandicregion:fruit-*",
+                quantity: 1 
+			},
+            "C": { 
+				type: "item", 
+				code: "deartibusrusticis:processed-ginger",
+                quantity: 2 
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "fruittart",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:tart-fruit-dough", quantity: 2  }
+	},
+]

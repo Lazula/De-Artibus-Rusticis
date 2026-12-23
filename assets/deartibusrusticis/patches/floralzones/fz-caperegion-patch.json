@@ -30,7 +30,7 @@
 	{
 		"op": "addmerge",
 		"file": "deartibusrusticis:recipes/cooking/poach.json",
-		"path": "/ingredients/8/validStacks",
+		"path": "/ingredients/7/validStacks",
 		"value": [
 	        { "type": "item", "code": "floralzonescaperegion:vegetable-aloesuccotrina", "shapeElement": "bowl/vegetable1/*", "textureMapping": [ "vegetable", "group11" ] }
 		],
@@ -38,13 +38,57 @@
 	"dependsOn": [ { "modid": "floralzonescaperegion" } ]
 	},
 
-	//Meum Extract
+	//Berry Tart
 	{
-		"op": "replace", 
-        "file": "deartibusrusticis:recipes/barrel/meumextract.json",
-        "path": "/2/enabled",
+        "op": "addmerge",
+        "file": "recipes/grid/floralzones/tarts.json",
+        "path": "/0/enabled",
         "value": true,
-		"side": "server",
-		"dependsOn": [ { "modid": "floralzonescaperegion" } ]
-    }
+        "dependsOn": [{"modid": "floralzonescaperegion"}],
+        "side": "Server"
+    },
+    {
+        "op": "addmerge",
+        "file": "recipes/grid/floralzones/tarts.json",
+        "path": "/1/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "floralzonescaperegion"}],
+        "side": "Server"
+    },
+
+    //Fruit to Marshmallow
+	{
+    	"op": "addmerge",
+    	"path": "/2/ingredients/3/validStacks",
+    	"value": [
+			{ type: "item", code: "floralzonescaperegion:fruit-*"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/marshmallow.json",
+		"dependsOn": [{"modid": "floralzonescaperegion"}],
+    	"side": "Server"
+  	},
+
+	//Fruit to Sobre
+	{
+    	"op": "addmerge",
+    	"path": "/3/ingredients/1/validStacks",
+    	"value": [
+			{ type: "item", code: "floralzonescaperegion:fruit-*"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "floralzonescaperegion"}],
+    	"side": "Server"
+  	},
+
+	//Cottage Cheese Meal
+	{
+		"op": "addmerge",
+		"file": "deartibusrusticis:recipes/cooking/cottagecheesemeal.json",
+		"path": "/ingredients/3/validStacks",
+		"value": [
+            { "type": "item", "code": "floralzonescaperegion:fruit-*", "shapeElement": "bowl/fruit/*" }
+		],
+    "side": "server",
+	"dependsOn": [ { "modid": "floralzonescaperegion" } ]
+	}
 ]

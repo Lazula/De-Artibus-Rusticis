@@ -31,13 +31,13 @@ code: "gingerbread",
 	texture: { base: "item/food/baked/{type}gingerbread" },
     creativeinventory: { "general": ["*"], "deartibusrusticis": ["*"] },
     nutritionPropsByType: {
-		"*-flax": { satiety: 110, foodcategory: "Grain" },
-		"*-rice": { satiety: 200, foodcategory: "Grain" },
-		"*-spelt": { satiety: 185, foodcategory: "Grain" },
-		"*-rye": { satiety: 185, foodcategory: "Grain" },
-		"*-sunflower": { satiety: 185, foodcategory: "Grain" },
-		"*-cassava": { satiety: 185, foodcategory: "Grain" },
-		"*-amaranth": { satiety: 185, foodcategory: "Grain" }
+		"*-flax": { satiety: 150, foodcategory: "Grain" },
+		"*-rice": { satiety: 225, foodcategory: "Grain" },
+		"*-spelt": { satiety: 200, foodcategory: "Grain" },
+		"*-rye": { satiety: 200, foodcategory: "Grain" },
+		"*-sunflower": { satiety: 200, foodcategory: "Grain" },
+		"*-cassava": { satiety: 200, foodcategory: "Grain" },
+		"*-amaranth": { satiety: 200, foodcategory: "Grain" }
         },
     transitionablePropsByType: {
 	"*": [ {

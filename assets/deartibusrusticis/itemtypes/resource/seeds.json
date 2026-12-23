@@ -13,7 +13,7 @@
 	}],
 	"maxstacksize": 64,
 	"variantgroups": [ 
-        { code: "type", states: ["bearleek", "chives", "peas", "garlic", "horseradish", "leek", "beetroot", "lentils", "lettuce", "favabeans", "cucumber", "anise", "blackcumin", "chervil", "cress", "eruca", "estragon", "meum", "whitemustard"]},
+        { code: "type", states: ["bearleek", "chives", "peas", "garlic", "horseradish", "leek", "beetroot", "lentils", "lettuce", "favabeans", "cucumber", "anise", "blackcumin", "chervil", "cress", "eruca", "estragon", "meum", "whitemustard", "leafygoosefoot", "rampion", "skirret", "lovage", "marshmallow", "ginger"]},
 ],
 shape: { base: "game:item/resource/seeds/seedbag" },
 textures: {

@@ -1,0 +1,183 @@
+[
+	{
+		ingredientPattern: "WFE",
+		ingredients: {
+			"W": { 
+				type: "block", 
+				code: "game:woodbucket",
+                recipeAttributes: {
+                    requiresContent: { type: "item", code: "game:waterportion" },
+                    requiresLitres: 1
+			    }
+			},
+			"F": { 
+				type: "item", 
+				code: "game:flour-*", 
+				allowedVariants: [ "millet", "rice", "rye", "spelt", "cassava", "amaranth", "sunflower"],
+				name: "type"
+			},
+			"E": { 
+				type: "item", 
+				code: "game:egg-chicken-raw" 
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "pastry-shells",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:pastry-shells"  }
+	},
+	{
+		ingredientPattern: "WFE",
+		ingredients: {
+			"W": { 
+				type: "block", 
+				code: "game:bowl-*-fired",
+                recipeAttributes: {
+                    requiresContent: { type: "item", code: "game:waterportion" },
+                    requiresLitres: 1
+			    }
+			},
+			"F": { 
+				type: "item", 
+				code: "game:flour-*", 
+				allowedVariants: [ "millet", "rice", "rye", "spelt", "cassava", "amaranth", "sunflower"],
+				name: "type"
+			},
+			"E": { 
+				type: "item", 
+				code: "game:egg-chicken-raw" 
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "pastry-shells",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:pastry-shells"  }
+	},
+	{
+		ingredientPattern: "WFE",
+		ingredients: {
+			"W": { 
+				type: "block", 
+				code: "game:jug-*-fired",
+                recipeAttributes: {
+                    requiresContent: { type: "item", code: "game:waterportion" },
+                    requiresLitres: 1
+			    }
+			},
+			"F": { 
+				type: "item", 
+				code: "game:flour-*", 
+				allowedVariants: [ "millet", "rice", "rye", "spelt", "cassava", "amaranth", "sunflower"],
+				name: "type"
+			},
+			"E": { 
+				type: "item", 
+				code: "game:egg-chicken-raw" 
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "pastry-shells",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:pastry-shells"  }
+	},
+
+	{
+		ingredientPattern: "WFE",
+		ingredients: {
+			"W": { 
+				type: "block", 
+				code: "game:woodbucket",
+                recipeAttributes: {
+                    requiresContent: { type: "item", code: "game:waterportion" },
+                    requiresLitres: 1
+			    }
+			},
+			"F": { 
+				type: "item", 
+				code: "game:flour-*", 
+				allowedVariants: [ "millet", "rice", "rye", "spelt", "cassava", "amaranth", "sunflower"],
+				name: "type"
+			},
+			"E": { 
+				type: "item", 
+				code: "game:bowl-*-fired",
+				recipeAttributes: {
+                    requiresContent: { type: "item", code: "deartibusrusticis:flaxeggportion" },
+                    requiresLitres: 0.2 
+				}
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "pastry-shells",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:pastry-shells"  }
+	},
+	{
+		ingredientPattern: "WFE",
+		ingredients: {
+			"W": { 
+				type: "block", 
+				code: "game:bowl-*-fired",
+                recipeAttributes: {
+                    requiresContent: { type: "item", code: "game:waterportion" },
+                    requiresLitres: 1
+			    }
+			},
+			"F": { 
+				type: "item", 
+				code: "game:flour-*", 
+				allowedVariants: [ "millet", "rice", "rye", "spelt", "cassava", "amaranth", "sunflower"],
+				name: "type"
+			},
+			"E": { 
+				type: "item", 
+				code: "game:bowl-*-fired",
+				recipeAttributes: {
+                    requiresContent: { type: "item", code: "deartibusrusticis:flaxeggportion" },
+                    requiresLitres: 0.2 
+					}
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "pastry-shells",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:pastry-shells"  }
+	},
+	{
+		ingredientPattern: "WFE",
+		ingredients: {
+			"W": { 
+				type: "block", 
+				code: "game:jug-*-fired",
+                recipeAttributes: {
+                    requiresContent: { type: "item", code: "game:waterportion" },
+                    requiresLitres: 1
+			    }
+			},
+			"F": { 
+				type: "item", 
+				code: "game:flour-*", 
+				allowedVariants: [ "millet", "rice", "rye", "spelt", "cassava", "amaranth", "sunflower"],
+				name: "type"
+			},
+			"E": { 
+				type: "item", 
+				code: "game:bowl-*-fired",
+				recipeAttributes: {
+                    requiresContent: { type: "item", code: "deartibusrusticis:flaxeggportion" },
+                    requiresLitres: 0.2 
+				}
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "pastry-shells",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:pastry-shells"  }
+	}
+]

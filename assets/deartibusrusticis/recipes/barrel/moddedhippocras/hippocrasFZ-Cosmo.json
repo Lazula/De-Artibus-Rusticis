@@ -1,0 +1,42 @@
+[
+  	{
+		enabled: false,
+		code: "hippocras",
+		sealHours: 12,
+		ingredients: [
+			{ type: "item", code: "floralzonescosmopolitanregion:ciderportion-caricapapaya",  litres: 10 },
+			{ type: "item", code: "deartibusrusticis:blend-douce", quantity: 1 }
+		],
+		output: { type: "item", code: "deartibusrusticis:hippocrasportion-caricapapaya", litres: 10 }
+	},
+	{
+		enabled: false,
+		code: "hippocras",
+		sealHours: 12,
+		ingredients: [
+			{ type: "item", code: "floralzonescosmopolitanregion:ciderportion-cucurbitaficifolia",  litres: 10 },
+			{ type: "item", code: "deartibusrusticis:blend-douce", quantity: 1 }
+		],
+		output: { type: "item", code: "deartibusrusticis:hippocrasportion-cucurbitaficifolia", litres: 10 }
+	},
+	{
+		enabled: false,
+		code: "hippocras",
+		sealHours: 12,
+		ingredients: [
+			{ type: "item", code: "floralzonescosmopolitanregion:ciderportion-empetrumnigrum",  litres: 10 },
+			{ type: "item", code: "deartibusrusticis:blend-douce", quantity: 1 }
+		],
+		output: { type: "item", code: "deartibusrusticis:hippocrasportion-empetrumnigrum", litres: 10 }
+	},
+	{
+		enabled: false,
+		code: "hippocras",
+		sealHours: 12,
+		ingredients: [
+			{ type: "item", code: "floralzonescosmopolitanregion:ciderportion-juniperuscommunis",  litres: 10 },
+			{ type: "item", code: "deartibusrusticis:blend-douce", quantity: 1 }
+		],
+		output: { type: "item", code: "deartibusrusticis:hippocrasportion-juniperuscommunis", litres: 10 }
+	}
+]

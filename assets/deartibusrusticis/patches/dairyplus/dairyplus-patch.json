@@ -61,5 +61,174 @@
 		],
     "side": "server",
     "dependsOn": [ { "modid": "dairyplus" } ]
-	}
+	},
+
+	//Arbolettys
+	{
+		"op": "addmerge",
+		"file": "deartibusrusticis:recipes/cooking/arbolettys.json",
+		"path": "/ingredients/0/validStacks",
+		"value": [
+            { "type": "item", "code": "dairyplus:soymilk", shapeElement: "bowl/main/*", textureMapping: ["grain", "arbolettys"] },
+			{ "type": "item", "code": "dairyplus:skimmilk", shapeElement: "bowl/main/*", textureMapping: ["grain", "arbolettys"] },
+			{ "type": "item", "code": "dairyplus:condensedmilk",  shapeElement: "bowl/main/*", textureMapping: ["grain", "arbolettys"] },
+			{ "type": "item", "code": "dairyplus:curd-skim",  shapeElement: "bowl/main/*", textureMapping: ["grain", "arbolettys"] },
+			{ "type": "item", "code": "dairyplus:curd-whole",  shapeElement: "bowl/main/*", textureMapping: ["grain", "arbolettys"] },
+			{ "type": "item", "code": "dairyplus:cream",  shapeElement: "bowl/main/*", textureMapping: ["grain", "arbolettys"] }
+		],
+    "side": "server",
+    "dependsOn": [ { "modid": "dairyplus" } ]
+	},
+	{
+		"op": "addmerge",
+		"file": "deartibusrusticis:recipes/cooking/arbolettys.json",
+		"path": "/ingredients/2/validStacks",
+		"value": [
+            { "type": "item", "code": "dairyplus:brunost" },
+			{ "type": "item", "code": "dairyplus:curd-whole" },
+			{ "type": "item", "code": "dairyplus:curd-skim" },
+			{ "type": "item", "code": "dairyplus:feta" },
+			{ "type": "item", "code": "dairyplus:mozzaball" },
+			{ "type": "item", "code": "dairyplus:provaloneslice-fresh" },
+			{ "type": "item", "code": "dairyplus:provaloneslice-aged" },
+			{ "type": "item", "code": "dairyplus:ricotta" }
+		],
+    "side": "server",
+    "dependsOn": [ { "modid": "dairyplus" } ]
+	},
+
+	//Pynnonade
+	{
+		"op": "addmerge",
+		"file": "deartibusrusticis:recipes/cooking/pynnonade.json",
+		"path": "/ingredients/2/validStacks",
+		"value": [
+            { "type": "item", "code": "dairyplus:soymilk",  shapeElement: "bowl/main/*", textureMapping: ["grain", "pynnonade"] },
+			{ "type": "item", "code": "dairyplus:skimmilk",  shapeElement: "bowl/main/*", textureMapping: ["grain", "pynnonade"] },
+			{ "type": "item", "code": "dairyplus:condensedmilk",  shapeElement: "bowl/main/*", textureMapping: ["grain", "pynnonade"] },
+			{ "type": "item", "code": "dairyplus:curd-skim",  shapeElement: "bowl/main/*", textureMapping: ["grain", "pynnonade"] },
+			{ "type": "item", "code": "dairyplus:curd-whole",  shapeElement: "bowl/main/*", textureMapping: ["grain", "pynnonade"] },
+			{ "type": "item", "code": "dairyplus:cream",  shapeElement: "bowl/main/*", textureMapping: ["grain", "pynnonade"] }
+		],
+    "side": "server",
+    "dependsOn": [ { "modid": "dairyplus" } ]
+	},
+
+	//Roasted Nuts
+	{
+		"op": "addmerge",
+		"file": "deartibusrusticis:recipes/cooking/roastednutsmeal.json",
+		"path": "/ingredients/3/validStacks",
+		"value": [
+            { "type": "item", "code": "dairyplus:butter-unsalted"},
+			{ "type": "item", "code": "dairyplus:butter-salted"},
+			{ "type": "item", "code": "dairyplus:butter-veggie"},
+			{ "type": "item", "code": "dairyplus:butter-saltedveggie"}
+		],
+    "side": "server",
+    "dependsOn": [ { "modid": "dairyplus" } ]
+	},
+
+	//Butter to Fig Roast
+	{
+    	"op": "addmerge",
+    	"path": "/0/ingredients/3/validStacks",
+    	"value": [
+			{ "type": "item", "code": "dairyplus:butter-unsalted"},
+			{ "type": "item", "code": "dairyplus:butter-salted"},
+			{ "type": "item", "code": "dairyplus:butter-veggie"},
+			{ "type": "item", "code": "dairyplus:butter-saltedveggie"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/fig-roast.json",
+		"dependsOn": [{"modid": "dairyplus"}],
+    	"side": "Server"
+  	},
+
+	//Butter to Sauces
+	{
+    	"op": "addmerge",
+    	"path": "/5/ingredients/3/validStacks",
+    	"value": [
+			{ "type": "item", "code": "dairyplus:butter-unsalted"},
+			{ "type": "item", "code": "dairyplus:butter-salted"},
+			{ "type": "item", "code": "dairyplus:butter-veggie"},
+			{ "type": "item", "code": "dairyplus:butter-saltedveggie"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "dairyplus"}],
+    	"side": "Server"
+  	},
+
+	//Clarified Butter to Sauces
+	{
+    	"op": "addmerge",
+    	"path": "/5/ingredients/3/validStacks",
+    	"value": [
+			{ "type": "item", "code": "dairyplus:ghee"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "dairyplus"}],
+    	"side": "Server"
+  	},
+
+	//Cream to Sauces
+	{
+    	"op": "addmerge",
+    	"path": "/5/ingredients/0/validStacks",
+    	"value": [
+			{ "type": "item", "code": "dairyplus:cream"},
+			{ "type": "item", "code": "dairyplus:soymilk"},
+			{ "type": "item", "code": "dairyplus:skimmilk"},
+			{ "type": "item", "code": "dairyplus:condensedmilk"},
+			{ "type": "item", "code": "dairyplus:curd-skim"},
+			{ "type": "item", "code": "dairyplus:curd-whole"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "dairyplus"}],
+    	"side": "Server"
+  	},
+
+	//Fruit Vinegar to Sauces
+	{
+    	"op": "addmerge",
+    	"path": "/1/ingredients/1/validStacks",
+    	"value": [
+			{ "type": "item", "code": "dairyplus:fruitvinegar"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "dairyplus"}],
+    	"side": "Server"
+  	},
+	{
+    	"op": "addmerge",
+    	"path": "/2/ingredients/1/validStacks",
+    	"value": [
+			{ "type": "item", "code": "dairyplus:fruitvinegar"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "dairyplus"}],
+    	"side": "Server"
+  	},
+
+	//Fruit Vinegar to Almond Butter
+	{
+    	"op": "addmerge",
+    	"path": "/1/ingredients/1/validStacks",
+    	"value": [
+			{ "type": "item", "code": "dairyplus:fruitvinegar"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/substitutes.json",
+		"dependsOn": [{"modid": "dairyplus"}],
+    	"side": "Server"
+  	},
+
+	//Tarts
+	{
+        "op": "addmerge",
+        "file": "recipes/grid/moddedtarts/tarts.json",
+        "path": "/4/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "dairyplus"}],
+        "side": "Server"
+    }
 ]

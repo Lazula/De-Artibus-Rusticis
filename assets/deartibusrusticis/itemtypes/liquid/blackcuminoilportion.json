@@ -25,6 +25,16 @@
 				health: 5,
 				foodcategory: "NoNutrition"
 			}
+		},
+		seasoningProps: {
+			sound: "game:sounds/effect/water-fill2.ogg",
+			isLiquid: true,
+			portionSizeLitres: 0.1,
+			recipeCodeBlacklist: true,
+			recipeCodes: ["jam", "arbolettys", "cottagecheesemeal", "pynnonade", "paynefondewe"],
+			nutritionPropertiesByType: {
+				"*": { satiety: 80, foodcategory: "NoNutrition" }
+			}
 		}
 	},
 	shape: { base: "game:item/liquid" },

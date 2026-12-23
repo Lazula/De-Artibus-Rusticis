@@ -55,7 +55,7 @@
 		],
 		"*-5": [
 			{ type: "item", code: "herb-garlic", quantity: { avg: 5, var: 1}  },
-			{ type: "item", code: "seeds-garlic", quantity: { avg: 0.8  }  },
+			{ type: "item", code: "seeds-garlic", quantity: { avg: 0.99  }  },
 		],
 		"*-6": [
 			{ type: "item", code: "vegetable-garlic", quantity: { avg: 3, var: 1 }  },

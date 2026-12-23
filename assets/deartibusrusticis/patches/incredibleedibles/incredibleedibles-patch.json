@@ -25,6 +25,81 @@
     "side": "server",
 	"dependsOn": [ { "modid": "mightywalnut" } ]
 	},
+	//Roasted Nuts
+	{
+		"op": "addmerge",
+		"file": "deartibusrusticis:recipes/cooking/roastednutsmeal.json",
+		"path": "/ingredients/0/validStacks",
+		"value": [
+            { "type": "item", "code": "mightywalnut:walnut-roasted", "shapeElement": "bowl/nutbase1/*", "textureMapping": [ "vegetable", "group15" ] }
+		],
+    "side": "server",
+	"dependsOn": [ { "modid": "mightywalnut" } ]
+	},
+	{
+		"op": "addmerge",
+		"file": "deartibusrusticis:recipes/cooking/roastednutsmeal.json",
+		"path": "/ingredients/1/validStacks",
+		"value": [
+            { "type": "item", "code": "mightywalnut:walnut-roasted", "shapeElement": "bowl/nutbase1/*", "textureMapping": [ "vegetable", "group15" ] }
+		],
+    "side": "server",
+	"dependsOn": [ { "modid": "mightywalnut" } ]
+	},
+	{
+		"op": "addmerge",
+		"file": "deartibusrusticis:recipes/cooking/roastednutsmeal.json",
+		"path": "/ingredients/2/validStacks",
+		"value": [
+            { "type": "item", "code": "mightywalnut:walnut-roasted", "shapeElement": "bowl/nutbase1/*", "textureMapping": [ "vegetable", "group15" ] }
+		],
+    "side": "server",
+	"dependsOn": [ { "modid": "mightywalnut" } ]
+	},
+
+	//Pynnonade
+	{
+		"op": "addmerge",
+		"file": "deartibusrusticis:recipes/cooking/pynnonade.json",
+		"path": "/ingredients/0/validStacks",
+		"value": [
+            { "type": "item", "code": "mightywalnut:walnut-roasted", "shapeElement": "bowl/nuts1/*", "textureMapping": [ "vegetable", "group15" ] }
+		],
+    "side": "server",
+	"dependsOn": [ { "modid": "mightywalnut" } ]
+	},
+	{
+		"op": "addmerge",
+		"file": "deartibusrusticis:recipes/cooking/pynnonade.json",
+		"path": "/ingredients/1/validStacks",
+		"value": [
+            { "type": "item", "code": "mightywalnut:walnut-roasted", "shapeElement": "bowl/nuts2/*", "textureMapping": [ "vegetable", "group15" ] }
+		],
+    "side": "server",
+	"dependsOn": [ { "modid": "mightywalnut" } ]
+	},
+
+	//Cottage Cheese Meal
+	{
+		"op": "addmerge",
+		"file": "deartibusrusticis:recipes/cooking/cottagecheesemeal.json",
+		"path": "/ingredients/1/validStacks",
+		"value": [
+            { "type": "item", "code": "mightywalnut:walnut-roasted", "shapeElement": "bowl/nuts/*", "textureMapping": [ "vegetable", "group15" ] }
+		],
+    "side": "server",
+	"dependsOn": [ { "modid": "mightywalnut" } ]
+	},
+
+	//Walnut Tart
+	{
+        "op": "addmerge",
+        "file": "recipes/grid/moddedtarts/tarts.json",
+        "path": "/0/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "mightywalnut"}],
+        "side": "Server"
+    },
 
     //Gourd
     //Sauerkraut
@@ -52,6 +127,28 @@
     "side": "server",
 	"dependsOn": [ { "modid": "incrediblegourd" } ]
 	},
+	//Cottage Cheese Meal
+	{
+		"op": "addmerge",
+		"file": "deartibusrusticis:recipes/cooking/cottagecheesemeal.json",
+		"path": "/ingredients/1/validStacks",
+		"value": [
+            { "type": "item", "code": "incrediblegourd:pumpkinseed-raw", "shapeElement": "bowl/nuts/*", "textureMapping": [ "vegetable", "group12" ] },
+            { "type": "item", "code": "incrediblegourd:pumpkinseed-roasted", "shapeElement": "bowl/nuts/*", "textureMapping": [ "vegetable", "group12" ] }
+		],
+    "side": "server",
+	"dependsOn": [ { "modid": "incrediblegourd" } ]
+	},
+
+	//Pumpkin Tart
+	{
+        "op": "addmerge",
+        "file": "recipes/grid/moddedtarts/tarts.json",
+        "path": "/1/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "incrediblegourd"}],
+        "side": "Server"
+    },
 
     //Outstanding Ebony
     //Sauerkraut
@@ -100,6 +197,159 @@
 	"dependsOn": [ { "modid": "outstandingebony" } ]
 	},
 	
+	//Ebony Tart
+	{
+        "op": "addmerge",
+        "file": "recipes/grid/moddedtarts/tarts.json",
+        "path": "/2/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "outstandingebony"}],
+        "side": "Server"
+    },
+
+	//Fruit to Marshmallow
+	{
+    	"op": "addmerge",
+    	"path": "/2/ingredients/3/validStacks/-",
+    	"value": { type: "item", code: "outstandingebony:fruit-ebony" },
+    	"file": "deartibusrusticis:recipes/cooking/marshmallow.json",
+		"dependsOn": [{"modid": "outstandingebony"}],
+    	"side": "Server"
+  	},
+
+	//Fruit to Sobre
+	{
+    	"op": "addmerge",
+    	"path": "/3/ingredients/1/validStacks/-",
+    	"value": { type: "item", code: "outstandingebony:fruit-ebony" },
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "outstandingebony"}],
+    	"side": "Server"
+  	},
+
+	//Hippocras
+	{
+        "op": "addmerge",
+        "file": "recipes/barrel/moddedhippocras/hippocrasIE.json",
+        "path": "/0/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "outstandingebony"}],
+        "side": "Server"
+    },
+	{
+        "op": "addmerge",
+        "file": "itemtypes/liquid/moddedhippocras/hippocrasIE.json",
+        "path": "/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "outstandingebony"}],
+        "side": "Server"
+    },
+
+
+	//Cottage Cheese Meal
+	{
+		"op": "addmerge",
+		"file": "deartibusrusticis:recipes/cooking/cottagecheesemeal.json",
+		"path": "/ingredients/2/validStacks",
+		"value": [
+            { "type": "item", "code": "outstandingebony:fruit-ebony", "shapeElement": "bowl/berries/*", "textureMapping": [ "fruit", "fruit-ebony" ] }
+		],
+    "side": "server",
+	"dependsOn": [ { "modid": "outstandingebony" } ]
+	},
+	{
+		"op": "addmerge",
+		"file": "deartibusrusticis:recipes/cooking/cottagecheesemeal.json",
+		"path": "/ingredients/3/validStacks",
+		"value": [
+            { "type": "item", "code": "outstandingebony:fruit-ebony", "shapeElement": "bowl/fruit/*", "textureMapping": [ "fruit", "fruit-ebony" ] }
+		],
+    "side": "server",
+	"dependsOn": [ { "modid": "outstandingebony" } ]
+	},
+
+	//Alcohol to Fig-Roast
+	{
+    	"op": "addmerge",
+    	"path": "/0/ingredients/2/validStacks/-",
+    	"value": { type: "item", code: "outstandingebony:ciderportion-ebony" },
+    	"file": "deartibusrusticis:recipes/cooking/fig-roast.json",
+		"dependsOn": [{"modid": "outstandingebony"}],
+    	"side": "Server"
+  	},
+
+	//Alcohol to Sauces
+	{
+    	"op": "addmerge",
+    	"path": "/0/ingredients/3/validStacks/-",
+    	"value": { type: "item", code: "outstandingebony:ciderportion-ebony" },
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "outstandingebony"}],
+    	"side": "Server"
+  	},
+	{
+    	"op": "addmerge",
+    	"path": "/1/ingredients/3/validStacks/-",
+    	"value": { type: "item", code: "outstandingebony:ciderportion-ebony" },
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "outstandingebony"}],
+    	"side": "Server"
+  	},
+	{
+    	"op": "addmerge",
+    	"path": "/2/ingredients/3/validStacks/-",
+    	"value": { type: "item", code: "outstandingebony:ciderportion-ebony" },
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "outstandingebony"}],
+    	"side": "Server"
+  	},
+	{
+    	"op": "addmerge",
+    	"path": "/3/ingredients/3/validStacks/-",
+    	"value": { type: "item", code: "outstandingebony:ciderportion-ebony" },
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "outstandingebony"}],
+    	"side": "Server"
+  	},
+	{
+    	"op": "addmerge",
+    	"path": "/6/ingredients/2/validStacks/-",
+    	"value": { type: "item", code: "outstandingebony:ciderportion-ebony" },
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "outstandingebony"}],
+    	"side": "Server"
+  	},
+	{
+    	"op": "addmerge",
+    	"path": "/8/ingredients/2/validStacks/-",
+    	"value": { type: "item", code: "outstandingebony:ciderportion-ebony" },
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "outstandingebony"}],
+    	"side": "Server"
+  	},
+
+	//Alcohol to Almond Butter
+	{
+    	"op": "addmerge",
+    	"path": "/1/ingredients/1/validStacks/-",
+    	"value": { type: "item", code: "outstandingebony:ciderportion-ebony" },
+    	"file": "deartibusrusticis:recipes/cooking/substitutes.json",
+		"dependsOn": [{"modid": "outstandingebony"}],
+    	"side": "Server"
+  	},
+
+	//Alcohol to Payne Fondewe
+	{
+		"op": "addmerge",
+		"file": "deartibusrusticis:recipes/cooking/paynefondewe.json",
+		"path": "/ingredients/1/validStacks",
+		"value": [
+            { "type": "item", "code": "outstandingebony:ciderportion-ebony" }
+		],
+    "side": "server",
+	"dependsOn": [ { "modid": "outstandingebony" } ]
+	},
+
 	//Meum Extract
 	{
 		"op": "replace", 

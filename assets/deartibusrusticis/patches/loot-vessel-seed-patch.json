@@ -6,7 +6,13 @@
           "deartibusrusticis:seeds-peas",
           "deartibusrusticis:seeds-lentils",
           "deartibusrusticis:seeds-favabeans",
-          "deartibusrusticis:seeds-cucumber"
+          "deartibusrusticis:seeds-cucumber",
+          "deartibusrusticis:seeds-leafygoosefoot",
+          "deartibusrusticis:seeds-rampion",
+          "deartibusrusticis:seeds-lovage",
+          "deartibusrusticis:seeds-marshmallow",
+          "deartibusrusticis:seeds-skirret",
+          "deartibusrusticis:seeds-ginger"
     ],
     "file": "game:blocktypes/clay/lootvessel.json",
     "side": "Server"

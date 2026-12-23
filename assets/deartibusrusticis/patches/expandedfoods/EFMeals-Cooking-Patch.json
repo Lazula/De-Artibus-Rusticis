@@ -38,41 +38,6 @@
     "side": "server",
 	"dependsOn": [ { "modid": "efmealsmodule" } ]
 	},
-    {
-		"op": "addmerge",
-		"file": "efmealsmodule:recipes/cooking/compote.json",
-		"path": "/ingredients/-",
-		"value": {
-      "code": "dar-seasoning",
-      "validStacks": [
-        { "type": "item", "code": "deartibusrusticis:herb-anise"},
-        { "type": "item", "code": "deartibusrusticis:herb-bearleek"},
-        { "type": "item", "code": "deartibusrusticis:herb-chervil"},
-        { "type": "item", "code": "deartibusrusticis:herb-chives"},
-        { "type": "item", "code": "deartibusrusticis:herb-cress"},
-        { "type": "item", "code": "deartibusrusticis:herb-eruca"},
-        { "type": "item", "code": "deartibusrusticis:herb-estragon"},
-        { "type": "item", "code": "deartibusrusticis:herb-garlic"},
-        { "type": "item", "code": "deartibusrusticis:herb-meum"},
-        { "type": "item", "code": "deartibusrusticis:herb-whitemustard"},
-        { "type": "item", "code": "deartibusrusticis:spice-anise"},
-        { "type": "item", "code": "deartibusrusticis:spice-bearleek"},
-        { "type": "item", "code": "deartibusrusticis:spice-blackcumin"},
-        { "type": "item", "code": "deartibusrusticis:spice-chervil"},
-        { "type": "item", "code": "deartibusrusticis:spice-cress"},
-        { "type": "item", "code": "deartibusrusticis:spice-eruca"},
-        { "type": "item", "code": "deartibusrusticis:spice-meum"},
-        { "type": "item", "code": "deartibusrusticis:spice-whitemustard"},
-        { "type": "item", "code": "deartibusrusticis:blend-simple"}
-      ],
-      "minQuantity": 0,
-      "maxQuantity": 1,
-      "typeName": "dar-seasoning"
-    },
-    "side": "server",
-	"dependsOn": [ { "modid": "efmealsmodule" } ]
-	},
-
     //Yogurt
     {
 		"op": "addmerge",
@@ -82,40 +47,6 @@
 	        { "type": "item", "code": "deartibusrusticis:gelatin-cucumber", "shapeElement": "bowl/topping/*", "textureMapping": [ "topping", "applegelatin" ] },
             { "type": "item", "code": "deartibusrusticis:gelatin-beetroot", "shapeElement": "bowl/topping/*", "textureMapping": [ "topping", "cherrygelatin" ] }
 		],
-    "side": "server",
-	"dependsOn": [ { "modid": "efmealsmodule" } ]
-	},
-    {
-		"op": "addmerge",
-		"file": "efmealsmodule:recipes/mixing/yogurtmeal.json",
-		"path": "/ingredients/-",
-	    "value": {
-            "code": "dar-seasoning",
-            "validStacks": [
-                { "type": "item", "code": "deartibusrusticis:herb-anise"},
-                { "type": "item", "code": "deartibusrusticis:herb-bearleek"},
-                { "type": "item", "code": "deartibusrusticis:herb-chervil"},
-                { "type": "item", "code": "deartibusrusticis:herb-chives"},
-                { "type": "item", "code": "deartibusrusticis:herb-cress"},
-                { "type": "item", "code": "deartibusrusticis:herb-eruca"},
-                { "type": "item", "code": "deartibusrusticis:herb-estragon"},
-                { "type": "item", "code": "deartibusrusticis:herb-garlic"},
-                { "type": "item", "code": "deartibusrusticis:herb-meum"},
-                { "type": "item", "code": "deartibusrusticis:herb-whitemustard"},
-                { "type": "item", "code": "deartibusrusticis:spice-anise"},
-                { "type": "item", "code": "deartibusrusticis:spice-bearleek"},
-                { "type": "item", "code": "deartibusrusticis:spice-blackcumin"},
-                { "type": "item", "code": "deartibusrusticis:spice-chervil"},
-                { "type": "item", "code": "deartibusrusticis:spice-cress"},
-                { "type": "item", "code": "deartibusrusticis:spice-eruca"},
-                { "type": "item", "code": "deartibusrusticis:spice-meum"},
-                { "type": "item", "code": "deartibusrusticis:spice-whitemustard"},
-                { "type": "item", "code": "deartibusrusticis:blend-simple"}
-            ],
-      "minQuantity": 0,
-      "maxQuantity": 1,
-      "typeName": "dar-seasoning"
-    },
     "side": "server",
 	"dependsOn": [ { "modid": "efmealsmodule" } ]
 	},
@@ -149,7 +80,6 @@
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-beetroot", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-cucumber", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-leek", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:vegetable-shreddedlettuce", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-peas", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-favabeans", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "favabeans" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledgarlic", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "garlic" ] },
@@ -157,7 +87,6 @@
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledbeetroot", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledcucumber", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledleek", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:pickledvegetable-shreddedlettuce", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-pickledpeas", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-pickledfavabeans", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "favabeans" ] },
             { "type": "item", "code": "deartibusrusticis:cookedchoppedvegetable-garlic-*", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "garlic" ] },
@@ -165,7 +94,6 @@
             { "type": "item", "code": "deartibusrusticis:cookedchoppedvegetable-beetroot-*", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:cookedchoppedvegetable-cucumber-*", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:cookedchoppedvegetable-leek-*", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:cookedvegetable-shreddedlettuce-*", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:cookedchoppedlegume-peas-*", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:cookedchoppedlegume-favabeans-*", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "favabeans" ] },
             { "type": "item", "code": "deartibusrusticis:cookedchoppedvegetable-pickledgarlic-*", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "garlic" ] },
@@ -173,7 +101,6 @@
             { "type": "item", "code": "deartibusrusticis:cookedchoppedvegetable-pickledbeetroot-*", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:cookedchoppedvegetable-pickledcucumber-*", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:cookedchoppedvegetable-pickledleek-*", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:cookedvegetable-pickledshreddedlettuce-*", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:cookedchoppedlegume-pickledpeas-*", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:cookedchoppedlegume-pickledfavabeans-*", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "favabeans" ] }
 		],
@@ -208,7 +135,6 @@
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-beetroot", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-cucumber", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-leek", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:vegetable-shreddedlettuce", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-peas", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-favabeans", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "favabeans" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledgarlic", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "garlic" ] },
@@ -216,7 +142,6 @@
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledbeetroot", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledcucumber", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledleek", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:pickledvegetable-shreddedlettuce", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-pickledpeas", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-pickledfavabeans", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "favabeans" ] }
 		],
@@ -230,40 +155,6 @@
 		"value": [
             { "type": "item", "code": "deartibusrusticis:blackcuminoilportion",  "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "blackcuminoil"]}
 		],
-    "side": "server",
-	"dependsOn": [ { "modid": "efmealsmodule" } ]
-	},
-    {
-		"op": "addmerge",
-		"file": "efmealsmodule:recipes/cooking/augratin.json",
-		"path": "/ingredients/-",
-	    "value": {
-            "code": "dar-seasoning",
-            "validStacks": [
-                { "type": "item", "code": "deartibusrusticis:herb-anise"},
-                { "type": "item", "code": "deartibusrusticis:herb-bearleek"},
-                { "type": "item", "code": "deartibusrusticis:herb-chervil"},
-                { "type": "item", "code": "deartibusrusticis:herb-chives"},
-                { "type": "item", "code": "deartibusrusticis:herb-cress"},
-                { "type": "item", "code": "deartibusrusticis:herb-eruca"},
-                { "type": "item", "code": "deartibusrusticis:herb-estragon"},
-                { "type": "item", "code": "deartibusrusticis:herb-garlic"},
-                { "type": "item", "code": "deartibusrusticis:herb-meum"},
-                { "type": "item", "code": "deartibusrusticis:herb-whitemustard"},
-                { "type": "item", "code": "deartibusrusticis:spice-anise"},
-                { "type": "item", "code": "deartibusrusticis:spice-bearleek"},
-                { "type": "item", "code": "deartibusrusticis:spice-blackcumin"},
-                { "type": "item", "code": "deartibusrusticis:spice-chervil"},
-                { "type": "item", "code": "deartibusrusticis:spice-cress"},
-                { "type": "item", "code": "deartibusrusticis:spice-eruca"},
-                { "type": "item", "code": "deartibusrusticis:spice-meum"},
-                { "type": "item", "code": "deartibusrusticis:spice-whitemustard"},
-                { "type": "item", "code": "deartibusrusticis:blend-simple"}
-            ],
-      "minQuantity": 0,
-      "maxQuantity": 1,
-      "typeName": "dar-seasoning"
-    },
     "side": "server",
 	"dependsOn": [ { "modid": "efmealsmodule" } ]
 	},
@@ -297,7 +188,6 @@
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-beetroot", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-cucumber", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-leek", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:vegetable-shreddedlettuce", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-peas", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-favabeans", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "favabeans" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledgarlic", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "garlic" ] },
@@ -305,7 +195,6 @@
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledbeetroot", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledcucumber", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledleek", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:pickledvegetable-shreddedlettuce", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-pickledpeas", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-pickledfavabeans", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "favabeans" ] },
             { "type": "item", "code": "deartibusrusticis:cookedchoppedvegetable-garlic-*", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "garlic" ] }
@@ -341,7 +230,6 @@
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-beetroot", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-cucumber", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-leek", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:vegetable-shreddedlettuce", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-peas", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-favabeans", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "favabeans" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledgarlic", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "garlic" ] },
@@ -349,7 +237,6 @@
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledbeetroot", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledcucumber", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledleek", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:pickledvegetable-shreddedlettuce", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-pickledpeas", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "peas" ] }
 		],
     "side": "server",
@@ -383,7 +270,6 @@
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-beetroot", "shapeElement": "bowl/vegetable 3/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-cucumber", "shapeElement": "bowl/vegetable 3/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-leek", "shapeElement": "bowl/vegetable 3/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:vegetable-shreddedlettuce", "shapeElement": "bowl/vegetable 3/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-peas", "shapeElement": "bowl/vegetable 3/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-favabeans", "shapeElement": "bowl/vegetable 3/*", "textureMapping": [ "vegetable", "favabeans" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledgarlic", "shapeElement": "bowl/vegetable 3/*", "textureMapping": [ "vegetable", "garlic" ] },
@@ -391,7 +277,6 @@
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledbeetroot", "shapeElement": "bowl/vegetable 3/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledcucumber", "shapeElement": "bowl/vegetable 3/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledleek", "shapeElement": "bowl/vegetable 3/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:pickledvegetable-shreddedlettuce", "shapeElement": "bowl/vegetable 3/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-pickledpeas", "shapeElement": "bowl/vegetable 3/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-pickledfavabeans", "shapeElement": "bowl/vegetable 3/*", "textureMapping": [ "vegetable", "favabeans" ] }
 		],
@@ -426,7 +311,6 @@
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-beetroot", "shapeElement": "bowl/vegetable 4/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-cucumber", "shapeElement": "bowl/vegetable 4/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-leek", "shapeElement": "bowl/vegetable 4/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:vegetable-shreddedlettuce", "shapeElement": "bowl/vegetable 4/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-peas", "shapeElement": "bowl/vegetable 4/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-favabeans", "shapeElement": "bowl/vegetable 4/*", "textureMapping": [ "vegetable", "favabeans" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledgarlic", "shapeElement": "bowl/vegetable 4/*", "textureMapping": [ "vegetable", "garlic" ] },
@@ -434,7 +318,6 @@
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledbeetroot", "shapeElement": "bowl/vegetable 4/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledcucumber", "shapeElement": "bowl/vegetable 4/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledleek", "shapeElement": "bowl/vegetable 4/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:pickledvegetable-shreddedlettuce", "shapeElement": "bowl/vegetable 4/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-pickledpeas", "shapeElement": "bowl/vegetable 4/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-pickledfavabeans", "shapeElement": "bowl/vegetable 4/*", "textureMapping": [ "vegetable", "favabeans" ] }
 		],
@@ -514,40 +397,6 @@
     "side": "server",
 	"dependsOn": [ { "modid": "efmealsmodule" } ]
 	},
-    {
-		"op": "addmerge",
-		"file": "efmealsmodule:recipes/mixing/salad.json",
-		"path": "/ingredients/-",
-	    "value": {
-            "code": "dar-seasoning",
-            "validStacks": [
-                { "type": "item", "code": "deartibusrusticis:herb-anise"},
-                { "type": "item", "code": "deartibusrusticis:herb-bearleek"},
-                { "type": "item", "code": "deartibusrusticis:herb-chervil"},
-                { "type": "item", "code": "deartibusrusticis:herb-chives"},
-                { "type": "item", "code": "deartibusrusticis:herb-cress"},
-                { "type": "item", "code": "deartibusrusticis:herb-eruca"},
-                { "type": "item", "code": "deartibusrusticis:herb-estragon"},
-                { "type": "item", "code": "deartibusrusticis:herb-garlic"},
-                { "type": "item", "code": "deartibusrusticis:herb-meum"},
-                { "type": "item", "code": "deartibusrusticis:herb-whitemustard"},
-                { "type": "item", "code": "deartibusrusticis:spice-anise"},
-                { "type": "item", "code": "deartibusrusticis:spice-bearleek"},
-                { "type": "item", "code": "deartibusrusticis:spice-blackcumin"},
-                { "type": "item", "code": "deartibusrusticis:spice-chervil"},
-                { "type": "item", "code": "deartibusrusticis:spice-cress"},
-                { "type": "item", "code": "deartibusrusticis:spice-eruca"},
-                { "type": "item", "code": "deartibusrusticis:spice-meum"},
-                { "type": "item", "code": "deartibusrusticis:spice-whitemustard"},
-                { "type": "item", "code": "deartibusrusticis:blend-simple"}
-            ],
-      "minQuantity": 0,
-      "maxQuantity": 1,
-      "typeName": "dar-seasoning"
-    },
-    "side": "server",
-	"dependsOn": [ { "modid": "efmealsmodule" } ]
-	},
 
     //Pasta Cold
     {
@@ -576,7 +425,6 @@
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-beetroot", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-cucumber", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-leek", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:vegetable-shreddedlettuce", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-peas", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-favabeans", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "favabeans" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledgarlic", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "garlic" ] },
@@ -584,7 +432,6 @@
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledbeetroot", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledcucumber", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledleek", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:pickledvegetable-shreddedlettuce", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-pickledpeas", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-pickledfavabeans", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "favabeans" ] }
 		],
@@ -617,7 +464,6 @@
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-beetroot", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-cucumber", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-leek", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:vegetable-shreddedlettuce", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-peas", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-favabeans", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "favabeans" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledgarlic", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "garlic" ] },
@@ -625,7 +471,6 @@
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledbeetroot", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledcucumber", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledleek", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:pickledvegetable-shreddedlettuce", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-pickledpeas", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-pickledfavabeans", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "favabeans" ] }
 		],
@@ -717,40 +562,6 @@
     "side": "server",
 	"dependsOn": [ { "modid": "efmealsmodule" } ]
 	},
-    {
-		"op": "addmerge",
-		"file": "efmealsmodule:recipes/mixing/pastacold.json",
-		"path": "/ingredients/-",
-	    "value": {
-            "code": "dar-seasoning",
-            "validStacks": [
-                { "type": "item", "code": "deartibusrusticis:herb-anise"},
-                { "type": "item", "code": "deartibusrusticis:herb-bearleek"},
-                { "type": "item", "code": "deartibusrusticis:herb-chervil"},
-                { "type": "item", "code": "deartibusrusticis:herb-chives"},
-                { "type": "item", "code": "deartibusrusticis:herb-cress"},
-                { "type": "item", "code": "deartibusrusticis:herb-eruca"},
-                { "type": "item", "code": "deartibusrusticis:herb-estragon"},
-                { "type": "item", "code": "deartibusrusticis:herb-garlic"},
-                { "type": "item", "code": "deartibusrusticis:herb-meum"},
-                { "type": "item", "code": "deartibusrusticis:herb-whitemustard"},
-                { "type": "item", "code": "deartibusrusticis:spice-anise"},
-                { "type": "item", "code": "deartibusrusticis:spice-bearleek"},
-                { "type": "item", "code": "deartibusrusticis:spice-blackcumin"},
-                { "type": "item", "code": "deartibusrusticis:spice-chervil"},
-                { "type": "item", "code": "deartibusrusticis:spice-cress"},
-                { "type": "item", "code": "deartibusrusticis:spice-eruca"},
-                { "type": "item", "code": "deartibusrusticis:spice-meum"},
-                { "type": "item", "code": "deartibusrusticis:spice-whitemustard"},
-                { "type": "item", "code": "deartibusrusticis:blend-simple"}
-            ],
-      "minQuantity": 0,
-      "maxQuantity": 1,
-      "typeName": "dar-seasoning"
-    },
-    "side": "server",
-	"dependsOn": [ { "modid": "efmealsmodule" } ]
-	},
 
     //Pilaf
     {
@@ -792,7 +603,6 @@
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-beetroot", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-cucumber", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-leek", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:vegetable-shreddedlettuce", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-peas", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-favabeans", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "favabeans" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledgarlic", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "garlic" ] },
@@ -800,7 +610,6 @@
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledbeetroot", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledcucumber", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledleek", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:pickledvegetable-shreddedlettuce", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-pickledpeas", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-pickledfavabeans", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "favabeans" ] }
 		],
@@ -833,7 +642,6 @@
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-beetroot", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-cucumber", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-leek", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:vegetable-shreddedlettuce", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-peas", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-favabeans", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "favabeans" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledgarlic", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "garlic" ] },
@@ -841,7 +649,6 @@
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledbeetroot", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledcucumber", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledleek", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:pickledvegetable-shreddedlettuce", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-pickledpeas", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-pickledfavabeans", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "favabeans" ] }
 		],
@@ -855,40 +662,6 @@
 		"value": [
             { "type": "item", "code": "deartibusrusticis:blackcuminoilportion",  "shapeElement": "bowl/topping/*", "textureMapping": ["topping", "blackcuminoil"]}
 		],
-    "side": "server",
-	"dependsOn": [ { "modid": "efmealsmodule" } ]
-	},
-    {
-		"op": "addmerge",
-		"file": "efmealsmodule:recipes/cooking/riceandbeans.json",
-		"path": "/ingredients/-",
-	    "value": {
-            "code": "dar-seasoning",
-            "validStacks": [
-                { "type": "item", "code": "deartibusrusticis:herb-anise"},
-                { "type": "item", "code": "deartibusrusticis:herb-bearleek"},
-                { "type": "item", "code": "deartibusrusticis:herb-chervil"},
-                { "type": "item", "code": "deartibusrusticis:herb-chives"},
-                { "type": "item", "code": "deartibusrusticis:herb-cress"},
-                { "type": "item", "code": "deartibusrusticis:herb-eruca"},
-                { "type": "item", "code": "deartibusrusticis:herb-estragon"},
-                { "type": "item", "code": "deartibusrusticis:herb-garlic"},
-                { "type": "item", "code": "deartibusrusticis:herb-meum"},
-                { "type": "item", "code": "deartibusrusticis:herb-whitemustard"},
-                { "type": "item", "code": "deartibusrusticis:spice-anise"},
-                { "type": "item", "code": "deartibusrusticis:spice-bearleek"},
-                { "type": "item", "code": "deartibusrusticis:spice-blackcumin"},
-                { "type": "item", "code": "deartibusrusticis:spice-chervil"},
-                { "type": "item", "code": "deartibusrusticis:spice-cress"},
-                { "type": "item", "code": "deartibusrusticis:spice-eruca"},
-                { "type": "item", "code": "deartibusrusticis:spice-meum"},
-                { "type": "item", "code": "deartibusrusticis:spice-whitemustard"},
-                { "type": "item", "code": "deartibusrusticis:blend-simple"}
-            ],
-      "minQuantity": 0,
-      "maxQuantity": 1,
-      "typeName": "dar-seasoning"
-    },
     "side": "server",
 	"dependsOn": [ { "modid": "efmealsmodule" } ]
 	},
@@ -933,7 +706,6 @@
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-beetroot", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-cucumber", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-leek", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:vegetable-shreddedlettuce", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-peas", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-favabeans", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "favabeans" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledgarlic", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "garlic" ] },
@@ -941,7 +713,6 @@
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledbeetroot", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledcucumber", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledleek", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:pickledvegetable-shreddedlettuce", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-pickledpeas", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-pickledfavabeans", "shapeElement": "bowl/vegetable 1/*", "textureMapping": [ "vegetable", "favabeans" ] }
 		],
@@ -974,7 +745,6 @@
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-beetroot", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-cucumber", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-leek", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:vegetable-shreddedlettuce", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-peas", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-favabeans", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "favabeans" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledgarlic", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "garlic" ] },
@@ -982,44 +752,9 @@
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledbeetroot", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "beetroot" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledcucumber", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "cucumber" ] },
             { "type": "item", "code": "deartibusrusticis:choppedvegetable-pickledleek", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "leek" ] },
-            { "type": "item", "code": "deartibusrusticis:pickledvegetable-shreddedlettuce", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "lettuce" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-pickledpeas", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "peas" ] },
             { "type": "item", "code": "deartibusrusticis:choppedlegume-pickledfavabeans", "shapeElement": "bowl/vegetable 2/*", "textureMapping": [ "vegetable", "favabeans" ] }
 		],
-    "side": "server",
-	"dependsOn": [ { "modid": "efmealsmodule" } ]
-	},
-    {
-		"op": "addmerge",
-		"file": "efmealsmodule:recipes/cooking/pastahot.json",
-		"path": "/ingredients/-",
-	    "value": {
-            "code": "dar-seasoning",
-            "validStacks": [
-                { "type": "item", "code": "deartibusrusticis:herb-anise"},
-                { "type": "item", "code": "deartibusrusticis:herb-bearleek"},
-                { "type": "item", "code": "deartibusrusticis:herb-chervil"},
-                { "type": "item", "code": "deartibusrusticis:herb-chives"},
-                { "type": "item", "code": "deartibusrusticis:herb-cress"},
-                { "type": "item", "code": "deartibusrusticis:herb-eruca"},
-                { "type": "item", "code": "deartibusrusticis:herb-estragon"},
-                { "type": "item", "code": "deartibusrusticis:herb-garlic"},
-                { "type": "item", "code": "deartibusrusticis:herb-meum"},
-                { "type": "item", "code": "deartibusrusticis:herb-whitemustard"},
-                { "type": "item", "code": "deartibusrusticis:spice-anise"},
-                { "type": "item", "code": "deartibusrusticis:spice-bearleek"},
-                { "type": "item", "code": "deartibusrusticis:spice-blackcumin"},
-                { "type": "item", "code": "deartibusrusticis:spice-chervil"},
-                { "type": "item", "code": "deartibusrusticis:spice-cress"},
-                { "type": "item", "code": "deartibusrusticis:spice-eruca"},
-                { "type": "item", "code": "deartibusrusticis:spice-meum"},
-                { "type": "item", "code": "deartibusrusticis:spice-whitemustard"},
-                { "type": "item", "code": "deartibusrusticis:blend-simple"}
-            ],
-      "minQuantity": 0,
-      "maxQuantity": 1,
-      "typeName": "dar-seasoning"
-    },
     "side": "server",
 	"dependsOn": [ { "modid": "efmealsmodule" } ]
 	}

@@ -482,5 +482,137 @@
 		height: 1,
         shapeless: true,
 		output: { type: "item", code: "deartibusrusticis:teablend-garlic", quantity: 8  }
+	},
+	{
+		enabled: false,
+		ingredientPattern: "PHS",
+		ingredients: {
+            "P": { type: "item", code: "deartibusrusticis:processed-marshmallowroot", quantity: 6 },
+			"S": { type: "item", code: "deartibusrusticis:spice-{spice}", quantity: 2 }, 
+			"H": { type: "block", code: "game:bowl-*-fired" }
+		},
+		allowedVariants: {
+			spice: ["anise", "blackcumin", "cress", "whitemustard"]
+		},
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "honeyportion" },
+				requiresLitres: 0.4
+			}
+		},		
+		width: 3,
+		height: 1,
+        shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:teablend-marshmallow", quantity: 8  }
+	},
+	{
+		enabled: false,
+		ingredientPattern: "PHS",
+		ingredients: {
+            "P": { type: "item", code: "deartibusrusticis:processed-marshmallowroot", quantity: 6 },
+			"S": { type: "item", code: "deartibusrusticis:herb-{herb}", quantity: 2 }, 
+			"H": { type: "block", code: "game:bowl-*-fired" }
+		},
+		allowedVariants: {
+			herb: ["bearleek", "meum", "chervil", "estragon", "chives", "cress"]
+		},
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "honeyportion" },
+				requiresLitres: 0.4
+			}
+		},		
+		width: 3,
+		height: 1,
+        shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:teablend-marshmallow", quantity: 8  }
+	},
+	{
+		enabled: false,
+		ingredientPattern: "PHS",
+		ingredients: {
+            "P": { type: "item", code: "deartibusrusticis:processed-lovageroot", quantity: 6 },
+			"S": { type: "item", code: "deartibusrusticis:spice-{spice}", quantity: 2 }, 
+			"H": { type: "block", code: "game:bowl-*-fired" }
+		},
+		allowedVariants: {
+			spice: ["anise", "blackcumin", "cress", "whitemustard"]
+		},
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "honeyportion" },
+				requiresLitres: 0.4
+			}
+		},		
+		width: 3,
+		height: 1,
+        shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:teablend-lovage", quantity: 8  }
+	},
+	{
+		enabled: false,
+		ingredientPattern: "PHS",
+		ingredients: {
+            "P": { type: "item", code: "deartibusrusticis:processed-lovageroot", quantity: 6 },
+			"S": { type: "item", code: "deartibusrusticis:herb-{herb}", quantity: 2 }, 
+			"H": { type: "block", code: "game:bowl-*-fired" }
+		},
+		allowedVariants: {
+			herb: ["bearleek", "meum", "chervil", "estragon", "chives", "cress"]
+		},
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "honeyportion" },
+				requiresLitres: 0.4
+			}
+		},		
+		width: 3,
+		height: 1,
+        shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:teablend-lovage", quantity: 8  }
+	},
+	{
+		enabled: false,
+		ingredientPattern: "PHS",
+		ingredients: {
+            "P": { type: "item", code: "deartibusrusticis:processed-ginger", quantity: 6 },
+			"S": { type: "item", code: "deartibusrusticis:spice-{spice}", quantity: 2 }, 
+			"H": { type: "block", code: "game:bowl-*-fired" }
+		},
+		allowedVariants: {
+			spice: ["anise", "blackcumin", "cress", "whitemustard"]
+		},
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "honeyportion" },
+				requiresLitres: 0.4
+			}
+		},		
+		width: 3,
+		height: 1,
+        shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:teablend-ginger", quantity: 8  }
+	},
+	{
+		enabled: false,
+		ingredientPattern: "PHS",
+		ingredients: {
+            "P": { type: "item", code: "deartibusrusticis:processed-ginger", quantity: 6 },
+			"S": { type: "item", code: "deartibusrusticis:herb-{herb}", quantity: 2 }, 
+			"H": { type: "block", code: "game:bowl-*-fired" }
+		},
+		allowedVariants: {
+			herb: ["bearleek", "meum", "chervil", "estragon", "chives", "cress"]
+		},
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "honeyportion" },
+				requiresLitres: 0.4
+			}
+		},		
+		width: 3,
+		height: 1,
+        shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:teablend-ginger", quantity: 8  }
 	}
 ]

@@ -1,0 +1,133 @@
+[
+    {
+		enabled: false,
+		ingredientPattern: "WFC",
+		ingredients: {
+			"W": { 
+				type: "item", 
+				code: "deartibusrusticis:pastry-shells"
+			},
+			"F": { 
+				type: "item", 
+				code: "pemmican:vegetable-{vegetable}",
+                quantity: 1 
+			},
+            "C": { 
+				type: "item", 
+				code: "game:cheese-*-1slice",
+                quantity: 1 
+			}
+		},
+		allowedVariants: {
+			vegetable: ["corn-raw", "potato-raw", "sugarbeet-raw"],
+		},
+		width: 3,
+		height: 1,
+		name: "vegetabletart",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:tart-vegetable-dough", quantity: 2  }
+	},
+	{
+		enabled: false,
+		ingredientPattern: "WFC",
+		ingredients: {
+			"W": { 
+				type: "item", 
+				code: "deartibusrusticis:pastry-shells"
+			},
+			"F": { 
+				type: "item", 
+				code: "pemmican:choppedvegetable-potato",
+                quantity: 1 
+			},
+            "C": { 
+				type: "item", 
+				code: "game:cheese-*-1slice",
+                quantity: 1 
+			}
+		},
+		allowedVariants: {
+			vegetable: ["corn-raw", "potato-raw", "sugarbeet-raw"],
+		},
+		width: 3,
+		height: 1,
+		name: "vegetabletart",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:tart-vegetable-dough", quantity: 2  }
+	},
+	{
+		enabled: false,
+		ingredientPattern: "WFC",
+		ingredients: {
+			"W": { 
+				type: "item", 
+				code: "deartibusrusticis:pastry-shells"
+			},
+			"F": { 
+				type: "item", 
+				code: "pemmican:caramel-raw",
+                quantity: 1 
+			},
+            "C": { 
+				type: "item", 
+				code: "deartibusrusticis:processed-ginger",
+                quantity: 1 
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "fruittart",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:tart-fruit-dough", quantity: 2  }
+	},
+	{
+		enabled: false,
+		ingredientPattern: "WFC",
+		ingredients: {
+			"W": { 
+				type: "item", 
+				code: "deartibusrusticis:pastry-shells"
+			},
+			"F": { 
+				type: "item", 
+				code: "pemmican:caramel-dry",
+                quantity: 1 
+			},
+            "C": { 
+				type: "item", 
+				code: "deartibusrusticis:processed-ginger",
+                quantity: 1 
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "fruittart",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:tart-fruit-dough", quantity: 2  }
+	},
+	{
+		enabled: false,
+		ingredientPattern: "CFW",
+		ingredients: {
+			"W": { 
+				type: "item", 
+				code: "deartibusrusticis:pastry-shells"
+			},
+			"F": { 
+				type: "item", 
+				code: "pemmican:mushroomclean-raw",
+                quantity: 2
+			},
+            "C": { 
+				type: "item", 
+				code: "deartibusrusticis:*-1slice",
+                quantity: 1 
+			}
+		},
+		width: 1,
+		height: 3,
+		name: "mushroomtart",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:tart-mushroom-dough", quantity: 2  }
+	}
+]

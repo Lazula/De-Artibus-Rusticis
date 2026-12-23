@@ -36,5 +36,201 @@
       ],
       "file": "deartibusrusticis:recipes/cooking/stocks.json",
       "side": "Server"
-    }
+    },
+
+    //Pastry Shells
+    {
+        "op": "addmerge",
+        "file": "recipes/grid/longtermfood/pastry-shells.json",
+        "path": "/0/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "longtermfood"}],
+        "side": "Server"
+    },
+    {
+        "op": "addmerge",
+        "file": "recipes/grid/longtermfood/pastry-shells.json",
+        "path": "/1/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "longtermfood"}],
+        "side": "Server"
+    },
+    {
+        "op": "addmerge",
+        "file": "recipes/grid/longtermfood/pastry-shells.json",
+        "path": "/2/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "longtermfood"}],
+        "side": "Server"
+    },
+    {
+        "op": "addmerge",
+        "file": "recipes/grid/longtermfood/pastry-shells.json",
+        "path": "/3/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "longtermfood"}],
+        "side": "Server"
+    },
+    {
+        "op": "addmerge",
+        "file": "recipes/grid/longtermfood/pastry-shells.json",
+        "path": "/4/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "longtermfood"}],
+        "side": "Server"
+    },
+    {
+        "op": "addmerge",
+        "file": "recipes/grid/longtermfood/pastry-shells.json",
+        "path": "/5/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "longtermfood"}],
+        "side": "Server"
+    },
+
+    //Douce
+    {
+        "op": "addmerge",
+        "file": "recipes/grid/longtermfood/blends.json",
+        "path": "/0/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "longtermfood"}],
+        "side": "Server"
+    },
+
+    //Tart
+    {
+        "op": "addmerge",
+        "file": "recipes/grid/longtermfood/tarts.json",
+        "path": "/0/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "longtermfood"}],
+        "side": "Server"
+    },
+    {
+        "op": "addmerge",
+        "file": "recipes/grid/longtermfood/tarts.json",
+        "path": "/1/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "longtermfood"}],
+        "side": "Server"
+    },
+    {
+        "op": "addmerge",
+        "file": "recipes/grid/longtermfood/tarts.json",
+        "path": "/2/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "longtermfood"}],
+        "side": "Server"
+    },
+    {
+        "op": "addmerge",
+        "file": "recipes/grid/longtermfood/tarts.json",
+        "path": "/3/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "longtermfood"}],
+        "side": "Server"
+    },
+    {
+        "op": "addmerge",
+        "file": "recipes/grid/longtermfood/tarts.json",
+        "path": "/4/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "longtermfood"}],
+        "side": "Server"
+    },
+
+    //Alcohol to Fig-Roast
+	{
+    	"op": "addmerge",
+    	"path": "/0/ingredients/2/validStacks",
+    	"value": [
+			{ "type": "item", "code": "pemmican:medbrew-*"},
+			{ "type": "item", "code": "pemmican:beer-*"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/fig-roast.json",
+		"dependsOn": [{"modid": "longtermfood"}],
+    	"side": "Server"
+  	},
+
+	//Alcohol to Sauces
+	{
+    	"op": "addmerge",
+    	"path": "/0/ingredients/3/validStacks",
+    	"value": [
+			{ "type": "item", "code": "pemmican:medbrew-*"},
+			{ "type": "item", "code": "pemmican:beer-*"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "longtermfood"}],
+    	"side": "Server"
+  	},
+	{
+    	"op": "addmerge",
+    	"path": "/1/ingredients/3/validStacks",
+    	"value": [
+			{ "type": "item", "code": "pemmican:medbrew-*"},
+			{ "type": "item", "code": "pemmican:beer-*"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "longtermfood"}],
+    	"side": "Server"
+  	},
+	{
+    	"op": "addmerge",
+    	"path": "/2/ingredients/3/validStacks",
+    	"value": [
+			{ "type": "item", "code": "pemmican:medbrew-*"},
+			{ "type": "item", "code": "pemmican:beer-*"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "longtermfood"}],
+    	"side": "Server"
+  	},
+	{
+    	"op": "addmerge",
+    	"path": "/3/ingredients/3/validStacks",
+    	"value": [
+			{ "type": "item", "code": "pemmican:medbrew-*"},
+			{ "type": "item", "code": "pemmican:beer-*"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "longtermfood"}],
+    	"side": "Server"
+  	},
+	{
+    	"op": "addmerge",
+    	"path": "/6/ingredients/2/validStacks",
+    	"value": [
+			{ "type": "item", "code": "pemmican:medbrew-*"},
+			{ "type": "item", "code": "pemmican:beer-*"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "longtermfood"}],
+    	"side": "Server"
+  	},
+	{
+    	"op": "addmerge",
+    	"path": "/8/ingredients/2/validStacks",
+    	"value": [
+			{ "type": "item", "code": "pemmican:medbrew-*"},
+			{ "type": "item", "code": "pemmican:beer-*"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "longtermfood"}],
+    	"side": "Server"
+  	},
+
+	//Alcohol to Almond Butter
+	{
+    	"op": "addmerge",
+    	"path": "/1/ingredients/1/validStacks",
+    	"value": [
+			{ "type": "item", "code": "pemmican:medbrew-*"},
+			{ "type": "item", "code": "pemmican:beer-*"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/substitutes.json",
+		"dependsOn": [{"modid": "longtermfood"}],
+    	"side": "Server"
+  	},
 ]

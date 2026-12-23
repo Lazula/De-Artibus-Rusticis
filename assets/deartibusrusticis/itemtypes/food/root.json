@@ -2,9 +2,22 @@
     code: "root",
 	maxstacksize: 64,
 	materialDensity: 600,
-	behaviors: [
-		{ name: "GroundStorable", properties: { layout: 'Quadrants', collisionBox: { x1: 0, y1: 0, z1: 0, x2: 1, y2: 0.125, z2: 1 } } }
-	],
+	behaviorsByType: {
+		"*-meum": [ { name: "GroundStorable", properties: { layout: 'Quadrants', collisionBox: { x1: 0, y1: 0, z1: 0, x2: 1, y2: 0.125, z2: 1 } } },
+					{ name: "GroundStoredProcessable", properties: {
+					processTime: 2, 
+					remainingItem: { type: "item", code: "deartibusrusticis:processed-meumroot", quantity: 2 },
+					tool: "knife",
+					processingSound: "game:sounds/tool/groundcrafting/hidecut*",
+					processingAnimationCode: "game:knifescrape",
+					interactionHelpCode: "game:groundstoredaction-flay",
+					handbookProcessIntoTitle: "groundstoragecutlettuce-title",
+					handbookCreatedByTitle: "handbook-createdby-lettucecutting",
+					transferFreshness: true
+				}
+			} ],
+	"*": [ { name: "GroundStorable", properties: { layout: 'Quadrants', collisionBox: { x1: 0, y1: 0, z1: 0, x2: 1, y2: 0.125, z2: 1 } } } ]
+	},
 	variantgroups: [
 		{ code: "type", states: ["meum"]}
     ],

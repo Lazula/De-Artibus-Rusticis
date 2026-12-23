@@ -3,7 +3,7 @@
     "op": "addeach",
     "path": "/attributes/labelNames/-",
     "value": [
-    "cucumber", "leek", "beetroot", "horseradish", "lettuce", "garlic", "peas", "favabeans", "lentils"
+    "cucumber", "leek", "beetroot", "horseradish", "lettuce", "garlic", "peas", "favabeans", "lentils", "ginger", "rampion", "skirret", "lovageroot"
     ],
     "file": "game:blocktypes/clay/fired/crock.json"
   },

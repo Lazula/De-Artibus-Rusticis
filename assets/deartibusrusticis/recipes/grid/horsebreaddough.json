@@ -1,0 +1,253 @@
+[
+	{
+		ingredientPattern: "WPF",
+		ingredients: {
+			"W": { 
+				type: "block", 
+				code: "game:woodbucket",
+                recipeAttributes: {
+                    requiresContent: { type: "item", code: "waterportion" },
+                    requiresLitres: 1
+			    }
+			},
+			"F": { 
+				type: "item", 
+				code: "game:flour-*", 
+				allowedVariants: ["millet", "rice", "rye", "spelt", "cassava", "amaranth", "sunflower"],
+				name: "type"
+			},
+            "P": { 
+				type: "item", 
+				code: "deartibusrusticis:ground-peasemeal"
+            }
+		},
+		width: 3,
+		height: 1,
+		name: "horsebreaddough",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:horsebread-dough", quantity: 2 }
+	},
+	{
+		ingredientPattern: "WPF",
+		ingredients: {
+			"W": { 
+				type: "block", 
+				code: "game:bowl-*-fired",
+                recipeAttributes: {
+                    requiresContent: { type: "item", code: "waterportion" },
+                    requiresLitres: 1
+			    }
+			},
+			"F": { 
+				type: "item", 
+				code: "game:flour-*", 
+				allowedVariants: ["millet", "rice", "rye", "spelt", "cassava", "amaranth", "sunflower"],
+				name: "type"
+			},
+            "P": { 
+				type: "item", 
+				code: "deartibusrusticis:ground-peasemeal"
+            }
+		},
+		width: 3,
+		height: 1,
+		name: "horsebreaddough",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:horsebread-dough", quantity: 2  }
+	},
+	{
+		ingredientPattern: "WPF",
+		ingredients: {
+			"W": { 
+				type: "block", 
+				code: "game:jug-*-fired",
+                recipeAttributes: {
+                    requiresContent: { type: "item", code: "waterportion" },
+                    requiresLitres: 1
+			    }
+			},
+			"F": { 
+				type: "item", 
+				code: "game:flour-*", 
+				allowedVariants: ["millet", "rice", "rye", "spelt", "cassava", "amaranth", "sunflower"],
+				name: "type"
+			},
+            "P": { 
+				type: "item", 
+				code: "deartibusrusticis:ground-peasemeal"
+            }
+		},
+		width: 3,
+		height: 1,
+		name: "horsebreaddough",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:horsebread-dough", quantity: 2  }
+	},
+
+    {
+		ingredientPattern: "WPF",
+		ingredients: {
+			"W": { 
+				type: "block", 
+				code: "game:woodbucket",
+                recipeAttributes: {
+                    requiresContent: { type: "item", code: "waterportion" },
+                    requiresLitres: 1
+			    }
+			},
+			"F": { 
+				type: "item", 
+				code: "game:grain-*", 
+				allowedVariants: ["millet", "rice", "rye", "spelt", "cassava", "amaranth", "sunflower"],
+				name: "type"
+			},
+            "P": { 
+				type: "item", 
+				code: "deartibusrusticis:ground-peasemeal"
+            }
+		},
+		width: 3,
+		height: 1,
+		name: "horsebreaddough",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:horsebread-dough", quantity: 2 }
+	},
+	{
+		ingredientPattern: "WPF",
+		ingredients: {
+			"W": { 
+				type: "block", 
+				code: "game:bowl-*-fired",
+                recipeAttributes: {
+                    requiresContent: { type: "item", code: "waterportion" },
+                    requiresLitres: 1
+			    }
+			},
+			"F": { 
+				type: "item", 
+				code: "game:grain-*", 
+				allowedVariants: ["millet", "rice", "rye", "spelt", "cassava", "amaranth", "sunflower"],
+				name: "type"
+			},
+            "P": { 
+				type: "item", 
+				code: "deartibusrusticis:ground-peasemeal"
+            }
+		},
+		width: 3,
+		height: 1,
+		name: "horsebreaddough",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:horsebread-dough", quantity: 2  }
+	},
+	{
+		ingredientPattern: "WPF",
+		ingredients: {
+			"W": { 
+				type: "block", 
+				code: "game:jug-*-fired",
+                recipeAttributes: {
+                    requiresContent: { type: "item", code: "waterportion" },
+                    requiresLitres: 1
+			    }
+			},
+			"F": { 
+				type: "item", 
+				code: "game:grain-*", 
+				allowedVariants: ["millet", "rice", "rye", "spelt", "cassava", "amaranth", "sunflower"],
+				name: "type"
+			},
+            "P": { 
+				type: "item", 
+				code: "deartibusrusticis:ground-peasemeal"
+            }
+		},
+		width: 3,
+		height: 1,
+		name: "horsebreaddough",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:horsebread-dough", quantity: 2  }
+	},
+
+	{
+		ingredientPattern: "WPF",
+		ingredients: {
+			"W": { 
+				type: "block", 
+				code: "game:woodbucket",
+                recipeAttributes: {
+                    requiresContent: { type: "item", code: "waterportion" },
+                    requiresLitres: 1
+			    }
+			},
+			"F": { 
+				type: "item", 
+				code: "game:grain-flax",
+				quantity: 2
+			},
+            "P": { 
+				type: "item", 
+				code: "deartibusrusticis:ground-peasemeal"
+            }
+		},
+		width: 3,
+		height: 1,
+		name: "horsebreaddough",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:horsebread-dough", quantity: 2 }
+	},
+	{
+		ingredientPattern: "WPF",
+		ingredients: {
+			"W": { 
+				type: "block", 
+				code: "game:bowl-*-fired",
+                recipeAttributes: {
+                    requiresContent: { type: "item", code: "waterportion" },
+                    requiresLitres: 1
+			    }
+			},
+			"F": { 
+				type: "item", 
+				code: "game:grain-flax", 
+				quantity: 2
+			},
+            "P": { 
+				type: "item", 
+				code: "deartibusrusticis:ground-peasemeal"
+            }
+		},
+		width: 3,
+		height: 1,
+		name: "horsebreaddough",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:horsebread-dough", quantity: 2  }
+	},
+	{
+		ingredientPattern: "WPF",
+		ingredients: {
+			"W": { 
+				type: "block", 
+				code: "game:jug-*-fired",
+                recipeAttributes: {
+                    requiresContent: { type: "item", code: "waterportion" },
+                    requiresLitres: 1
+			    }
+			},
+			"F": { 
+				type: "item", 
+				code: "game:grain-flax", 
+				quantity: 2
+			},
+            "P": { 
+				type: "item", 
+				code: "deartibusrusticis:ground-peasemeal"
+            }
+		},
+		width: 3,
+		height: 1,
+		name: "horsebreaddough",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:horsebread-dough", quantity: 2  }
+	}
+]

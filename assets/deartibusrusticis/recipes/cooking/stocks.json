@@ -14,14 +14,7 @@
 				validStacks: [ { type: "item",  code: "game:waterportion" } ],
 				minQuantity: 1,
 				maxQuantity: 1,
-				portionSizeLitres: 1,
-			},
-			{ 
-				code: "water", 
-				validStacks: [ { type: "item",  code: "game:waterportion" } ],
-				minQuantity: 1,
-				maxQuantity: 1,
-				portionSizeLitres: 1,
+				portionSizeLitres: 2,
 			},
 			{
 				code: "chicken", 
@@ -31,7 +24,7 @@
 			},
 			{
 				code: "seasoning", 
-				validStacks: [ { type: "item", code: "deartibusrusticis:herb-*" }, { type: "item", code: "deartibusrusticis:spice-*", allowedVariants: ["anise", "bearleek", "blackcumin", "chervil", "cress", "eruca", "meum", "whitemustard" ] }, { type: "item", code: "game:salt"} ],
+				validStacks: [ { type: "item", code: "deartibusrusticis:herb-*" }, { type: "item", code: "deartibusrusticis:driedherb-*" }, { type: "item", code: "deartibusrusticis:spice-*", allowedVariants: ["anise", "bearleek", "blackcumin", "chervil", "cress", "eruca", "meum", "whitemustard", "lovage"  ] }, { type: "item", code: "game:salt"} ],
 				minQuantity: 1,
 				maxQuantity: 1
 			}
@@ -54,14 +47,7 @@
 				validStacks: [ { type: "item",  code: "game:waterportion" } ],
 				minQuantity: 1,
 				maxQuantity: 1,
-				portionSizeLitres: 1,
-			},
-			{ 
-				code: "water", 
-				validStacks: [ { type: "item",  code: "game:waterportion" } ],
-				minQuantity: 1,
-				maxQuantity: 1,
-				portionSizeLitres: 1,
+				portionSizeLitres: 2,
 			},
 			{
 				code: "meat", 
@@ -71,7 +57,7 @@
 			},
 			{
 				code: "seasoning", 
-				validStacks: [ { type: "item", code: "deartibusrusticis:herb-*" }, { type: "item", code: "deartibusrusticis:spice-*", allowedVariants: ["anise", "bearleek", "blackcumin", "chervil", "cress", "eruca", "meum", "whitemustard" ] }, { type: "item", code: "game:salt"} ],
+				validStacks: [ { type: "item", code: "deartibusrusticis:herb-*" }, { type: "item", code: "deartibusrusticis:driedherb-*" }, { type: "item", code: "deartibusrusticis:spice-*", allowedVariants: ["anise", "bearleek", "blackcumin", "chervil", "cress", "eruca", "meum", "whitemustard", "lovage"  ] }, { type: "item", code: "game:salt"} ],
 				minQuantity: 1,
 				maxQuantity: 1
 			}
@@ -104,7 +90,7 @@
 			},
 			{
 				code: "seasoning", 
-				validStacks: [ { type: "item", code: "deartibusrusticis:herb-*" }, { type: "item", code: "deartibusrusticis:spice-*", allowedVariants: ["anise", "bearleek", "blackcumin", "chervil", "cress", "eruca", "meum", "whitemustard" ]  }, { type: "item", code: "game:salt"} ],
+				validStacks: [ { type: "item", code: "deartibusrusticis:herb-*" }, { type: "item", code: "deartibusrusticis:driedherb-*" }, { type: "item", code: "deartibusrusticis:spice-*", allowedVariants: ["anise", "bearleek", "blackcumin", "chervil", "cress", "eruca", "meum", "whitemustard", "lovage"  ]  }, { type: "item", code: "game:salt"} ],
 				minQuantity: 1,
 				maxQuantity: 1
 			}
@@ -125,19 +111,19 @@
 			{ 
 				code: "water", 
 				validStacks: [ { type: "item",  code: "game:waterportion" } ],
-				minQuantity: 2,
-				maxQuantity: 2,
-				portionSizeLitres: 1,
+				minQuantity: 1,
+				maxQuantity: 1,
+				portionSizeLitres: 2,
 			},
 			{
 				code: "vegetable1", 
-				validStacks: [ { type: "item",  code: "game:vegetable-*" }, { type: "item",  code: "deartibusrusticis:vegetable-*" }, { type: "item",  code: "game:pickledvegetable-*" }, { type: "item",  code: "deartibusrusticis:pickledvegetable-*" }],
-				minQuantity: 1,
-				maxQuantity: 1
+				validStacks: [ { type: "item",  code: "game:vegetable-*" }, { type: "item",  code: "deartibusrusticis:vegetable-*", name: "type", allowedVariants: ["garlic", "horseradish", "beetroot", "leek", "lettuce", "cucumber", "rampion", "skirret", "lovageroot", "rampionleaf", "goosefootleaf" ]}, { type: "item",  code: "deartibusrusticis:pickledvegetable-*", name: "type", allowedVariants: ["garlic", "horseradish", "beetroot", "leek", "lettuce", "cucumber", "rampion", "skirret", "lovageroot", "rampionleaf", "goosefootleaf" ]},{ type: "item",  code: "game:pickledvegetable-*"}, { type: "item",  code: "deartibusrusticis:processed-*", name: "type", allowedVariants: ["lettuce", "rampionleaf", "goosefootleaf"] }, { type: "item",  code: "deartibusrusticis:pickledprocessed-*", name: "type", allowedVariants: ["lettuce", "rampionleaf", "goosefootleaf"]} ],
+				minQuantity: 2,
+				maxQuantity: 2				
 			},
 			{
 				code: "seasoning", 
-				validStacks: [ { type: "item", code: "deartibusrusticis:herb-*" }, { type: "item", code: "deartibusrusticis:spice-*", allowedVariants: ["anise", "bearleek", "blackcumin", "chervil", "cress", "eruca", "meum", "whitemustard" ]  }, { type: "item", code: "game:salt"} ],
+				validStacks: [ { type: "item", code: "deartibusrusticis:herb-*" }, { type: "item", code: "deartibusrusticis:driedherb-*" }, { type: "item", code: "deartibusrusticis:spice-*", allowedVariants: ["anise", "bearleek", "blackcumin", "chervil", "cress", "eruca", "meum", "whitemustard", "lovage"  ]  }, { type: "item", code: "game:salt"} ],
 				minQuantity: 1,
 				maxQuantity: 1
 			}
@@ -176,7 +162,7 @@
 			},
 			{
 				code: "seasoning", 
-				validStacks: [ { type: "item", code: "deartibusrusticis:herb-*" }, { type: "item", code: "deartibusrusticis:spice-*", allowedVariants: ["anise", "bearleek", "blackcumin", "chervil", "cress", "eruca", "meum", "whitemustard" ] }, { type: "item", code: "game:salt"} ],
+				validStacks: [ { type: "item", code: "deartibusrusticis:herb-*" }, { type: "item", code: "deartibusrusticis:driedherb-*" }, { type: "item", code: "deartibusrusticis:spice-*", allowedVariants: ["anise", "bearleek", "blackcumin", "chervil", "cress", "eruca", "meum", "whitemustard", "lovage" ] }, { type: "item", code: "game:salt"} ],
 				minQuantity: 1,
 				maxQuantity: 1
 			}
@@ -197,19 +183,19 @@
 			{ 
 				code: "water", 
 				validStacks: [ { type: "item",  code: "game:waterportion" } ],
-				minQuantity: 2,
-				maxQuantity: 2,
-				portionSizeLitres: 1,
+				minQuantity: 1,
+				maxQuantity: 1,
+				portionSizeLitres: 2,
 			},
 			{
 				code: "herb1", 
-				validStacks: [ { type: "item", code: "deartibusrusticis:herb-*" }],
-				minQuantity: 1,
-				maxQuantity: 1
+				validStacks: [ { type: "item", code: "deartibusrusticis:herb-*" }, { type: "item", code: "deartibusrusticis:driedherb-*" }],
+				minQuantity: 2,
+				maxQuantity: 2
 			},
 			{
 				code: "seasoning", 
-				validStacks: [ { type: "item", code: "deartibusrusticis:herb-*" }, { type: "item", code: "deartibusrusticis:spice-*", allowedVariants: ["anise", "bearleek", "blackcumin", "chervil", "cress", "eruca", "meum", "whitemustard" ] }, { type: "item", code: "game:salt"} ],
+				validStacks: [ { type: "item", code: "deartibusrusticis:herb-*" }, { type: "item", code: "deartibusrusticis:driedherb-*" }, { type: "item", code: "deartibusrusticis:spice-*", allowedVariants: ["anise", "bearleek", "blackcumin", "chervil", "cress", "eruca", "meum", "whitemustard", "lovage"  ] }, { type: "item", code: "game:salt"} ],
 				minQuantity: 1,
 				maxQuantity: 1
 			}

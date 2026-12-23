@@ -1,4 +1,39 @@
 {
+     "FruitTrees": {
+        "quince": {
+            "biorealm": [
+                "central palearctic"
+            ],
+        "bioriver": "both"
+        },
+        "fig": {
+            "biorealm": [
+                "central palearctic",
+                "atlantic palearctic"
+            ],
+        "bioriver": "both"
+        },
+        "almond": {
+            "biorealm": [
+                "central palearctic"
+            ],
+        "bioriver": "both"
+        },
+        "hazel": {
+            "biorealm": [
+                "central palearctic",
+                "atlantic palearctic"
+            ],
+        "bioriver": "both"
+        },
+        "chestnut": {
+            "biorealm": [
+                "central palearctic",
+                "atlantic palearctic"
+            ],
+        "bioriver": "both"
+        }
+    },
     "BlockPatches": {
         "*-anise-*": {
             "biorealm": [
@@ -142,6 +177,50 @@
                 "atlantic palearctic",
                 "central palearctic",
                 "atlantic nearctic"
+            ],
+            "bioriver": "both"
+        },
+        "*-rampion-*": {
+            "biorealm": [
+                "atlantic palearctic",
+                "central palearctic"
+            ],
+            "bioriver": "both"
+        },
+        "*-leafygoosefoot-*": {
+            "biorealm": [
+                "atlantic palearctic",
+                "central palearctic"
+            ],
+            "bioriver": "both"
+        },
+        "*-lovage-*": {
+            "biorealm": [
+                "central palearctic"
+            ],
+            "bioriver": "both"
+        },
+        "*-ginger-*": {
+            "biorealm": [
+                "central palearctic",
+                "eastern palearctic",
+                "pacific palearctic"
+            ],
+            "bioriver": "both"
+        },
+        "*-skirret-*": {
+            "biorealm": [
+                "atlantic palearctic",
+                "central palearctic",
+                "eastern palearctic"
+            ],
+            "bioriver": "both"
+        },
+        "*-marshmallow-*": {
+            "biorealm": [
+                "atlantic palearctic",
+                "central palearctic",
+                "eastern palearctic"
             ],
             "bioriver": "both"
         }
