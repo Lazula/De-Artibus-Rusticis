@@ -29,21 +29,6 @@
 	    height: 2,
 	    output: { type: "item", code: "deartibusrusticis:sauerkraut-plain-raw", quantity: 2  }
     },
-	{
-	    ingredientPattern: "K ,CS",
-	    shapeless: true,
-	    ingredients: {
-		    "K": { type: "item", tags: ["tool-knife"], isTool: true },
-		    "C": { type: "item", code: "game:vegetable-cabbage", quantity: 2 },
-            "S": { type: "item", code: "deartibusrusticis:driedherb-{herb}", quantity: 1 },
-	    },
-        allowedVariants: {
-			herb: ["whitemustard", "anise", "garlic"]
-		},
-	    width: 2,
-	    height: 2,
-	    output: { type: "item", code: "deartibusrusticis:sauerkraut-plain-raw", quantity: 2  }
-    },
     {
 	    ingredientPattern: "K ,CS",
 	    shapeless: true,
@@ -78,21 +63,6 @@
 		    "K": { type: "item", tags: ["tool-cleaver"], isTool: true },
 		    "C": { type: "item", code: "game:vegetable-cabbage", quantity: 2 },
             "S": { type: "item", code: "deartibusrusticis:herb-{herb}", quantity: 1 },
-	    },
-        allowedVariants: {
-			herb: ["whitemustard", "anise", "garlic"]
-		},
-	    width: 2,
-	    height: 2,
-	    output: { type: "item", code: "deartibusrusticis:sauerkraut-plain-raw", quantity: 2  }
-    },
-	{
-	    ingredientPattern: "K ,CS",
-	    shapeless: true,
-	    ingredients: {
-		    "K": { type: "item", tags: ["tool-cleaver"], isTool: true },
-		    "C": { type: "item", code: "game:vegetable-cabbage", quantity: 2 },
-            "S": { type: "item", code: "deartibusrusticis:driedherb-{herb}", quantity: 1 },
 	    },
         allowedVariants: {
 			herb: ["whitemustard", "anise", "garlic"]
@@ -148,23 +118,6 @@
 	    height: 3,
 	    output: { type: "item", code: "deartibusrusticis:sauerkraut-rich-raw", quantity: 2  }
     },
-	{
-	    ingredientPattern: "K ,CS,VD",
-	    shapeless: true,
-	    ingredients: {
-		    "K": { type: "item", tags: ["tool-knife"], isTool: true },
-		    "C": { type: "item", code: "game:vegetable-cabbage", quantity: 2 },
-            "S": { type: "item", code: "deartibusrusticis:driedherb-{herb}", quantity: 1 },
-            "V": { type: "item", code: "game:vegetable-carrot", quantity: 1 },
-            "D": { type: "item", code: "game:vegetable-onion", quantity: 1 },
-	    },
-        allowedVariants: {
-			herb: ["whitemustard", "anise", "garlic"]
-		},
-	    width: 2,
-	    height: 3,
-	    output: { type: "item", code: "deartibusrusticis:sauerkraut-rich-raw", quantity: 2  }
-    },
     {
 	    ingredientPattern: "K ,CS,VD",
 	    shapeless: true,
@@ -203,23 +156,6 @@
 		    "K": { type: "item", tags: ["tool-cleaver"], isTool: true },
 		    "C": { type: "item", code: "game:vegetable-cabbage", quantity: 2 },
             "S": { type: "item", code: "deartibusrusticis:herb-{herb}", quantity: 1 },
-            "V": { type: "item", code: "game:vegetable-carrot", quantity: 1 },
-            "D": { type: "item", code: "game:vegetable-onion", quantity: 1 },
-	    },
-        allowedVariants: {
-			herb: ["whitemustard", "anise", "garlic"]
-		},
-	    width: 2,
-	    height: 3,
-	    output: { type: "item", code: "deartibusrusticis:sauerkraut-rich-raw", quantity: 2  }
-    },
-	{
-	    ingredientPattern: "K ,CS,VD",
-	    shapeless: true,
-	    ingredients: {
-		    "K": { type: "item", tags: ["tool-cleaver"], isTool: true },
-		    "C": { type: "item", code: "game:vegetable-cabbage", quantity: 2 },
-            "S": { type: "item", code: "deartibusrusticis:driedherb-{herb}", quantity: 1 },
             "V": { type: "item", code: "game:vegetable-carrot", quantity: 1 },
             "D": { type: "item", code: "game:vegetable-onion", quantity: 1 },
 	    },
@@ -277,22 +213,6 @@
 	    height: 2,
 	    output: { type: "item", code: "deartibusrusticis:sauerkraut-plain-raw", quantity: 2  }
     },
-	{
-		enabled: false,
-	    ingredientPattern: "K ,CS",
-	    shapeless: true,
-	    ingredients: {
-		    "K": { type: "item", tags: ["tool-knife"], isTool: true },
-		    "C": { type: "item", code: "cabbagenerfpumpkinbuff:choppedvegetable-cabbage",  "quantity": 4 },
-            "S": { type: "item", code: "deartibusrusticis:driedherb-{herb}", quantity: 1 },
-	    },
-        allowedVariants: {
-			herb: ["whitemustard", "anise", "garlic"]
-		},
-	    width: 2,
-	    height: 2,
-	    output: { type: "item", code: "deartibusrusticis:sauerkraut-plain-raw", quantity: 2  }
-    },
     {
 		enabled: false,
 	    ingredientPattern: "K ,CS",
@@ -330,22 +250,6 @@
 		    "K": { type: "item", tags: ["tool-cleaver"], isTool: true },
 		    "C": { type: "item", code: "cabbagenerfpumpkinbuff:choppedvegetable-cabbage",  "quantity": 4 },
             "S": { type: "item", code: "deartibusrusticis:herb-{herb}", quantity: 1 },
-	    },
-        allowedVariants: {
-			herb: ["whitemustard", "anise", "garlic"]
-		},
-	    width: 2,
-	    height: 2,
-	    output: { type: "item", code: "deartibusrusticis:sauerkraut-plain-raw", quantity: 2  }
-    },
-	{
-		enabled: false,
-	    ingredientPattern: "K ,CS",
-	    shapeless: true,
-	    ingredients: {
-		    "K": { type: "item", tags: ["tool-cleaver"], isTool: true },
-		    "C": { type: "item", code: "cabbagenerfpumpkinbuff:choppedvegetable-cabbage",  "quantity": 4 },
-            "S": { type: "item", code: "deartibusrusticis:driedherb-{herb}", quantity: 1 },
 	    },
         allowedVariants: {
 			herb: ["whitemustard", "anise", "garlic"]
@@ -404,24 +308,6 @@
 	    height: 3,
 	    output: { type: "item", code: "deartibusrusticis:sauerkraut-rich-raw", quantity: 2  }
     },
-	{
-		enabled: false,
-	    ingredientPattern: "K ,CS,VD",
-	    shapeless: true,
-	    ingredients: {
-		    "K": { type: "item", tags: ["tool-knife"], isTool: true },
-		    "C": { type: "item", code: "cabbagenerfpumpkinbuff:choppedvegetable-cabbage",  "quantity": 4 },
-            "S": { type: "item", code: "deartibusrusticis:driedherb-{herb}", quantity: 1 },
-            "V": { type: "item", code: "game:vegetable-carrot", quantity: 1 },
-            "D": { type: "item", code: "game:vegetable-onion", quantity: 1 },
-	    },
-        allowedVariants: {
-			herb: ["whitemustard", "anise", "garlic"]
-		},
-	    width: 2,
-	    height: 3,
-	    output: { type: "item", code: "deartibusrusticis:sauerkraut-rich-raw", quantity: 2  }
-    },
     {
 		enabled: false,
 	    ingredientPattern: "K ,CS,VD",
@@ -463,24 +349,6 @@
 		    "K": { type: "item", tags: ["tool-cleaver"], isTool: true },
 		    "C": { type: "item", code: "cabbagenerfpumpkinbuff:choppedvegetable-cabbage",  "quantity": 4 },
             "S": { type: "item", code: "deartibusrusticis:herb-{herb}", quantity: 1 },
-            "V": { type: "item", code: "game:vegetable-carrot", quantity: 1 },
-            "D": { type: "item", code: "game:vegetable-onion", quantity: 1 },
-	    },
-        allowedVariants: {
-			herb: ["whitemustard", "anise", "garlic"]
-		},
-	    width: 2,
-	    height: 3,
-	    output: { type: "item", code: "deartibusrusticis:sauerkraut-rich-raw", quantity: 2  }
-    },
-	 {
-		enabled: false,
-	    ingredientPattern: "K ,CS,VD",
-	    shapeless: true,
-	    ingredients: {
-		    "K": { type: "item", tags: ["tool-cleaver"], isTool: true },
-		    "C": { type: "item", code: "cabbagenerfpumpkinbuff:choppedvegetable-cabbage",  "quantity": 4 },
-            "S": { type: "item", code: "deartibusrusticis:driedherb-{herb}", quantity: 1 },
             "V": { type: "item", code: "game:vegetable-carrot", quantity: 1 },
             "D": { type: "item", code: "game:vegetable-onion", quantity: 1 },
 	    },

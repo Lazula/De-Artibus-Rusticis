@@ -26,25 +26,5 @@
     },
     "file": "game:itemtypes/food/flour.json",
     "side": "Server"
-  },
-  {
-    "op": "addmerge",
-    "path": "/attributes/nutritionPropsWhenInMealByType",
-    "value": {
-      "*-flax-perfect": {
-        "satiety": 200,
-        "foodcategory": "grain"
-      },
-      "*-rice-perfect": {
-        "satiety": 425,
-        "foodcategory": "grain"
-      },
-      "*-perfect": {
-        "satiety": 375,
-        "foodcategory": "grain"
-      }
-    },
-    "file": "game:itemtypes/food/bread.json",
-    "side": "Server"
   }
 ]

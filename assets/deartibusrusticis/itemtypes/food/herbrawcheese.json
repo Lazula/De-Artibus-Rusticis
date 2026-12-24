@@ -1,6 +1,6 @@
 {
 	code: "herbrawcheese",
-	class: "DAR.Sliceable",
+	class: "DAR.ExpandedCheese",
 	maxstacksize: 4,
 	attributes: {
 		onDisplayTransform: {
@@ -27,7 +27,7 @@
 		{ code: "type", states: ["salted"] }
 	],
 	heldTpIdleAnimation: "holdbothhandslarge", heldTpUseAnimation: "twohandplaceblock",
-	shape: { base: "item/food/dairy/rawcheese-herb" },
+	shape: { base: "game:item/food/dairy/cheese/rawcheese-{type}" },
 	creativeinventory: { "general": ["*"], "items": ["*"], "deartibusrusticis": ["*"] },
 	materialDensity: 700,
 	transitionableProps: [{
@@ -36,7 +36,7 @@
 		transitionHours: { avg: 336 },
 		transitionedStack: { type: "item", codeByType: 
 			{
-				"*-salted": "deartibusrusticis:herbcheese-normal-4slice",
+				"*-salted": "deartibusrusticis:cheese-herb-4slice",
 			}
 		},
 		transitionRatio: 1

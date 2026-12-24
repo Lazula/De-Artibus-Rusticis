@@ -3,10 +3,12 @@
 	"code": "cookedvegetable",
 	"maxstacksize": 64,
 	"variantgroups": [
-		{ "code": "type", "states": ["beetroot", "leek", "lettuce", "garlic", "horseradish", "cucumber", "pickledbeetroot", "pickledleek", "pickledlettuce", "pickledgarlic", "pickledhorseradish", "pickledcucumber", "rampion", "pickledrampion", "skirret", "pickledskirret"] },
+		{ "code": "type", "states": ["beetroot", "leek", "lettuce", "shreddedlettuce", "garlic", "horseradish", "cucumber", "pickledbeetroot", "pickledleek", "pickledlettuce", "pickledshreddedlettuce", "pickledgarlic", "pickledhorseradish", "pickledcucumber"] },
 		{ "code": "state", "states": ["partbaked", "perfect", "charred" ] }
 	],
 	"shapeByType": {
+		"*-pickledshreddedlettuce-*": {"base": "deartibusrusticis:item/food/pickledvegetable/vegetable-shreddedlettuce"},
+		"*-shreddedlettuce-*": {"base": "deartibusrusticis:item/food/vegetable/vegetable-shreddedlettuce"},
 		"*-pickledgarlic-*": {"base": "deartibusrusticis:item/food/pickledvegetable/pickled-garlic"},
         "*-pickledhorseradish-*": {"base": "deartibusrusticis:item/food/pickledvegetable/pickled-horseradish"},
 		"*-pickledleek-*": {"base": "deartibusrusticis:item/food/pickledvegetable/pickled-leek"},
@@ -14,9 +16,6 @@
 		"*-pickledcucumber-*": {"base": "deartibusrusticis:item/food/pickledvegetable/vegetable-cucumber"},
 		"*-pickledbeetroot-*" : {base: "game:item/food/pickledvegetable/turnip"},
 		"*-beetroot-*": { base: "game:item/food/vegetable/turnip"},
-		"*-pickledrampion-*": { "base":"deartibusrusticis:item/food/pickledvegetable/vegetable-rampion.json"},
-		"*-rampion-*": { "base": "deartibusrusticis:item/food/vegetable/vegetable-rampion.json"},
-		"*-pickledskirret-*": { "base":"deartibusrusticis:item/food/pickledvegetable/vegetable-skirret.json"},
 		"cookedvegetable-*": { "base": "deartibusrusticis:item/food/vegetable/vegetable-{type}"}
 	},
 	"textures": {
@@ -27,6 +26,8 @@
 	    "horseradish": { "base": "deartibusrusticis:item/EF/baked/{state}/horseradish" },
 	    "leek": { "base": "deartibusrusticis:item/EF/baked/{state}/leek" },
         "lettuce": { "base": "deartibusrusticis:item/EF/baked/{state}/lettuce"},
+		"pickledshreddedlettuce": { base: "deartibusrusticis:item/EF/baked/{state}/pickledlettuce"},
+		"shreddedlettuce": { "base": "deartibusrusticis:item/EF/baked/{state}/lettuce"},
 	    "cucumber": { "base": "deartibusrusticis:item/EF/baked/{state}/cucumber"},
         "turnip": {"base": "deartibusrusticis:item/EF/baked/{state}/pickledbeet"},
 		"pickledgarlic": { base: "deartibusrusticis:item/EF/baked/{state}/pickledgarlic" },
@@ -34,10 +35,6 @@
 		"pickledleek": { base: "deartibusrusticis:item/EF/baked/{state}/pickledleek" },
 		"pickledlettuce": { base: "deartibusrusticis:item/EF/baked/{state}/pickledlettuce"},
 		"pickledcucumber": { base: "deartibusrusticis:item/EF/baked/{state}/pickledcucumber"},
-		"rampion": { base: "deartibusrusticis:item/EF/baked/{state}/rampion"},
-		"pickledrampion": { base: "deartibusrusticis:item/EF/baked/{state}/pickledrampion"},
-		"skirret": { base: "deartibusrusticis:item/EF/baked/{state}/skirret"},
-		"pickledskirret": { base: "deartibusrusticis:item/EF/baked/{state}/pickledskirret"},
 	},
     "attributes": {
       "displaycaseable": true,
@@ -51,6 +48,8 @@
     	    		"*-beetroot-*": { translation: { x: 0, y: -0.45, z: -0.125 }, rotation: { x: 0, y: 45, z: -90 }, scale: 0.6 },
     	    		"*-leek-*": { translation: { x: 0.2, y: -0.475, z: 0.1 }, rotation: { x: 91, y: 0, z: -45 }, scale: 0.5 },
     	    		"*-lettuce-*": { translation: { x: 0, y: -0.275, z: 0 }, rotation: { x: 0, y: 45, z: 3 }, scale: 0.4 },
+					"*-shreddedlettuce-*": { translation: { x: 0, y: -0.275, z: 0 }, rotation: { x: 0, y: 45, z: 3 }, scale: 0.4 },
+					"*-pickledshreddedlettuce-*": { translation: { x: 0, y: -0.275, z: 0 }, rotation: { x: 0, y: 45, z: 3 }, scale: 0.4 },
           			"*-cucumber-*": { translation: { x: 0, y: -0.225, z: -0.05 }, rotation: { x: 0, y: 135, z: 0 }, scale: 0.59 },
           			"*-horseradish-*": { translation: { x: 0, y: -0.3, z: 0 }, rotation: { x: 0, y: 45, z: 0 }, scale: 0.4 },
 					"*-pickledgarlic-*": { translation: { x: 0, y: -0.3, z: 0 }, rotation: { x: 0, y: -125, z: 1 }, scale: 0.4 },
@@ -128,6 +127,17 @@
 				"initialCode": "deartibusrusticis:pickledvegetable-lettuce"
 			}
 		},
+		"*-pickledshreddedlettuce-partbaked": {
+			"bakingProperties": {
+				"temp": 100,
+				"levelFrom": 0.25,
+				"levelTo": 0.5,
+				"startScaleY": 1.0,
+				"endScaleY": 0.9,
+				"resultCode": "deartibusrusticis:cookedvegetable-pickledshreddedlettuce-perfect",
+				"initialCode": "deartibusrusticis:pickledvegetable-shreddedlettuce"
+			}
+		},
 		"*-partbaked": {
 			"bakingProperties": {
 				"temp": 100,
@@ -176,21 +186,21 @@
 	"nutritionPropsByType": {
 		"*-lettuce-partbaked": { "satiety": 215, "foodcategory": "Vegetable" },
         "*-pickledlettuce-partbaked": { "satiety": 185, "foodcategory": "Vegetable" },
-		"@*-(pickledgarlic|pickledbeetroot|pickledhorseradish|pickledleek|pickledcucumber)-partbaked": { "satiety": 90, "foodcategory": "Vegetable" },
+		"@*-(pickledgarlic|pickledbeetroot|pickledhorseradish|pickledleek|pickledcucumber|pickledshreddedlettuce)-partbaked": { "satiety": 90, "foodcategory": "Vegetable" },
 		"cookedvegetable-*-partbaked": { "satiety": 110, "foodcategory": "Vegetable" },
 
 		"*-lettuce-perfect": { "satiety": 250, "foodcategory": "Vegetable" },
         "*-pickledlettuce-perfect": { "satiety": 220, "foodcategory": "Vegetable" },
-		"@*-(pickledgarlic|pickledbeetroot|pickledhorseradish|pickledleek|pickledcucumber)-perfect": { "satiety": 120, "foodcategory": "Vegetable" },
+		"@*-(pickledgarlic|pickledbeetroot|pickledhorseradish|pickledleek|pickledcucumber|pickledshreddedlettuce)-perfect": { "satiety": 120, "foodcategory": "Vegetable" },
 		"cookedvegetable-*-perfect": { "satiety": 140, "foodcategory": "Vegetable" },
 
 		"*-lettuce-charred": { "satiety": 230, "foodcategory": "Vegetable" },
         "*-pickledlettuce-charred": { "satiety": 200, "foodcategory": "Vegetable" },
-		"@*-(pickledgarlic|pickledbeetroot|pickledhorseradish|pickledleek|pickledcucumber)-charred": { "satiety": 100, "foodcategory": "Vegetable" },
+		"@*-(pickledgarlic|pickledbeetroot|pickledhorseradish|pickledleek|pickledcucumber|pickledshreddedlettuce)-charred": { "satiety": 100, "foodcategory": "Vegetable" },
 		"cookedvegetable-*-charred": { "satiety": 125, "foodcategory": "Vegetable" }
 	},
     "transitionablePropsByType": {
-        "@*-(pickledgarlic|pickledbeetroot|pickledhorseradish|pickledleek|pickledcucumber)": [{
+        "@*-(pickledgarlic|pickledbeetroot|pickledhorseradish|pickledleek|pickledcucumber|pickledshreddedlettuce)": [{
       		"type": "Perish",
       		"freshHours": { "avg": 1800 },
       		"transitionHours": { "avg": 240 },
@@ -225,26 +235,6 @@
     	rotation: { x: 0, y: 45, z: -165 },
     	origin: { x: 0.5, y: 0.35, z: 0.5 },
     	scale: 2.01
-		},
-		"*-rampion-*": {
-		rotation: { x: 0, y: -45, z: 33 },
-    	origin: { x: 0.45, y: 0.05, z: 0.55 },
-    	scale: 2.26
-		},
-		"*-pickledrampion-*": {
-		rotation: { x: 0, y: -45, z: 33 },
-    	origin: { x: 0.45, y: 0.05, z: 0.55 },
-    	scale: 2.26
-		},
-		"*-skirret-*": {
-		rotation: { x: 16, y: -45, z: 45 },
-    	origin: { x: 0.3, y: 0, z: 0.5 },
-    	scale: 2.5
-		},
-		"*-pickledskirret-*": {
-		rotation: { x: 16, y: -45, z: 45 },
-    	origin: { x: 0.3, y: 0, z: 0.5 },
-    	scale: 2.5
 		},
 		"*-leek-*": {
     	translation: { x: -5, y: 5, z: 0 },
@@ -325,30 +315,6 @@
     	rotation: { x: 0, y: 0, z: 0 },
  		origin: { x: 0.5, y: 0.5, z: 0.5299 },
     	scale: 2.00
-		},
-		"*-pickledskirret-*": {
-		translation: { x: 0, y: 0.05, z: 0 },
-    	rotation: { x: 90, y: 0, z: 0 },
-    	origin: { x: 0.5, y: 0.5, z: 0.5299 },
-    	scale: 2.5
-		},
-		"*-skirret-*": {
-		translation: { x: 0, y: 0.05, z: 0 },
-    	rotation: { x: 90, y: 0, z: 0 },
-    	origin: { x: 0.5, y: 0.5, z: 0.5299 },
-    	scale: 2.5
-		},
-		"*-rampion-*": {
-		translation: { x: 0, y: 0.05, z: 0 },
-    	rotation: { x: 90, y: 0, z: 0 },
-   		origin: { x: 0.5, y: 0.5, z: 0.5299 },
-    	scale: 2.01
-		},
-		"*-pickledrampion-*": {
-		translation: { x: 0, y: 0.05, z: 0 },
-    	rotation: { x: 90, y: 0, z: 0 },
-   		origin: { x: 0.5, y: 0.5, z: 0.5299 },
-    	scale: 2.01
 		},
 		"*-leek-*": {
     	translation: { x: 0, y: 0, z: 0 },
@@ -435,26 +401,6 @@
     	rotation: { x: 90, y: 0, z: 0 },
     	scale: 0.5
   		},
-		"*-pickledrampion-*": {
-		translation: { x: -1.2, y: -0.85, z: -1.1 },
-   		rotation: { x: 0, y: -180, z: 0 },
-    	scale: 0.42
-		},
-		"*-skirret-*": {
-		translation: { x: -0.9, y: -0.45, z: -0.85 },
-    	rotation: { x: 0, y: -180, z: 0 },
-    	scale: 0.52
-		},
-		"*-pickledskirret-*": {
-		translation: { x: -0.9, y: -0.45, z: -0.85 },
-    	rotation: { x: 0, y: -180, z: 0 },
-    	scale: 0.52
-		},
-		"*-rampion-*": {
-		translation: { x: -1.2, y: -0.85, z: -1.1 },
-   		rotation: { x: 0, y: -180, z: 0 },
-    	scale: 0.42
-		},
 		"*-garlic-*": {
   		translation: { x: -0.3, y: -1, z: -1.9 },
     	rotation: { x: 180, y: 0, z: -100 },

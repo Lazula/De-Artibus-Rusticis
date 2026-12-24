@@ -1,6 +1,6 @@
 {
-	code: "spicecheese",
-	class: "DAR.Sliceable",
+	code: "cheese",
+	class: "DAR.ExpandedCheese",
 	maxstacksizeByType: {
 		"*-1slice": 16,
 		"*-2slice": 8,
@@ -37,13 +37,14 @@
 		},
 		nutritionPropsWhenInMeal: {
 			satietyByType:  {
-				"*-normal-1slice": 405,
-				"*-covered-1slice": 450,
+				"*-blue-1slice": 300,
+				"*-cheddar-1slice": 360,
 			},
 			foodcategory: "Dairy"
 		},
 		inPiePropertiesByType: {
-			"*-1slice": { texture: "game:block/food/pie/fill-cheddar", partType: 'Filling' }
+			"*-cheddar-1slice": { texture: "block/food/pie/fill-cheddar", partType: 'Filling' },
+			"*-blue-1slice": { texture: "block/food/pie/fill-bluecheese", partType: 'Filling' }
 		},
 		handbook: {
 			groupBy: ["cheese-*-{part}"]
@@ -70,23 +71,19 @@
 		"*-4slice": "twohandplaceblock",
 	},
 	variantgroups: [
-		{ code: "type", states: ["normal", "covered"] },
+		{ code: "type", states: ["spice"] },
 		{ code: "part", states: ["1slice", "2slice", "3slice", "4slice"] },
 	],
-	shapeByType: {
-		"*-normal-*": { base: "item/food/dairy/spice-{type}-{part}" },
-		"*-covered-*": { base: "item/food/dairy/spice-{type}-{part}" }
-	},
-	creativeinventory: { "general": ["*-4slice", "*-1slice"], "deartibusrusticis": ["*-4slice", "*-1slice"] },
+	shape: { base: "game:item/food/dairy/cheese/cheddar-{part}" },
+	creativeinventory: { "general": ["*-4slice", "*-1slice"], "items": ["*-4slice", "*-1slice"], "deartibusrusticis": ["*-4slice", "*-1slice"] },
 	materialDensity: 700,
 	nutritionPropsByType: {
-		"*-normal-1slice": { satiety: 270, health: 0, foodcategory: "Dairy" },
-		"*-covered-1slice": { satiety: 300, health: 0, foodcategory: "Dairy" }
+		"spicecheese-1slice": { satiety: 240, health: 0, foodcategory: "Dairy" }
 	},
 	transitionableProps: [{
 		type: "Perish",
 		freshHoursByType: {
-			"*": { avg: 4320 },
+			"deartibusrusticis:spicecheese-*": { avg: 4320 },
 		},
 		transitionHours: { avg: 12 },
 		transitionedStack: { type: "item", code: "game:rot" },

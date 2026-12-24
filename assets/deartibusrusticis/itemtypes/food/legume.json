@@ -7,54 +7,52 @@ code: "legume",
 	],
 	variantgroups: [
 		{ code: "type", states: ["peas", "lentils", "favabeans"]}
-	],
-	shapebytype: {
-		"*-peas": { base: "item/food/legume/legume-peas"},
-		"*-lentils": { base: "game:item/resource/crushed/normal"},
-		"*-favabeans": { base: "item/food/legume/legume-favabeans"}
-	},
-	textures: { 
-		"peas": { base: "item/food/legume/peas" },
-		"quartz": { base: "item/food/legume/lentils" },
-		"favabean": { base: "item/food/legume/favabean" }
-	},
-	attributes: {
-		shelvable: true,
-		foodTags: ["{type}"],
-		inContainerTexture: { base: "deartibusrusticis:block/wood/barrel/{type}" },
-		inPiePropertiesByType: {
+],
+shapebytype: {
+	"*-peas": { base: "item/food/legume/legume-peas"},
+	"*-lentils": { base: "game:item/resource/crushed/normal"},
+	"*-favabeans": { base: "item/food/legume/legume-favabeans"}
+},
+textures: { 
+	"peas": { base: "item/food/legume/peas" },
+	"quartz": { base: "item/food/legume/lentils" },
+	"favabean": { base: "item/food/legume/favabean" }
+},
+attributes: {
+shelvable: true,
+foodTags: ["{type}"],
+inContainerTexture: { base: "deartibusrusticis:block/wood/barrel/{type}" },
+inPiePropertiesByType: {
                     "*-lentils": { texture: "deartibusrusticis:block/food/pie/fill-{type}", partType: "Filling", foodCategory: "Vegetable", mixingCodes: ["potpie"] },
 					"*-favabeans": { texture: "deartibusrusticis:block/food/pie/fill-{type}", partType: "Filling", foodCategory: "Vegetable", mixingCodes: ["potpie"] },
 					"*-peas": { texture: "deartibusrusticis:block/food/pie/fill-{type}", partType: "Filling", foodCategory: "Vegetable", mixingCodes: ["potpie"] }
 						},
-		nutritionPropsWhenInMeal: { satiety: 200, foodcategoryByType: { 
-					"*-peas": "Vegetable",
-					"*-bakedpeas": "Vegetable",  
-					"*-lentils": "Protein" } 
-						},
-		groundStorageTransformByType: {
+nutritionPropsWhenInMeal: { satiety: 200, foodcategoryByType: { 
+	"*-peas": "Vegetable", "*-favabeans": "Protein", "*-lentils": "Protein" } 
+},
+groundStorageTransformByType: {
 					"*-favabeans": { translation: { x: 0, y: -0.15, z: 0 }, scale: 0.65 },
 					"*-lentils": { translation: { x: 0, y: -0.15, z: 0 }, scale: 0.65 },
 					"*-peas": { translation: { x: 0, y: -0.275, z: 0 }, scale: 0.4 }
 						},	
-		onshelfTransformByType: {
+onshelfTransformByType: {
 					"*-favabeans": { translation: { x: 0, y: -0.1, z: 0 }, scale: 0.7 },
 					"*-peas": { translation: { x: 0, y: -0.3, z: 0 }, scale: 0.4 }
 						},
-		inTrapTransformByType: {
+inTrapTransformByType: {
 					"*-favabeans": { translation: { x: -0.1, y: -0.175, z: 0 }, scale: 0.5 },
 					"*-lentils": { translation: { x: -0.15, y: -0.2, z: 0 }, scale: 0.5 },
 					"*-peas": { translation: { x: -0.2, y: -0.1, z: 0 }, scale: 0.67 }
-			}
-		},
-	creativeinventory: { "general": ["*"], "deartibusrusticis": [ "*" ] },
-	storageFlags: 33,
-	nutritionPropsByType: {
-    	"*peas": { satiety: 100, foodcategory: "Vegetable" },
-		"*lentils": { satiety: 100, foodcategory: "Protein" },
-		"*favabeans": { satiety: 100, foodcategory: "Protein" }
-	},
-	transitionablePropsByType: {
+	}
+},
+creativeinventory: { "general": ["*"], "deartibusrusticis": [ "*" ] },
+storageFlags: 33,
+nutritionPropsByType: {
+    "*peas": { satiety: 100, foodcategory: "Vegetable" },
+	"*lentils": { satiety: 100, foodcategory: "Protein" },
+	"*favabeans": { satiety: 100, foodcategory: "Protein" }
+},
+transitionablePropsByType: {
 	"*": [ {
 				type: "Perish",
 				freshHours: { avg: 672 },

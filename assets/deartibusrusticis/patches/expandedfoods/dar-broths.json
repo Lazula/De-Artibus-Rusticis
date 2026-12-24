@@ -14,21 +14,6 @@
     "side": "server",
     "dependsOn": [ { "modid": "expandedfoods", "invert": "true" } ]
 	},
-	{
-		  "op": "addmerge",
-		  "file": "deartibusrusticis:recipes/cooking/springtimesoup.json",
-		  "path": "/ingredients/0/validStacks",
-		  "value": [
-            { "type": "item", "code": "deartibusrusticis:chickenbrothportion",  shapeElement: "bowl/base"},
-      			{ "type": "item", "code": "deartibusrusticis:fishbrothportion",  shapeElement: "bowl/base" },
-     			{ "type": "item", "code": "deartibusrusticis:vegetablebrothportion",  shapeElement: "bowl/base" },
-      			{ "type": "item", "code": "deartibusrusticis:meatbrothportion",  shapeElement: "bowl/base" },
-      			{ "type": "item", "code": "deartibusrusticis:marrowbrothportion",  shapeElement: "bowl/base" }
-
-		],
-    "side": "server",
-    "dependsOn": [ { "modid": "expandedfoods", "invert": "true" } ]
-	},
     {
 		  "op": "addmerge",
 		  "file": "deartibusrusticis:recipes/cooking/poach.json",
@@ -45,110 +30,11 @@
     "dependsOn": [ { "modid": "expandedfoods", "invert": "true" } ]
 	},
 	{
-    	"op": "addmerge",
-    	"path": "/4/ingredients/3/validStacks",
-    	"value": [
-			{ type: "item", code: "deartibusrusticis:chickenbrothportion"},
-			{ type: "item", code: "deartibusrusticis:vegetablebrothportion"}
-		],
-    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
-		"dependsOn": [ { "modid": "expandedfoods", "invert": "true" } ],
-    	"side": "Server"
-  	},
-	{
-    	"op": "addmerge",
-    	"path": "/4/ingredients/3/validStacks",
-    	"value": [
-			{ type: "item", code: "expandedfoods:brothportion-meat"},
-			{ type: "item", code: "expandedfoods:brothportion-vegetable"}
-		],
-    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
-		"dependsOn": [ { "modid": "expandedfoods"} ],
-    	"side": "Server"
-  	},
-	{
-    	"op": "addmerge",
-    	"path": "/7/ingredients/2/validStacks",
-    	"value": [
-			{ type: "item", code: "deartibusrusticis:chickenbrothportion"},
-			{ type: "item", code: "deartibusrusticis:vegetablebrothportion"}
-		],
-    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
-		"dependsOn": [ { "modid": "expandedfoods", "invert": "true" } ],
-    	"side": "Server"
-  	},
-	{
-    	"op": "addmerge",
-    	"path": "/7/ingredients/2/validStacks",
-    	"value": [
-			{ type: "item", code: "expandedfoods:brothportion-meat"},
-			{ type: "item", code: "expandedfoods:brothportion-vegetable"}
-		],
-    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
-		"dependsOn": [ { "modid": "expandedfoods"} ],
-    	"side": "Server"
-  	},
-	{
-    	"op": "addmerge",
-    	"path": "/8/ingredients/2/validStacks",
-    	"value": [
-			{ type: "item", code: "deartibusrusticis:chickenbrothportion"},
-			{ type: "item", code: "deartibusrusticis:vegetablebrothportion"}
-		],
-    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
-		"dependsOn": [ { "modid": "expandedfoods", "invert": "true" } ],
-    	"side": "Server"
-  	},
-	{
-    	"op": "addmerge",
-    	"path": "/8/ingredients/2/validStacks",
-    	"value": [
-			{ type: "item", code: "expandedfoods:brothportion-meat"},
-			{ type: "item", code: "expandedfoods:brothportion-vegetable"}
-		],
-    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
-		"dependsOn": [ { "modid": "expandedfoods"} ],
-    	"side": "Server"
-  	},
-	{
 		  "op": "replace",
 		  "file": "deartibusrusticis:itemtypes/liquid/herbbrothportion.json",
 		  "path": "/transitionableProps/0/freshHours/avg",
 		  "value": 2592,
     "side": "server",
     "dependsOn": [ { "modid": "expandedfoods" } ]
-	},
-
-	{
-        "op": "replace",
-        "file": "recipes/cooking/strained-broth.json",
-        "path": "/0/enabled",
-        "value": false,
-        "dependsOn": [{"modid": "expandedfoods"}],
-        "side": "Server"
-    },
-	{
-        "op": "replace",
-        "file": "recipes/cooking/strained-broth.json",
-        "path": "/1/enabled",
-        "value": false,
-        "dependsOn": [{"modid": "expandedfoods"}],
-        "side": "Server"
-    },
-	{
-        "op": "addmerge",
-        "file": "recipes/cooking/strained-broth.json",
-        "path": "/2/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "expandedfoods"}],
-        "side": "Server"
-    },
-	{
-        "op": "addmerge",
-        "file": "recipes/cooking/strained-broth.json",
-        "path": "/3/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "expandedfoods"}],
-        "side": "Server"
-    }
+	}
 ]

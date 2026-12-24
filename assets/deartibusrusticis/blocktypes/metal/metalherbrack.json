@@ -16,7 +16,7 @@
 		dryRate: 8
     },
 	variantgroups: [
-		{ code:"material", states: ["bismuthbronze", "tinbronze", "blackbronze", "iron", "meteoriciron", "steel", "gold", "silver"] }
+		{ code:"material", loadFromProperties: "block/toolmetal" }
 	],
 	shape: { base: "block/metal/metalherbrack"},
     textures: {

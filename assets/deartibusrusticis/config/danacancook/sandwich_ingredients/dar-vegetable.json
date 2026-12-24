@@ -11,13 +11,13 @@
         "rotate": true,
         "rotation": { "avg": 1, "var": 0.5 }
     },
-    "processed-lettuce": {
+    "vegetable-shreddedlettuce": {
         "shape": { "base": "deartibusrusticis:item/sandwich_ingredients_dar/shreddedlettuce-sandwich" },
         "size": 0.00625, // 0.1/16
         "rotate": true,
         "rotation": { "avg": 1, "var": 0.5 }
     },
-    "pickledprocessed-lettuce": {
+    "pickledvegetable-shreddedlettuce": {
         "shape": { "base": "deartibusrusticis:item/sandwich_ingredients_dar/shreddedlettuce-sandwich" },
         "size": 0.00625, // 0.1/16
         "rotate": true,
@@ -45,126 +45,6 @@
         "rotation": { "avg": 1, "var": 0.1 }
     },
     "pickledvegetable-beetroot": {
-        "shape": { "base": "danacancook:item/sandwich_ingredients_vanilla/generic_6" },
-        "textures":  {
-          "all":  { "base": "deartibusrusticis:block/food/pie/fill-{type}" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.1 }
-    },
-    "vegetable-rampionleaf": {
-        "shape": { "base": "deartibusrusticis:item/sandwich_ingredients_dar/rampion-sandwich" },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.1 }
-    },
-    "pickledvegetable-rampionleaf": {
-        "shape": { "base": "deartibusrusticis:item/sandwich_ingredients_dar/rampion-sandwich" },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.1 }
-    },
-    "pickledprocessed-rampionleaf": {
-        "shape": { "base": "deartibusrusticis:item/sandwich_ingredients_dar/shreddedrampion-sandwich" },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.1 }
-    },
-    "processed-rampionleaf": {
-        "shape": { "base": "deartibusrusticis:item/sandwich_ingredients_dar/shreddedrampion-sandwich" },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.1 }
-    },
-    "vegetable-goosefootleaf": {
-        "shape": { "base": "deartibusrusticis:item/sandwich_ingredients_dar/rampion-sandwich" },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.1 }
-    },
-    "pickledvegetable-goosefootleaf": {
-        "shape": { "base": "deartibusrusticis:item/sandwich_ingredients_dar/rampion-sandwich" },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.1 }
-    },
-    "pickledprocessed-goosefootleaf": {
-        "shape": { "base": "deartibusrusticis:item/sandwich_ingredients_dar/shreddedrampion-sandwich" },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.1 }
-    },
-    "processed-goosefootleaf": {
-        "shape": { "base": "deartibusrusticis:item/sandwich_ingredients_dar/shreddedrampion-sandwich" },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.1 }
-    },
-    "processed-ginger": {
-        "shape": { "base": "danacancook:item/sandwich_ingredients_vanilla/generic_6" },
-        "textures":  {
-          "all":  { "base": "deartibusrusticis:block/food/pie/fill-{type}" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.1 }
-    },
-    "pickledprocessed-ginger": {
-        "shape": { "base": "danacancook:item/sandwich_ingredients_vanilla/generic_6" },
-        "textures":  {
-          "all":  { "base": "deartibusrusticis:block/food/pie/fill-{type}" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.1 }
-    },
-    "vegetable-skirret": {
-        "shape": { "base": "danacancook:item/sandwich_ingredients_vanilla/generic_6" },
-        "textures":  {
-          "all":  { "base": "deartibusrusticis:block/food/pie/fill-{type}" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.1 }
-    },
-    "pickledvegetable-skirret": {
-        "shape": { "base": "danacancook:item/sandwich_ingredients_vanilla/generic_6" },
-        "textures":  {
-          "all":  { "base": "deartibusrusticis:block/food/pie/fill-{type}" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.1 }
-    },
-    "vegetable-lovageroot": {
-        "shape": { "base": "danacancook:item/sandwich_ingredients_vanilla/generic_6" },
-        "textures":  {
-          "all":  { "base": "deartibusrusticis:block/food/pie/fill-{type}" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.1 }
-    },
-    "pickledvegetable-lovageroot": {
-        "shape": { "base": "danacancook:item/sandwich_ingredients_vanilla/generic_6" },
-        "textures":  {
-          "all":  { "base": "deartibusrusticis:block/food/pie/fill-{type}" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.1 }
-    },
-    "pickledprocessed-lovageroot": {
-        "shape": { "base": "danacancook:item/sandwich_ingredients_vanilla/generic_6" },
-        "textures":  {
-          "all":  { "base": "deartibusrusticis:block/food/pie/fill-{type}" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.1 }
-    },
-    "processed-lovageroot": {
         "shape": { "base": "danacancook:item/sandwich_ingredients_vanilla/generic_6" },
         "textures":  {
           "all":  { "base": "deartibusrusticis:block/food/pie/fill-{type}" }
@@ -227,33 +107,6 @@
         "rotate": true,
         "rotation": { "avg": 1, "var": 0.1 }
     },
-    "fruit-quince": {
-        "shape": { "base": "danacancook:item/sandwich_ingredients_vanilla/generic_6" },
-        "textures":  {
-          "all":  { "base": "deartibusrusticis:block/food/pie/fill-{type}" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.1 }
-    },
-    "fruit-fig": {
-        "shape": { "base": "danacancook:item/sandwich_ingredients_vanilla/generic_6" },
-        "textures":  {
-          "all":  { "base": "deartibusrusticis:block/food/pie/fill-{type}" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.1 }
-    },
-    "fruit-leafygoosefoot": {
-        "shape": { "base": "danacancook:item/sandwich_ingredients_vanilla/generic_6" },
-        "textures":  {
-          "all":  { "base": "deartibusrusticis:block/food/pie/fill-{type}" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.1 }
-    },
     "legume-favabeans": {
         "shape": { "base": "deartibusrusticis:item/sandwich_ingredients_dar/favabeans-sandwich" },
         "size": 0.00625, // 0.1/16
@@ -299,15 +152,6 @@
         "rotate": true,
         "rotation": { "avg": 1, "var": 0.5 }
     },
-    "driedherb-*": {
-        "shape": { "base": "deartibusrusticis:item/sandwich_ingredients_dar/herb-sandwich" },
-        "textures":  {
-          "herb":  { "base": "deartibusrusticis:block/food/meal/{type}" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.5 }
-    },
     "spice-*": {
         "shape": { "base": "deartibusrusticis:item/sandwich_ingredients_dar/spice-sandwich" },
         "textures":  {
@@ -317,127 +161,10 @@
         "rotate": true,
         "rotation": { "avg": 1, "var": 0.5 }
     },
-    "herbcheese-*-1slice": {
-        "shape": { "base": "danacancook:item/sandwich_ingredients_vanilla/dairy/cheese-cheddar-1slice" },
-        "textures":  {
-          "all":  { "base": "deartibusrusticis:block/food/dairy/herbcheese" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.5 }
-    },
-    "processed-pea": {
-        "shape": { "base": "danacancook:item/sandwich_ingredients_vanilla/generic_grain" },
-        "textures":  {
-          "all":  { "base": "deartibusrusticis:block/food/pie/fill-peas" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.5 }
-    },
-    "nut-almond": {
-        "shape": { "base": "danacancook:item/sandwich_ingredients_vanilla/generic_grain" },
-        "textures":  {
-          "all":  { "base": "deartibusrusticis:block/food/pie/fill-almond" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.5 }
-    },
-    "nut-chestnut": {
-        "shape": { "base": "danacancook:item/sandwich_ingredients_vanilla/generic_grain" },
-        "textures":  {
-          "all":  { "base": "deartibusrusticis:block/food/pie/fill-chestnut" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.5 }
-    },
-    "nut-hazel": {
-        "shape": { "base": "danacancook:item/sandwich_ingredients_vanilla/generic_grain" },
-        "textures":  {
-          "all":  { "base": "deartibusrusticis:block/food/pie/fill-hazel" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.5 }
-    },
-    "roasted-nut-almond": {
-        "shape": { "base": "danacancook:item/sandwich_ingredients_vanilla/generic_grain" },
-        "textures":  {
-          "all":  { "base": "deartibusrusticis:block/food/pie/fill-almond" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.5 }
-    },
-    "roasted-nut-chestnut": {
-        "shape": { "base": "danacancook:item/sandwich_ingredients_vanilla/generic_grain" },
-        "textures":  {
-          "all":  { "base": "deartibusrusticis:block/food/pie/fill-chestnut" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.5 }
-    },
-    "roasted-nut-hazel": {
-        "shape": { "base": "danacancook:item/sandwich_ingredients_vanilla/generic_grain" },
-        "textures":  {
-          "all":  { "base": "deartibusrusticis:block/food/pie/fill-hazel" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.5 }
-    },
-    "roasted-nut-peanut": {
-        "shape": { "base": "danacancook:item/sandwich_ingredients_vanilla/generic_grain" },
-        "textures":  {
-          "all":  { "base": "deartibusrusticis:block/food/pie/fill-hazel" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.5 }
-    },
-    "processed-splitpea": {
-        "shape": { "base": "danacancook:item/sandwich_ingredients_vanilla/generic_grain" },
-        "textures":  {
-          "all":  { "base": "deartibusrusticis:block/food/pie/fill-peas" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.5 }
-    },
-    "spicecheese-*-1slice": {
-        "shape": { "base": "danacancook:item/sandwich_ingredients_vanilla/dairy/cheese-cheddar-1slice" },
-        "textures":  {
-          "all":  { "base": "deartibusrusticis:block/food/dairy/spicecheese" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.5 }
-    },
-    "blend-simple": {
+    "blend-*": {
         "shape": { "base": "deartibusrusticis:item/sandwich_ingredients_dar/spice-sandwich" },
         "textures":  {
-          "spice":  { "base": "deartibusrusticis:item/food/blend/simple" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.5 }
-    },
-    "blend-herb": {
-        "shape": { "base": "deartibusrusticis:item/sandwich_ingredients_dar/spice-sandwich" },
-        "textures":  {
-          "spice":  { "base": "deartibusrusticis:item/food/blend/herb" }
-        },
-        "size": 0.00625, // 0.1/16
-        "rotate": true,
-        "rotation": { "avg": 1, "var": 0.5 }
-    },
-    "blend-douce": {
-        "shape": { "base": "deartibusrusticis:item/sandwich_ingredients_dar/spice-sandwich" },
-        "textures":  {
-          "spice":  { "base": "deartibusrusticis:item/food/blend/douce" }
+          "spice":  { "base": "deartibusrusticis:block/food/meal/blend-{type}" }
         },
         "size": 0.00625, // 0.1/16
         "rotate": true,

@@ -11,14 +11,6 @@
             "deartibusrusticis:vegetable-leek",
             "deartibusrusticis:vegetable-lettuce",
             "deartibusrusticis:pickledvegetable-lettuce",
-            "deartibusrusticis:vegetable-rampion",
-            "deartibusrusticis:pickledvegetable-rampion",
-            "deartibusrusticis:vegetable-skirret",
-            "deartibusrusticis:pickledvegetable-skirret",
-            "deartibusrusticis:vegetable-marshmallowroot",
-            "deartibusrusticis:pickledvegetable-marshmallowroot",
-            "deartibusrusticis:vegetable-lovageroot",
-            "deartibusrusticis:pickledvegetable-lovageroot",
             "deartibusrusticis:herb-bearleek",
             "deartibusrusticis:herb-anise",
             "deartibusrusticis:herb-estragon",
@@ -28,26 +20,7 @@
             "deartibusrusticis:herb-cress",
             "deartibusrusticis:herb-garlic",
             "deartibusrusticis:herb-chives",
-            "deartibusrusticis:herb-chervil",
-            "deartibusrusticis:herb-lovage",
-            "deartibusrusticis:driedherb-bearleek",
-            "deartibusrusticis:driedherb-anise",
-            "deartibusrusticis:driedherb-estragon",
-            "deartibusrusticis:driedherb-eruca",
-            "deartibusrusticis:driedherb-whitemustard",
-            "deartibusrusticis:driedherb-meum",
-            "deartibusrusticis:driedherb-cress",
-            "deartibusrusticis:driedherb-garlic",
-            "deartibusrusticis:driedherb-chives",
-            "deartibusrusticis:driedherb-chervil",
-            "deartibusrusticis:driedherb-lovage",
-            "deartibusrusticis:vegetable-rampionleaf",
-            "deartibusrusticis:vegetable-marshmallowleaf",
-            "deartibusrusticis:vegetable-goosefootleaf",
-            "deartibusrusticis:pickledvegetable-rampionleaf",
-            "deartibusrusticis:pickledvegetable-marshmallowleaf",
-            "deartibusrusticis:pickledvegetable-goosefootleaf",
-            "deartibusrusticis:vegetable-ginger",
+            "deartibusrusticis:herb-chervil"
         ],
         "dependsOn": [{ "modid": "foodshelves"}]
     },
@@ -63,60 +36,12 @@
         "dependsOn": [{ "modid": "foodshelves"}]
     },
     {
-        "file": "foodshelves:config/restrictions/baskets/fruitbasket.json",
-        "op": "addmerge",
-        "path": "/CollectibleCodes", "side": "server",
-        "value": [
-            "deartibusrusticis:fruit-quince",
-            "deartibusrusticis:fruit-fig",
-            "deartibusrusticis:fruit-leafygoosefoot"
-        ],
-        "dependsOn": [{ "modid": "foodshelves"}]
-    },
-    {
-        "file": "foodshelves:config/restrictions/coolers/fruitcooler.json",
-        "op": "addmerge",
-        "path": "/CollectibleCodes", "side": "server",
-        "value": [
-            "deartibusrusticis:fruit-quince",
-            "deartibusrusticis:fruit-fig",
-            "deartibusrusticis:fruit-leafygoosefoot"
-        ],
-        "dependsOn": [{ "modid": "foodshelves"}]
-    },
-    {
     "file": "foodshelves:config/restrictions/general/liquidystuff.json",
     "op": "addmerge", "path": "/CollectibleCodes", "side": "server",
     "value": [
-        "deartibusrusticis:spice-*",
-        "deartibusrusticis:blend-simple",
-        "deartibusrusticis:blend-douce",
-        "deartibusrusticis:blend-herb",
-        "deartibusrusticis:legume-lentils"
-    ],
-    "dependsOn": [ { "modid": "foodshelves" } ]
-    },
-    {
-    "file": "foodshelves:config/restrictions/general/holderuniversal.json",
-    "op": "addmerge", "path": "/CollectibleCodes", "side": "server",
-    "value": [
-        "deartibusrusticis:tart-*"
-    ],
-    "dependsOn": [ { "modid": "foodshelves" } ]
-    },
-    {
-    "file": "foodshelves:config/restrictions/general/fooduniversal.json",
-    "op": "addmerge", "path": "/CollectibleCodes", "side": "server",
-    "value": [
-        "deartibusrusticis:tart-*"
-    ],
-    "dependsOn": [ { "modid": "foodshelves" } ]
-    },
-    {
-    "file": "foodshelves:config/restrictions/shelves/breadshelf.json",
-    "op": "addmerge", "path": "/CollectibleCodes", "side": "server",
-    "value": [
-        "deartibusrusticis:tart-*"
+      "deartibusrusticis:spice-*",
+      "deartibusrusticis:blend-*",
+      "deartibusrusticis:legume-lentils"
     ],
     "dependsOn": [ { "modid": "foodshelves" } ]
     },

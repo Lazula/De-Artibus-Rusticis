@@ -1,8 +1,8 @@
 {
 	code: "herbcheese",
 	behaviors: [{name: "UnstableFalling"} ],
-	class: "DAR.BlockSliceable",
-	entityClass: "DAR.Sliceable",
+	class: "DAR.BlockExpandedCheese",
+	entityClass: "DAR.ExpandedCheese",
 	creativeinventory: { general: [""], decorative: [""] },
 	attributes: {
 		mapColorCode: "settlement"
@@ -10,10 +10,10 @@
 	blockmaterial: "Soil",
 	drawtype: "json",
 	textures: {
-		"covered-herbcheese": { base: "block/food/dairy/covered-herbcheese"},
-		"herbcheese": { base: "block/food/dairy/herbcheese"},
-
-		"rawcheese-herb":  { base: "block/food/dairy/rawcheese-herb" },
+		"waxedblue": { base: "game:block/food/dairy/waxedblue" },
+		"cheddarjackwaxed": { base: "game:block/food/dairy/waxedblue" },
+		"cheddarjack": { base: "game:block/food/dairy/cheddarjack" },
+		"rawsalted": { base: "game:block/food/dairy/rawsalted" },
 		
 		"rot": { base: "game:item/resource/rot/rot-solids" },
 		"base": { base: "game:item/resource/rot/rot-spill" }

@@ -19,8 +19,8 @@
 	shelvable: true,
 	foodTags: ["{type}"],
 	    nutritionPropsWhenInMealByType: {
-	        "*-plain-pickled": { satiety: 500, foodcategory: "vegetable" },
-	        "*-rich-pickled": { satiety: 650, foodcategory: "vegetable" },
+	        "*-plain-pickled": { satiety: 525, foodcategory: "vegetable" },
+	        "*-rich-pickled": { satiety: 675, foodcategory: "vegetable" },
 		},
 		inContainerTexture: { base: "deartibusrusticis:block/wood/barrel/{type}" },
 		groundStorageTransformByType: {

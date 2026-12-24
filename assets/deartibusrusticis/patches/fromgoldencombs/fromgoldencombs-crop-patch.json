@@ -150,45 +150,5 @@
         "value": {"name": "PushEventOnCropBroken", "properties": { "eventName": "cropbreak", "validCropStages": [7]}},
         "file": "deartibusrusticis:blocktypes/plant/crop/whitemustard.json",
         "side": "server"
-    },
-    {
-        "dependsOn": [ { "modid": "fromgoldencombs" } ],
-        "op": "addmerge",
-        "path": "/behaviors/-",
-        "value": {"name": "PushEventOnCropBroken", "properties": { "eventName": "cropbreak", "validCropStages": [9,10]}},
-        "file": "deartibusrusticis:blocktypes/plant/crop/ginger.json",
-        "side": "server"
-    },
-    {
-        "dependsOn": [ { "modid": "fromgoldencombs" } ],
-        "op": "addmerge",
-        "path": "/behaviors/-",
-        "value": {"name": "PushEventOnCropBroken", "properties": { "eventName": "cropbreak", "validCropStages": [9]}},
-        "file": "deartibusrusticis:blocktypes/plant/crop/leafygoosefoot.json",
-        "side": "server"
-    },
-    {
-        "dependsOn": [ { "modid": "fromgoldencombs" } ],
-        "op": "addmerge",
-        "path": "/behaviors/-",
-        "value": {"name": "PushEventOnCropBroken", "properties": { "eventName": "cropbreak", "validCropStages": [9,10,11,12]}},
-        "file": "deartibusrusticis:blocktypes/plant/crop/lovage.json",
-        "side": "server"
-    },
-    {
-        "dependsOn": [ { "modid": "fromgoldencombs" } ],
-        "op": "addmerge",
-        "path": "/behaviors/-",
-        "value": {"name": "PushEventOnCropBroken", "properties": { "eventName": "cropbreak", "validCropStages": [10,11,12]}},
-        "file": "deartibusrusticis:blocktypes/plant/crop/marshmallow.json",
-        "side": "server"
-    },
-    {
-        "dependsOn": [ { "modid": "fromgoldencombs" } ],
-        "op": "addmerge",
-        "path": "/behaviors/-",
-        "value": {"name": "PushEventOnCropBroken", "properties": { "eventName": "cropbreak", "validCropStages": [9,10,11,12]}},
-        "file": "deartibusrusticis:blocktypes/plant/crop/skirret.json",
-        "side": "server"
     }
 ]

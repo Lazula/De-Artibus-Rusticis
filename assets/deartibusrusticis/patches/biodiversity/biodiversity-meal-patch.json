@@ -95,50 +95,6 @@
 	"dependsOn": [ { "modid": "bdcrop" } ]
 	},
 
-	//Cottage Cheese Meal
-	{
-		"op": "addmerge",
-		"file": "deartibusrusticis:recipes/cooking/cottagecheesemeal.json",
-		"path": "/ingredients/2/validStacks",
-		"value": [
-            { "type": "item", "code": "bdcrop:fruit-*", "shapeElement": "bowl/berries/*" }
-		],
-    "side": "server",
-	"dependsOn": [ { "modid": "bdcrop" } ]
-	},
-	{
-		"op": "addmerge",
-		"file": "deartibusrusticis:recipes/cooking/cottagecheesemeal.json",
-		"path": "/ingredients/3/validStacks",
-		"value": [
-            { "type": "item", "code": "bdcrop:fruit-*", "shapeElement": "bowl/fruit/*" }
-		],
-    "side": "server",
-	"dependsOn": [ { "modid": "bdcrop" } ]
-	},
-
-	//Alcohol to Payne Fondewe
-	{
-		"op": "addmerge",
-		"file": "deartibusrusticis:recipes/cooking/paynefondewe.json",
-		"path": "/ingredients/0/validStacks",
-		"value": [
-           { type: "item", code: "bdcrop:bread-*-perfect"}
-		],
-    "side": "server",
-	"dependsOn": [ { "modid": "bdcrop" } ]
-	},
-	{
-		"op": "addmerge",
-		"file": "deartibusrusticis:recipes/cooking/paynefondewe.json",
-		"path": "/ingredients/1/validStacks",
-		"value": [
-           { type: "item", code: "bdcrop:ciderportion-*"}
-		],
-    "side": "server",
-	"dependsOn": [ { "modid": "bdcrop" } ]
-	},
-
 	//Stock
 	{
       "dependsOn": [ { "modid": "bdcrop" } ],
@@ -251,47 +207,5 @@
         "value": true,
 		"side": "server",
 		"dependsOn": [ { "modid": "bdcrop" } ]
-    },
-
-	//Hippocras
-	{
-        "op": "addmerge",
-        "file": "itemtypes/liquid/moddedhippocras/hippocrasBD.json",
-        "path": "/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "bdcrop"}],
-        "side": "Server"
-    },
-	{
-        "op": "addmerge",
-        "file": "recipes/barrel/moddedhippocras/hippocrasBD.json",
-        "path": "/0/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "bdcrop"}],
-        "side": "Server"
-    },
-	{
-        "op": "addmerge",
-        "file": "recipes/barrel/moddedhippocras/hippocrasBD.json",
-        "path": "/1/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "bdcrop"}],
-        "side": "Server"
-    },
-	{
-        "op": "addmerge",
-        "file": "recipes/barrel/moddedhippocras/hippocrasBD.json",
-        "path": "/2/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "bdcrop"}],
-        "side": "Server"
-    },
-	{
-        "op": "addmerge",
-        "file": "recipes/barrel/moddedhippocras/hippocrasBD.json",
-        "path": "/3/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "bdcrop"}],
-        "side": "Server"
     }
 ]

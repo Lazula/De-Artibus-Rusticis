@@ -92,7 +92,7 @@
 	},
 	cropProps: {
 		requiredNutrient: "N",
-		nutrientConsumption: 7.5,
+		nutrientConsumption: 9,
 		growthStages: 6,
 		totalGrowthMonths: 0.9,
 		heatDamageAbove: 32,

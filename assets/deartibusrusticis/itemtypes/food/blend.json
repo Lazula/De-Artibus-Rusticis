@@ -8,51 +8,25 @@ code: "blend",
 		]
 	},
 	variantgroups: [
-		{ code: "type", states: ["simple", "douce", "herb", "garum"]}
+		{ code: "type", states: ["simple"]}
 	],
 	shapebytype: {
-		"*-garum": { base: "item/food/blend/blend-garum"},
-		"*": { base: "item/food/blend/blend"}
+		"*-simple": { base: "item/food/blend/blend-simple"}
 	},
 	texture: { base: "item/food/blend/{type}" },
 	attributes: {
 		shelvable: true,
 		foodTags: ["{type}"],
 		nutritionPropsWhenInMeal: { 
-				satietyByType: {"*-simple": 150, "*-douce": 150, "*-herb": 150}, 
-				foodcategoryByType: {"*": "Vegetable"} 
+				satietyByType: {"*-simple": 200}, 
+				foodcategoryByType: {"*-simple": "Vegetable"} 
 			},
-			groundStorageTransform: { translation: { x: 0, y: -0.29, z: 0 }, scale: 0.4 },
-			onshelfTransform: { translation: { x: 0, y: -0.29, z: 0 }, scale: 0.4 },
-			seasoningPropsByType: {
-			"*-simple": {
-				isLiquid: false,
-				portionSize: 1,
-				recipeCodeBlacklist: true,
-				recipeCodes: ["jam"],
-				nutritionProperties: { satiety: 100, foodcategory: "vegetable" },
-			},
-			"*-douce": {
-				isLiquid: false,
-				portionSize: 1,
-				recipeCodeBlacklist: true,
-				recipeCodes: ["jam"],
-				nutritionProperties: { satiety: 100, foodcategory: "vegetable" },
-			},
-			"*-herb": {
-				isLiquid: false,
-				portionSize: 1,
-				recipeCodeBlacklist: true,
-				recipeCodes: ["jam"],
-				nutritionProperties: { satiety: 100, foodcategory: "vegetable" },
-			}
-		}
+			groundStorageTransform: { translation: { x: 0, y: -0.2, z: 0 }, scale: 0.6 },
+			onshelfTransform: { translation: { x: 0, y: -0.2, z: 0 }, scale: 0.6 },
 	},
 	creativeinventory: { "general": ["*"], "deartibusrusticis": [ "*" ] },
 	nutritionPropsByType: {
 		"*-simple": { satiety: 125, foodcategory: "Vegetable" },
-		"*-douce": { satiety: 125, foodcategory: "Vegetable" },
-		"*-herb": { satiety: 125, foodcategory: "Vegetable" }
 	},
 	transitionablePropsByType: {
 	"*": [ {
@@ -65,9 +39,9 @@ code: "blend",
         ]
 	},
 	guiTransform: {
-    	translation: { x: 0, y: 4, z: 0 },
-    	rotation: { x: -40, y: -18, z: 180 },
-    	origin: { x: 0.525, y: 0, z: 0.5 },
+    	translation: { x: 0, y: 6, z: 0 },
+    	rotation: { x: -39, y: -31, z: 180 },
+   		origin: { x: 0.5, y: 0, z: 0.5 },
     	scale: 2.5
   	},
   	groundTransform: {

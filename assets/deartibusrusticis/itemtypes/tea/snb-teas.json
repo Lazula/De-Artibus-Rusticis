@@ -6,7 +6,7 @@
   "variantGroups": [
     {
       "code": "herb",
-      "states": [ "anise", "blackcumin", "bearleek", "meum", "chervil", "estragon", "chives", "cress", "whitemustard", "garlic", "ginger", "lovage", "marshmallow", "anise-honey", "blackcumin-honey", "bearleek-honey", "meum-honey", "chervil-honey", "estragon-honey", "chives-honey", "cress-honey", "whitemustard-honey", "garlic-honey", "lovage-honey", "ginger-honey", "marshmallow-honey" ]
+      "states": [ "anise", "blackcumin", "bearleek", "meum", "chervil", "estragon", "chives", "cress", "whitemustard", "garlic", "anise-honey", "blackcumin-honey", "bearleek-honey", "meum-honey", "chervil-honey", "estragon-honey", "chives-honey", "cress-honey", "whitemustard-honey", "garlic-honey" ]
     },
     {
       "code": "mode",
@@ -80,24 +80,6 @@
         },
         "*-garlic-honey-*": {
           "base": "deartibusrusticis:block/liquid/teas/garlic-honey-tea"
-        },
-        "*-lovage-honey-*": {
-          "base": "deartibusrusticis:block/liquid/teas/lovage-honey-tea"
-        },
-        "*-marshmallow-honey-*": {
-          "base": "deartibusrusticis:block/liquid/teas/marshmallow-honey-tea"
-        },
-        "*-ginger-honey-*": {
-          "base": "deartibusrusticis:block/liquid/teas/ginger-honey-tea"
-        },
-        "*-ginger-*": {
-          "base": "deartibusrusticis:block/liquid/teas/ginger-tea"
-        },
-        "*-lovage-*": {
-          "base": "deartibusrusticis:block/liquid/teas/lovage-tea"
-        },
-        "*-marshmallow-*": {
-          "base": "deartibusrusticis:block/liquid/teas/marshmallow-tea"
         }
       },
       "allowSpill": true,
@@ -159,21 +141,6 @@
           "satiety": 40,
           "health": 0.5
         },
-        "*-lovage-hot": {
-          "foodCategory": "Vegetable",
-          "satiety": 40,
-          "health": 0.5
-        },
-        "*-marshmallow-hot": {
-          "foodCategory": "Vegetable",
-          "satiety": 25,
-          "health": 2.0
-        },
-        "*-ginger-hot": {
-          "foodCategory": "Vegetable",
-          "satiety": 40,
-          "health": 0.5
-        },
         "*-anise-honey-hot": {
           "foodCategory": "Vegetable",
           "satiety": 40,
@@ -224,21 +191,6 @@
           "satiety": 75,
           "health": 1.5
         },
-        "*-lovage-honey-hot": {
-          "foodCategory": "Vegetable",
-          "satiety": 75,
-          "health": 1.5
-        },
-        "*-ginger-honey-hot": {
-          "foodCategory": "Vegetable",
-          "satiety": 75,
-          "health": 1.5
-        },
-        "*-marshmallow-honey-hot": {
-          "foodCategory": "Vegetable",
-          "satiety": 40,
-          "health": 4.0
-        },
         "*-anise-cold": {
           "foodCategory": "Vegetable",
           "satiety": 25,
@@ -285,21 +237,6 @@
           "health": 1.0
         },
         "*-garlic-cold": {
-          "foodCategory": "Vegetable",
-          "satiety": 40,
-          "health": 0.5
-        },
-        "*-ginger-cold": {
-          "foodCategory": "Vegetable",
-          "satiety": 40,
-          "health": 0.5
-        },
-        "*-marshmallow-cold": {
-          "foodCategory": "Vegetable",
-          "satiety": 25,
-          "health": 1.0
-        },
-        "*-lovage-cold": {
           "foodCategory": "Vegetable",
           "satiety": 40,
           "health": 0.5
@@ -353,21 +290,6 @@
           "foodCategory": "Vegetable",
           "satiety": 75,
           "health": 1.0
-        },
-        "*-ginger-honey-cold": {
-          "foodCategory": "Vegetable",
-          "satiety": 75,
-          "health": 1.0
-        },
-        "*-marshmallow-honey-cold": {
-          "foodCategory": "Vegetable",
-          "satiety": 40,
-          "health": 2.0
-        },
-        "*-lovage-honey-cold": {
-          "foodCategory": "Vegetable",
-          "satiety": 75,
-          "health": 1.0
         }
       }
     },
@@ -398,12 +320,6 @@
       "*-whitemustard-hot": {hungerRate: { mag: -0.1, sec: 300 }},
       "*-garlic-cold": {miningSpeed: { mag: 0.2, sec: 300 }},
       "*-garlic-hot": {miningSpeed: { mag: 0.2, sec: 300 }},
-      "*-ginger-cold": {hungerRate: { mag: -0.1, sec: 300 }},
-      "*-ginger-hot": {hungerRate: { mag: -0.1, sec: 300 }},
-      "*-marshmallow-cold": {hungerRate: { mag: -0.1, sec: 300 }},
-      "*-marshmallow-hot": {hungerRate: { mag: -0.1, sec: 300 }},
-      "*-lovage-cold": {hungerRate: { mag: -0.1, sec: 300 }},
-      "*-lovage-hot": {hungerRate: { mag: -0.1, sec: 300 }},
       "*-anise-honey-cold": {hungerRate: { mag: -0.2, sec: 300 }},
       "*-anise-honey-hot": {hungerRate: { mag: -0.2, sec: 300 }},
       "*-blackcumin-honey-cold": {rangedSpeed: { mag: 0.2, sec: 120 }},
@@ -423,15 +339,8 @@
       "*-whitemustard-honey-cold": {hungerRate: { mag: -0.2, sec: 600 }},
       "*-whitemustard-honey-hot": {hungerRate: { mag: -0.2, sec: 600 }},
       "*-garlic-honey-cold": {miningSpeed: { mag: 0.2, sec: 600 }},
-      "*-garlic-honey-hot": {miningSpeed: { mag: 0.2, sec: 600 }},
-      "*-ginger-honey-cold": {hungerRate: { mag: -0.2, sec: 600 }},
-      "*-ginger-honey-hot": {hungerRate: { mag: -0.2, sec: 600 }},
-      "*-marshmallow-honey-cold": {hungerRate: { mag: -0.2, sec: 600 }},
-      "*-marshmallow-honey-hot": {hungerRate: { mag: -0.2, sec: 600 }},
-      "*-lovage-honey-cold": {hungerRate: { mag: -0.2, sec: 600 }},
-      "*-lovage-honey-hot": {hungerRate: { mag: -0.2, sec: 600 }}
-      }
-    
+      "*-garlic-honey-hot": {miningSpeed: { mag: 0.2, sec: 600 }}
+    }
   },
   "shape": { "base": "game:item/liquid" },
   "creativeinventoryStacks": [
@@ -446,7 +355,7 @@
               {
                 "type": "item",
                 "code": "deartibusrusticis:tea-{herb}-{mode}",
-                "states": [ "anise-cold", "blackcumin-cold", "bearleek-cold", "meum-cold", "chervil-cold", "estragon-cold", "chives-cold", "cress-cold", "whitemustard-cold", "garlic-cold", "anise-honey-cold", "blackcumin-honey-cold", "bearleek-honey-cold", "meum-honey-cold", "chervil-honey-cold", "estragon-honey-cold", "chives-honey-cold", "cress-honey-cold", "whitemustard-honey-cold", "garlic-honey-cold", "ginger-cold", "ginger-honey-cold", "marshmallow-cold", "marshmallow-honey-cold", "lovage-cold", "lovage-honey-cold", "hot", "cold"], 
+                "states": [ "anise-cold", "blackcumin-cold", "bearleek-cold", "meum-cold", "chervil-cold", "estragon-cold", "chives-cold", "cress-cold", "whitemustard-cold", "garlic-cold", "anise-honey-cold", "blackcumin-honey-cold", "bearleek-honey-cold", "meum-honey-cold", "chervil-honey-cold", "estragon-honey-cold", "chives-honey-cold", "cress-honey-cold", "whitemustard-honey-cold", "garlic-honey-cold", "hot", "cold"], 
                 "makefull": true
               }
             ]
@@ -515,26 +424,8 @@
         },
         "*-garlic-honey-*": {
           "base": "deartibusrusticis:block/liquid/teas/garlic-honey-tea"
-        },
-        "*-lovage-honey-*": {
-          "base": "deartibusrusticis:block/liquid/teas/lovage-honey-tea"
-        },
-        "*-marshmallow-honey-*": {
-          "base": "deartibusrusticis:block/liquid/teas/marshmallow-honey-tea"
-        },
-        "*-ginger-honey-*": {
-          "base": "deartibusrusticis:block/liquid/teas/ginger-honey-tea"
-        },
-        "*-ginger-*": {
-          "base": "deartibusrusticis:block/liquid/teas/ginger-tea"
-        },
-        "*-lovage-*": {
-          "base": "deartibusrusticis:block/liquid/teas/lovage-tea"
-        },
-        "*-marshmallow-*": {
-          "base": "deartibusrusticis:block/liquid/teas/marshmallow-tea"
-    }
-  },
+        }
+    },
   "maxstacksize": 5000,
   "materialDensity": 200,
   "guiTransform": {

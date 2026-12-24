@@ -26,5 +26,33 @@
 			"smeltedStack": { "type": "item", "code": "deartibusrusticis:cookedchoppedvegetable-{vegetable}-perfect", "quantity": 1 },
 			"requiresContainer": false
 		}
+	},
+	{
+		"Ingredients": [
+			{ "type": "item", "code": "game:waterportion", "quantity": 50 },
+			{ "type": "item", "code": "deartibusrusticis:vegetable-shreddedlettuce", "quantity": 1}
+		],
+		"Simmering": {
+			"meltingPoint": 200,
+			"meltingDuration": 10,
+			"smeltedRatio": 1,
+			"smeltingType": "bake",
+			"smeltedStack": { "type": "item", "code": "deartibusrusticis:cookedvegetable-shreddedlettuce-perfect", "quantity": 1 },
+			"requiresContainer": false
+		}
+	},
+	{
+		"Ingredients": [
+			{ "type": "item", "code": "game:waterportion", "quantity": 50 },
+			{ "type": "item", "code": "deartibusrusticis:pickledvegetable-shreddedlettuce", "quantity": 1}
+		],
+		"Simmering": {
+			"meltingPoint": 200,
+			"meltingDuration": 10,
+			"smeltedRatio": 1,
+			"smeltingType": "bake",
+			"smeltedStack": { "type": "item", "code": "deartibusrusticis:cookedvegetable-pickledshreddedlettuce-perfect", "quantity": 1 },
+			"requiresContainer": false
+		}
 	}
 ]

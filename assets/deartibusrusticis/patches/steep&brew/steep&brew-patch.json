@@ -193,54 +193,6 @@
         "dependsOn": [{"modid": "steepandbrew"}],
         "side": "Server"
     },
-    {
-        "op": "addmerge",
-        "file": "recipes/grid/tea/teablend.json",
-        "path": "/22/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "steepandbrew"}],
-        "side": "Server"
-    },
-    {
-        "op": "addmerge",
-        "file": "recipes/grid/tea/teablend.json",
-        "path": "/23/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "steepandbrew"}],
-        "side": "Server"
-    },
-    {
-        "op": "addmerge",
-        "file": "recipes/grid/tea/teablend.json",
-        "path": "/24/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "steepandbrew"}],
-        "side": "Server"
-    },
-    {
-        "op": "addmerge",
-        "file": "recipes/grid/tea/teablend.json",
-        "path": "/25/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "steepandbrew"}],
-        "side": "Server"
-    },
-    {
-        "op": "addmerge",
-        "file": "recipes/grid/tea/teablend.json",
-        "path": "/26/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "steepandbrew"}],
-        "side": "Server"
-    },
-    {
-        "op": "addmerge",
-        "file": "recipes/grid/tea/teablend.json",
-        "path": "/27/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "steepandbrew"}],
-        "side": "Server"
-    },
 
     //Enable Cooking Recipes
     {
@@ -398,54 +350,6 @@
     {
         "op": "addmerge",
         "file": "recipes/cooking/snb-teas/single-whitemustard-honey.json",
-        "path": "/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "steepandbrew"}],
-        "side": "Server"
-    },
-    {
-        "op": "addmerge",
-        "file": "recipes/cooking/snb-teas/single-ginger.json",
-        "path": "/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "steepandbrew"}],
-        "side": "Server"
-    },
-    {
-        "op": "addmerge",
-        "file": "recipes/cooking/snb-teas/single-ginger-honey.json",
-        "path": "/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "steepandbrew"}],
-        "side": "Server"
-    },
-    {
-        "op": "addmerge",
-        "file": "recipes/cooking/snb-teas/single-lovage.json",
-        "path": "/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "steepandbrew"}],
-        "side": "Server"
-    },
-    {
-        "op": "addmerge",
-        "file": "recipes/cooking/snb-teas/single-lovage-honey.json",
-        "path": "/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "steepandbrew"}],
-        "side": "Server"
-    },
-    {
-        "op": "addmerge",
-        "file": "recipes/cooking/snb-teas/single-marshmallow.json",
-        "path": "/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "steepandbrew"}],
-        "side": "Server"
-    },
-    {
-        "op": "addmerge",
-        "file": "recipes/cooking/snb-teas/single-marshmallow-honey.json",
         "path": "/enabled",
         "value": true,
         "dependsOn": [{"modid": "steepandbrew"}],
@@ -616,54 +520,6 @@
     {
         "op": "addmerge",
         "file": "recipes/barrel/snb-teas/single-whitemustard-honey.json",
-        "path": "/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "steepandbrew"}],
-        "side": "Server"
-    },
-    {
-        "op": "addmerge",
-        "file": "recipes/barrel/snb-teas/single-ginger.json",
-        "path": "/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "steepandbrew"}],
-        "side": "Server"
-    },
-    {
-        "op": "addmerge",
-        "file": "recipes/barrel/snb-teas/single-ginger-honey.json",
-        "path": "/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "steepandbrew"}],
-        "side": "Server"
-    },
-    {
-        "op": "addmerge",
-        "file": "recipes/barrel/snb-teas/single-marshmallow.json",
-        "path": "/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "steepandbrew"}],
-        "side": "Server"
-    },
-    {
-        "op": "addmerge",
-        "file": "recipes/barrel/snb-teas/single-marshmallow-honey.json",
-        "path": "/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "steepandbrew"}],
-        "side": "Server"
-    },
-    {
-        "op": "addmerge",
-        "file": "recipes/barrel/snb-teas/single-lovage.json",
-        "path": "/enabled",
-        "value": true,
-        "dependsOn": [{"modid": "steepandbrew"}],
-        "side": "Server"
-    },
-    {
-        "op": "addmerge",
-        "file": "recipes/barrel/snb-teas/single-lovage-honey.json",
         "path": "/enabled",
         "value": true,
         "dependsOn": [{"modid": "steepandbrew"}],

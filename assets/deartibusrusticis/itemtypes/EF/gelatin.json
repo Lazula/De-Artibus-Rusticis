@@ -2,7 +2,7 @@
     "enabled": "false",
 	"code": "gelatin",
 	"variantgroups": [
-		{ "code": "type", "states": ["beetroot", "cucumber", "ginger"] }
+		{ "code": "type", "states": ["beetroot", "cucumber"] }
 	],
 	"attributes": {
 		"displaycaseable": true,

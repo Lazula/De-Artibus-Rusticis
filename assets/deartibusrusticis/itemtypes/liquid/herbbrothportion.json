@@ -20,7 +20,7 @@
 				foodcategory: "Vegetable"
 			},
 			nutritionPropsPerLitreWhenInMeal: {
-				satiety: 150,
+				satiety: 250,
 				foodcategory: "Vegetable"
 			}
 		}

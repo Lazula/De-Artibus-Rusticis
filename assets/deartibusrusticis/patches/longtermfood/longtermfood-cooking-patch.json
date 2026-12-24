@@ -337,30 +337,6 @@
     "side": "server",
     "dependsOn": [ { "modid": "longtermfood" } ]
 	},
-
-	//Alcohol to Payne Fondewe
-	{
-		"op": "addmerge",
-		"file": "deartibusrusticis:recipes/cooking/paynefondewe.json",
-		"path": "/ingredients/0/validStacks",
-		"value": [
-           { type: "item", code: "pemmican:bread-*-perfect"}
-		],
-    "side": "server",
-	"dependsOn": [ { "modid": "longtermfood" } ]
-	},
-	{
-		"op": "addmerge",
-		"file": "deartibusrusticis:recipes/cooking/paynefondewe.json",
-		"path": "/ingredients/1/validStacks",
-		"value": [
-            { "type": "item", "code": "pemmican:medbrew-*"},
-			{ "type": "item", "code": "pemmican:beer-*"}
-		],
-    "side": "server",
-	"dependsOn": [ { "modid": "longtermfood" } ]
-	},
-
 	//Meum Extract
 	{
 		"op": "replace", 

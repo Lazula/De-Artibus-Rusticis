@@ -30,17 +30,13 @@
 		"*-pickledcucumber": {
 			"nutritionPropsWhenInMeal": { "satiety": 90, "foodcategory": "Vegetable" }
 		},
-		"*-pickledrampion": {
-			"nutritionPropsWhenInMeal": { "satiety": 70, "foodcategory": "Vegetable" },
-			"inPieProperties": { "texture": "deartibusrusticis:block/food/pie/fill-{type}", "partType": "Filling" }
-		},
 		"choppedvegetable-*": {
 			"nutritionPropsWhenInMeal": { "satiety": 150, "foodcategory": "Vegetable" },
             "inPieProperties": { "texture": "deartibusrusticis:block/food/pie/fill-{type}", "partType": "Filling" }
 		}
 	},
 	"variantgroups": [
-		{ "code": "type", "states": ["beetroot", "cucumber", "garlic", "horseradish", "leek", "pickledbeetroot", "pickledcucumber", "pickledgarlic", "pickledhorseradish", "pickledleek", "rampion", "skirret", "pickledrampion", "pickledskirret"] }
+		{ "code": "type", "states": ["beetroot", "cucumber", "garlic", "horseradish", "leek", "pickledbeetroot", "pickledcucumber", "pickledgarlic", "pickledhorseradish", "pickledleek"] }
 	],
 	"shape": { "base": "deartibusrusticis:item/EF/choppedveggies/{type}" },
 	"textures": {
@@ -53,16 +49,11 @@
 		"pickledgarlic": { base: "deartibusrusticis:item/food/pickledvegetable/pickledgarlic" },
 		"pickledhorseradish": { base: "deartibusrusticis:item/food/pickledvegetable/pickledhorseradish" },
 		"pickledleek": { base: "deartibusrusticis:item/food/pickledvegetable/pickledleek" },
-		"pickledcucumber": { base: "deartibusrusticis:item/food/pickledvegetable/pickledcucumber"},
-		"rampion": { base: "deartibusrusticis:item/food/pickledvegetable/rampionroot" },
-		"skirret": { base: "deartibusrusticis:item/food/pickledvegetable/skirret" },
-		"pickledrampion": { base: "deartibusrusticis:item/food/pickledvegetable/pickledrampionroot" },
-		"pickledskirret": { base: "deartibusrusticis:item/food/pickledvegetable/pickledskirret"}
+		"pickledcucumber": { base: "deartibusrusticis:item/food/pickledvegetable/pickledcucumber"}
 	},
 	"creativeinventory": { "general": ["*"], "items": ["*"], "deartibusrusticis": ["*"] },
 	"nutritionPropsByType": {
 		"@*-(pickledbeetroot|pickledcucumber|pickledgarlic|pickledhorseradish|pickledleek)": { "saturation": 80, "foodcategory": "Vegetable" },
-		"choppedvegetable-pickledrampion": { "satiety": 60, "foodcategory": "Vegetable" },
 		"choppedvegetable-*": { "satiety": 100, "foodcategory": "Vegetable" }
 	},
 	"combustiblePropsByType": {

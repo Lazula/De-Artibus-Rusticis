@@ -9,62 +9,6 @@
 	{
         "op": "addmerge",
 		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:vegetable-rampion",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.67, "translation": { "x": 0.0, "y": 0.15, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:vegetable-marshmallowroot",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.67, "translation": { "x": 0.0, "y": 0.15, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:vegetable-lovageroot",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.67, "translation": { "x": 0.0, "y": 0.15, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:vegetable-skirret",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.67, "translation": { "x": 0.0, "y": 0.15, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:pickledvegetable-rampion",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.67, "translation": { "x": 0.0, "y": 0.15, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:pickledvegetable-marshmallowroot",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.67, "translation": { "x": 0.0, "y": 0.15, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:pickledvegetable-lovageroot",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.67, "translation": { "x": 0.0, "y": 0.15, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:pickledvegetable-skirret",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.67, "translation": { "x": 0.0, "y": 0.15, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
     	"path": "/deartibusrusticis:pickledvegetable-cucumber",
     	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.85, "translation": { "x": 0.0, "y": 0.15, "z": 0 }, "rotation": { "x": 0, "y": 90, "z": 0 } },
     	"dependsOn": [ { "modid": "foodshelves" } ]
@@ -93,20 +37,6 @@
 	{
         "op": "addmerge",
 		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:vegetable-ginger",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.65, "translation": { "x": -0.05, "y": 0.15, "z": 0 }, "rotation": { "x": 0, "y": 90, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:pickledvegetable-ginger",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.65, "translation": { "x": -0.05, "y": 0.15, "z": 0 }, "rotation": { "x": 0, "y": 90, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
     	"path": "/deartibusrusticis:vegetable-garlic",
     	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.675, "translation": { "x": 0.0, "y": 0, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
     	"dependsOn": [ { "modid": "foodshelves" } ]
@@ -115,48 +45,6 @@
         "op": "addmerge",
 		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
     	"path": "/deartibusrusticis:vegetable-lettuce",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.75, "translation": { "x": 0.0, "y": 0.25, "z": 0 }, "rotation": { "x": 90, "y": 90, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:vegetable-marshmallowleaf",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.75, "translation": { "x": 0.0, "y": 0.25, "z": 0 }, "rotation": { "x": 90, "y": 90, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:vegetable-goosefootleaf",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.75, "translation": { "x": 0.0, "y": 0.25, "z": 0 }, "rotation": { "x": 90, "y": 90, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:vegetable-rampionleaf",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.75, "translation": { "x": 0.0, "y": 0.25, "z": 0 }, "rotation": { "x": 90, "y": 90, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:pickledvegetable-marshmallowleaf",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.75, "translation": { "x": 0.0, "y": 0.25, "z": 0 }, "rotation": { "x": 90, "y": 90, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:pickledvegetable-goosefootleaf",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.75, "translation": { "x": 0.0, "y": 0.25, "z": 0 }, "rotation": { "x": 90, "y": 90, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:pickledvegetable-rampionleaf",
     	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.75, "translation": { "x": 0.0, "y": 0.25, "z": 0 }, "rotation": { "x": 90, "y": 90, "z": 0 } },
     	"dependsOn": [ { "modid": "foodshelves" } ]
   	},
@@ -226,96 +114,12 @@
 	{
         "op": "addmerge",
 		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:herb-lovage",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 1.0, "translation": { "x": -0.05, "y": 0.1, "z": 0 }, "rotation": { "x": 90, "y": 90, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
     	"path": "/deartibusrusticis:herb-chives",
     	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.75, "translation": { "x": -0.1, "y": 0.1, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
     	"dependsOn": [ { "modid": "foodshelves" } ]
   	},
 	{
         "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:driedherb-bearleek",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 1.0, "translation": { "x": -0.05, "y": 0.1, "z": 0 }, "rotation": { "x": 90, "y": 90, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:driedherb-meum",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 1.0, "translation": { "x": -0.05, "y": 0.1, "z": 0 }, "rotation": { "x": 90, "y": 90, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:driedherb-cress",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 1.0, "translation": { "x": -0.05, "y": 0.1, "z": 0 }, "rotation": { "x": 90, "y": 90, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:driedherb-eruca",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 1.0, "translation": { "x": -0.05, "y": 0.1, "z": 0 }, "rotation": { "x": 90, "y": 90, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:driedherb-estragon",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 1.0, "translation": { "x": -0.05, "y": 0.1, "z": 0 }, "rotation": { "x": 90, "y": 90, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:driedherb-garlic",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 1.0, "translation": { "x": -0.05, "y": 0.1, "z": 0 }, "rotation": { "x": 90, "y": 90, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:driedherb-anise",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 1.0, "translation": { "x": -0.05, "y": 0.1, "z": 0 }, "rotation": { "x": 90, "y": 90, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:driedherb-whitemustard",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 1.0, "translation": { "x": -0.05, "y": 0.1, "z": 0 }, "rotation": { "x": 90, "y": 90, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:driedherb-chervil",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 1.0, "translation": { "x": -0.05, "y": 0.1, "z": 0 }, "rotation": { "x": 90, "y": 90, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:driedherb-lovage",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 1.0, "translation": { "x": -0.05, "y": 0.1, "z": 0 }, "rotation": { "x": 90, "y": 90, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/baskets/vegetablebasket.json",
-    	"path": "/deartibusrusticis:driedherb-chives",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.75, "translation": { "x": -0.1, "y": 0.1, "z": 0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
 		"file": "foodshelves:config/transformations/general/fooduniversal.json",
     	"path": "/deartibusrusticis:herbalbread-*",
     	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.8, "translation": { "x": 0.0, "y": 0.0, "z": 0.0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
@@ -326,27 +130,6 @@
 		"file": "foodshelves:config/transformations/shelves/breadshelf.json",
     	"path": "/deartibusrusticis:herbalbread-*",
     	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.8, "translation": { "x": 0.0, "y": 0.0, "z": 0.0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/general/fooduniversal.json",
-    	"path": "/deartibusrusticis:marshmallow-*",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.5, "translation": { "x": 0.0, "y": 0.0, "z": 0.0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/shelves/breadshelf.json",
-    	"path": "/deartibusrusticis:marshmallows-*",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.5, "translation": { "x": 0.0, "y": 0.0, "z": 0.0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
-    	"dependsOn": [ { "modid": "foodshelves" } ]
-  	},
-	{
-        "op": "addmerge",
-		"file": "foodshelves:config/transformations/general/fooduniversal.json",
-    	"path": "/deartibusrusticis:marshmallows-*",
-    	"value": { "origin": { "x": 0.5, "y": 0, "z": 0.5 }, "scale": 0.5, "translation": { "x": 0.0, "y": 0.0, "z": 0.0 }, "rotation": { "x": 0, "y": 0, "z": 0 } },
     	"dependsOn": [ { "modid": "foodshelves" } ]
   	}
 ]

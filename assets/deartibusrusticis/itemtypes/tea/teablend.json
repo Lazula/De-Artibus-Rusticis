@@ -12,7 +12,7 @@
 		}
 	}],
 	variantgroups: [
-		{ code: "type", states: [ "anise", "blackcumin", "bearleek", "meum", "chervil", "estragon", "chives", "cress", "whitemustard", "garlic", "ginger", "lovage", "marshmallow" ] },
+		{ code: "type", states: [ "anise", "blackcumin", "bearleek", "meum", "chervil", "estragon", "chives", "cress", "whitemustard", "garlic" ] },
 	],
 	shape: { base: "item/tea/teablend" },
 	textures: {

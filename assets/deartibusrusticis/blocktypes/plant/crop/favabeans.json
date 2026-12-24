@@ -52,7 +52,7 @@
 		],
 		"*-12": [
 			{ type: "item", code: "seeds-favabeans", quantity: { avg: 1.2}  },
-			{ type: "item", code: "legume-favabeans", quantity: { avg: 11.0, var: 2  }  },
+			{ type: "item", code: "legume-favabeans", quantity: { avg: 9.0, var: 2  }  },
 		],
 		"*": [
 			{ type: "item", code: "seeds-favabeans", quantity: { avg: 0.7 }  },

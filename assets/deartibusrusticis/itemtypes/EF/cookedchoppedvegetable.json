@@ -3,7 +3,7 @@
 	"code": "cookedchoppedvegetable",
 	"maxstacksize": 64,
 	"variantgroups": [
-		{ "code": "type", "states": ["beetroot", "leek", "garlic", "horseradish", "cucumber", "pickledbeetroot", "pickledleek", "pickledgarlic", "pickledhorseradish", "pickledcucumber", "rampion", "pickledrampion", "skirret", "pickledskirret"] },
+		{ "code": "type", "states": ["beetroot", "leek", "garlic", "horseradish", "cucumber", "pickledbeetroot", "pickledleek", "pickledgarlic", "pickledhorseradish", "pickledcucumber"] },
 		{ "code": "state", "states": ["partbaked", "perfect", "charred" ] }
 	],
 	"shape": { "base": "deartibusrusticis:item/EF/choppedveggies/{type}" },
@@ -17,11 +17,7 @@
 		"pickledgarlic": { base: "deartibusrusticis:item/EF/baked/{state}/pickledgarlic" },
 		"pickledhorseradish": { base: "deartibusrusticis:item/EF/baked/{state}/pickledhorseradish" },
 		"pickledleek": { base: "deartibusrusticis:item/EF/baked/{state}/pickledleek" },
-		"pickledcucumber": { base: "deartibusrusticis:item/EF/baked/{state}/pickledcucumber"},
-		"rampion": { base: "deartibusrusticis:item/EF/baked/{state}/rampion"},
-		"pickledrampion": { base: "deartibusrusticis:item/EF/baked/{state}/pickledrampion"},
-		"skirret": { base: "deartibusrusticis:item/EF/baked/{state}/skirret"},
-		"pickledskirret": { base: "deartibusrusticis:item/EF/baked/{state}/pickledskirret"}
+		"pickledcucumber": { base: "deartibusrusticis:item/EF/baked/{state}/pickledcucumber"}
 	},
     "attributes": {
       "displaycaseable": true,
@@ -83,20 +79,17 @@
 	"materialDensity": 600,
 	"creativeinventory": { "general": ["*"], "items": ["*"], "deartibusrusticis": ["*"] },
 	"nutritionPropsByType": {
-		"@*-(pickledgarlic|pickledbeetroot|pickledhorseradish|pickledleek|pickledcucumber|rampion|pickledskirret)-partbaked": { "satiety": 90, "foodcategory": "Vegetable" },
-		"cookedchoppedvegetable-pickledrapion-partbaked": { "satiety": 70, "foodcategory": "Vegetable" },
+		"@*-(pickledgarlic|pickledbeetroot|pickledhorseradish|pickledleek|pickledcucumber)-partbaked": { "satiety": 90, "foodcategory": "Vegetable" },
 		"cookedchoppedvegetable-*-partbaked": { "satiety": 110, "foodcategory": "Vegetable" },
 
-		"@*-(pickledgarlic|pickledbeetroot|pickledhorseradish|pickledleek|pickledcucumber|rampion|pickledskirret)-perfect": { "satiety": 120, "foodcategory": "Vegetable" },
-		"cookedchoppedvegetable-pickledrapion-perfect": { "satiety": 100, "foodcategory": "Vegetable" },
+		"@*-(pickledgarlic|pickledbeetroot|pickledhorseradish|pickledleek|pickledcucumber)-perfect": { "satiety": 120, "foodcategory": "Vegetable" },
 		"cookedchoppedvegetable-*-perfect": { "satiety": 140, "foodcategory": "Vegetable" },
 
-		"@*-(pickledgarlic|pickledbeetroot|pickledhorseradish|pickledleek|pickledcucumber|rampion|pickledskirret)-charred": { "satiety": 100, "foodcategory": "Vegetable" },
-		"cookedchoppedvegetable-pickledrapion-charred": { "satiety": 80, "foodcategory": "Vegetable" },
+		"@*-(pickledgarlic|pickledbeetroot|pickledhorseradish|pickledleek|pickledcucumber)-charred": { "satiety": 100, "foodcategory": "Vegetable" },
 		"cookedchoppedvegetable-*-charred": { "satiety": 125, "foodcategory": "Vegetable" }
 	},
     "transitionablePropsByType": {
-        "@*-(pickledgarlic|pickledbeetroot|pickledhorseradish|pickledleek|pickledcucumber|pickledrampion|pickledskirret)-*": [{
+        "@*-(pickledgarlic|pickledbeetroot|pickledhorseradish|pickledleek|pickledcucumber)-*": [{
       		"type": "Perish",
       		"freshHours": { "avg": 1800 },
       		"transitionHours": { "avg": 240 },
@@ -110,7 +103,7 @@
           "transitionedStack": { "type": "item", "code": "game:rot" },
           "transitionRatio": 1
         }],
-		"@*-(pickledgarlic|pickledbeetroot|pickledhorseradish|pickledleek|pickledcucumber|pickledrampion|pickledskirret)-charred": [{
+		"@*-(pickledgarlic|pickledbeetroot|pickledhorseradish|pickledleek|pickledcucumber)-charred": [{
 			"type": "Perish",
 			"freshHours": { "avg": 7300 },
 			"transitionHours": { "avg": 400 },
