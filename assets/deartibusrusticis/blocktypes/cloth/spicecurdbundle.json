@@ -1,10 +1,11 @@
 {
 	code: "spicecurdbundle",
 	class: "DAR.BlockExpandedCheeseCurdsBundle",
-	entityClass: "CheeseCurdsBundle",
+	entityClass: "DAR.ExpandedCheeseCurdsBundle",
 	entityBehaviors: [{ name: "Animatable" }],
 	attributes: {
-		cheeseItem: "deartibusrusticis:spicerawcheese-salted"
+		cheeseItem: "deartibusrusticis:spicerawcheese-salted",
+		saltStack: { "type": "item", "code": "game:salt", "quantity": 5 }
 	},
 	shape: { base: "game:block/food/curdbundle-plain" },
 	blockmaterial: "Cloth",

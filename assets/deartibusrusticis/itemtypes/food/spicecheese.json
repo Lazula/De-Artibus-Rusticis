@@ -1,6 +1,6 @@
 {
 	code: "cheese",
-	class: "DAR.ExpandedCheese",
+	class: "DAR.Sliceable",
 	maxstacksizeByType: {
 		"*-1slice": 16,
 		"*-2slice": 8,

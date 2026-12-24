@@ -1,8 +1,8 @@
 {
 	code: "herbcheese",
 	behaviors: [{name: "UnstableFalling"} ],
-	class: "DAR.BlockExpandedCheese",
-	entityClass: "DAR.ExpandedCheese",
+	class: "DAR.BlockSliceable",
+	entityClass: "DAR.Sliceable",
 	creativeinventory: { general: [""], decorative: [""] },
 	attributes: {
 		mapColorCode: "settlement"

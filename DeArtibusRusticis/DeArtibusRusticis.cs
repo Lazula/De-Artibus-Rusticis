@@ -1,5 +1,4 @@
-﻿using System.Reflection;
-using HarmonyLib;
+﻿using HarmonyLib;
 using Vintagestory.API.Client;
 using Vintagestory.API.Common;
 using Vintagestory.Client.NoObf;
@@ -14,15 +13,17 @@ public class DeArtibusRusticis : ModSystem
 
     public override void Start(ICoreAPI api)
     {
+        api.RegisterItemClass("DAR.Sliceable", typeof(ItemSliceable));
+
+        api.RegisterBlockClass("DAR.BlockSliceable", typeof(BlockSliceable));
+        api.RegisterBlockClass("DAR.BlockExpandedLinen", typeof(BlockExpandedLinen));
+        api.RegisterBlockClass("DAR.BlockExpandedCheeseCurdsBundle", typeof(BlockExpandedCheeseCurdsBundle));
         api.RegisterBlockClass("BlockHerbRack", typeof(BlockHerbRack));
+
         api.RegisterBlockEntityClass("HerbRack", typeof(BlockEntityHerbRack));
         api.RegisterBlockEntityClass("DAR.ExpandedCheeseCurdsBundle", typeof(BlockEntityExpandedCheeseCurdsBundle));
 
-        api.RegisterItemClass("DAR.ExpandedCheese", typeof(ItemExpandedCheese));
-        api.RegisterBlockClass("DAR.BlockExpandedCheese", typeof(BlockExpandedCheese));
-        api.RegisterBlockEntityClass("DAR.ExpandedCheese", typeof(BlockEntityExpandedCheese));
-        api.RegisterBlockClass("DAR.BlockExpandedLinen", typeof(BlockExpandedLinen));
-        api.RegisterBlockClass("DAR.BlockExpandedCheeseCurdsBundle", typeof(BlockExpandedCheeseCurdsBundle));
+        api.RegisterBlockEntityClass("DAR.Sliceable", typeof(BlockEntitySliceable));
 
         Logger = api.Logger;
 

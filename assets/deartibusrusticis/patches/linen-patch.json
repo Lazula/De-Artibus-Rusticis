@@ -3,6 +3,7 @@
         "file": "game:blocktypes/cloth/linen.json",
         "path": "/class",
         "op": "replace",
-        "value": "DAR.BlockExpandedLinen"
+        "value": "DAR.BlockExpandedLinen",
+        "dependsOn": [ { "modid": "aculinaryartillery", "invert": true } ]
     }
 ]
