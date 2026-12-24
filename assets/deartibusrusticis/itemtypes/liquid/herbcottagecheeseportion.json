@@ -7,13 +7,13 @@
 		handbook: {
 			ignoreCreativeInvStacks: true
 		},
-		inContainerTexture: { base: "game:block/food/dairy/cottagecheese" },
+		inContainerTexture: { base: "block/food/dairy/herb-cottagecheese" },
 		inBowlShape: { base: "game:block/food/meal/liquid" },
 		waterTightContainerProps: {
 			containable: true,
 			itemsPerLitre: 100,
 			isopaque: true,
-			texture: { base: "game:block/food/dairy/cottagecheese" },
+			texture: { base: "block/food/dairy/herb-cottagecheese" },
 			allowSpill: true,
 			whenSpilled: { 
 				action: "DropContents",
@@ -22,12 +22,16 @@
 			nutritionPropsPerLitre: {
 				satiety: 140,
 				foodcategory: "Dairy"
+			},
+			nutritionPropsPerLitreWhenInMeal: {
+				satiety: 210,
+				foodcategory: "Dairy"
 			}
 		}
 	},
 	shape: { base: "game:item/liquid" },
-	texture: { base: "game:block/food/dairy/cottagecheese" },
-	creativeinventoryStacks: [ { tabs: ["general", "liquids", "deartibusrusticis"], stacks: [ { type: "block", code: "game:woodbucket", attributes: { ucontents: [ { type:"item", code: "deartibusrusticis:herbcottagecheeseportion", makefull: true } ] } } ] } ],
+	texture: { base: "block/food/dairy/herb-cottagecheese" },
+	creativeinventoryStacks: [ { tabs: ["general", "deartibusrusticis"], stacks: [ { type: "block", code: "game:woodbucket", attributes: { ucontents: [ { type:"item", code: "deartibusrusticis:herbcottagecheeseportion", makefull: true } ] } } ] } ],
 	maxstacksize: 5000,
 	materialDensity: 200,
 	transitionableProps: [{

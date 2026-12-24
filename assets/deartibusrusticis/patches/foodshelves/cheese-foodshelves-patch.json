@@ -1,0 +1,98 @@
+[
+    {
+        "file": "foodshelves:config/restrictions/general/fooduniversal.json",
+        "op": "addmerge",
+        "path": "/CollectibleCodes/-",
+        "value": "deartibusrusticis:herbrawcheese-*",
+        "side": "server",
+        "dependsOn": [{ "modid": "foodshelves" }]
+    },
+    {
+        "file": "foodshelves:config/restrictions/general/holderuniversal.json",
+        "op": "addmerge",
+        "path": "/CollectibleCodes/-",
+        "value": "deartibusrusticis:herbrawcheese-*",
+        "side": "server",
+        "dependsOn": [{ "modid": "foodshelves" }]
+    },
+    {
+        "file": "foodshelves:config/restrictions/shelves/pieshelf.json",
+        "op": "addmerge",
+        "path": "/CollectibleCodes/-",
+        "value": "deartibusrusticis:herbrawcheese-*",
+        "side": "server",
+        "dependsOn": [{ "modid": "foodshelves" }]
+    },
+    {
+        "file": "foodshelves:config/restrictions/general/fooduniversal.json",
+        "op": "addmerge",
+        "path": "/CollectibleCodes/-",
+        "value": "deartibusrusticis:spicerawcheese-*",
+        "side": "server",
+        "dependsOn": [{ "modid": "foodshelves" }]
+    },
+    {
+        "file": "foodshelves:config/restrictions/general/holderuniversal.json",
+        "op": "addmerge",
+        "path": "/CollectibleCodes/-",
+        "value": "deartibusrusticis:spicerawcheese-*",
+        "side": "server",
+        "dependsOn": [{ "modid": "foodshelves" }]
+    },
+    {
+        "file": "foodshelves:config/restrictions/shelves/pieshelf.json",
+        "op": "addmerge",
+        "path": "/CollectibleCodes/-",
+        "value": "deartibusrusticis:spicerawcheese-*",
+        "side": "server",
+        "dependsOn": [{ "modid": "foodshelves" }]
+    },
+    {
+        "file": "foodshelves:config/restrictions/general/fooduniversal.json",
+        "op": "addmerge",
+        "path": "/CollectibleCodes/-",
+        "value": "deartibusrusticis:herbcheese-*",
+        "side": "server",
+        "dependsOn": [{ "modid": "foodshelves" }]
+    },
+    {
+        "file": "foodshelves:config/restrictions/general/holderuniversal.json",
+        "op": "addmerge",
+        "path": "/CollectibleCodes/-",
+        "value": "deartibusrusticis:herbcheese-*",
+        "side": "server",
+        "dependsOn": [{ "modid": "foodshelves" }]
+    },
+    {
+        "file": "foodshelves:config/restrictions/shelves/pieshelf.json",
+        "op": "addmerge",
+        "path": "/CollectibleCodes/-",
+        "value": "deartibusrusticis:herbcheese-*",
+        "side": "server",
+        "dependsOn": [{ "modid": "foodshelves" }]
+    },
+    {
+        "file": "foodshelves:config/restrictions/general/fooduniversal.json",
+        "op": "addmerge",
+        "path": "/CollectibleCodes/-",
+        "value": "deartibusrusticis:spicecheese-*",
+        "side": "server",
+        "dependsOn": [{ "modid": "foodshelves" }]
+    },
+    {
+        "file": "foodshelves:config/restrictions/general/holderuniversal.json",
+        "op": "addmerge",
+        "path": "/CollectibleCodes/-",
+        "value": "deartibusrusticis:spicecheese-*",
+        "side": "server",
+        "dependsOn": [{ "modid": "foodshelves" }]
+    },
+    {
+        "file": "foodshelves:config/restrictions/shelves/pieshelf.json",
+        "op": "addmerge",
+        "path": "/CollectibleCodes/-",
+        "value": "deartibusrusticis:spicecheese-*",
+        "side": "server",
+        "dependsOn": [{ "modid": "foodshelves" }]
+    }
+]

@@ -1021,5 +1021,437 @@
     "value": [
       "vegetable", "garlic"
     ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/textures/almond",
+    "value": {
+      "base": "deartibusrusticis:block/food/meal/almond"
+    }
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/almond",
+    "value": [
+      "vegetable", "almond"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/textures/hazel",
+    "value": {
+      "base": "deartibusrusticis:block/food/meal/hazel"
+    }
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/hazel",
+    "value": [
+      "vegetable", "hazel"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/textures/chestnut",
+    "value": {
+      "base": "deartibusrusticis:block/food/meal/chestnut"
+    }
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/chestnut",
+    "value": [
+      "vegetable", "chestnut"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/textures/quince",
+    "value": {
+      "base": "deartibusrusticis:block/food/meal/quince"
+    }
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/quince",
+    "value": [
+      "fruit", "quince"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/textures/fig",
+    "value": {
+      "base": "deartibusrusticis:block/food/meal/fig"
+    }
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/fig",
+    "value": [
+      "fruit", "fig"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/textures/ginger",
+    "value": {
+      "base": "deartibusrusticis:block/food/meal/ginger"
+    }
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/ginger",
+    "value": [
+      "vegetable", "ginger"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/pickledvegetable-ginger",
+    "value": [
+      "vegetable", "ginger"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/textures/goosefootleaf",
+    "value": {
+      "base": "deartibusrusticis:block/food/meal/goosefootleaf"
+    }
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/goosefootleaf",
+    "value": [
+      "vegetable", "goosefootleaf"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/textures/lovage",
+    "value": {
+      "base": "deartibusrusticis:block/food/meal/lovage"
+    }
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/lovage",
+    "value": [
+      "vegetable", "lovage"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/textures/lovageroot",
+    "value": {
+      "base": "deartibusrusticis:block/food/meal/lovageroot"
+    }
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/lovageroot",
+    "value": [
+      "vegetable", "lovageroot"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/pickledvegetable-lovageroot",
+    "value": [
+      "vegetable", "lovageroot"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/textures/marshmallowleaf",
+    "value": {
+      "base": "deartibusrusticis:block/food/meal/marshmallowleaf"
+    }
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/marshmallowleaf",
+    "value": [
+      "vegetable", "marshmallowleaf"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/textures/marshmallowroot",
+    "value": {
+      "base": "deartibusrusticis:block/food/meal/marshmallowroot"
+    }
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/marshmallowroot",
+    "value": [
+      "vegetable", "marshmallowroot"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/textures/peasemeal",
+    "value": {
+      "base": "deartibusrusticis:block/food/meal/peasemeal"
+    }
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/peasemeal",
+    "value": [
+      "vegetable", "peasemeal"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/textures/rampion",
+    "value": {
+      "base": "deartibusrusticis:block/food/meal/rampion"
+    }
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/rampion",
+    "value": [
+      "vegetable", "rampion"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/pickledvegetable-rampion",
+    "value": [
+      "vegetable", "rampion"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/textures/rampionleaf",
+    "value": {
+      "base": "deartibusrusticis:block/food/meal/rampionleaf"
+    }
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/rampionleaf",
+    "value": [
+      "vegetable", "rampionleaf"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/textures/skirret",
+    "value": {
+      "base": "deartibusrusticis:block/food/meal/skirret"
+    }
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/skirret",
+    "value": [
+      "vegetable", "skirret"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/pickledvegetable-skirret",
+    "value": [
+      "vegetable", "skirret"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/textures/skirret",
+    "value": {
+      "base": "deartibusrusticis:block/food/meal/skirret"
+    }
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/skirret",
+    "value": [
+      "vegetable", "skirret"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/herbcheese-normal-1slice",
+    "value": [
+      "cheese", "group5"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/herbcheese-covered-1slice",
+    "value": [
+      "cheese", "group5"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/spicecheese-normal-1slice",
+    "value": [
+      "cheese", "group5"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/spicecheese-covered-1slice",
+    "value": [
+      "cheese", "group5"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/textures/arbolettys",
+    "value": {
+      "base": "deartibusrusticis:block/food/meal/arbolettys"
+    }
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/arbolettys",
+    "value": [
+      "grain", "arbolettys"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/textures/pynnonade",
+    "value": {
+      "base": "deartibusrusticis:block/food/meal/pynnonade"
+    }
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/pynnonade",
+    "value": [
+      "grain", "pynnonade"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/textures/figroast",
+    "value": {
+      "base": "deartibusrusticis:block/food/meal/figroast"
+    }
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/figroast",
+    "value": [
+      "meat", "figroast"
+    ]
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/textures/paynefondewe",
+    "value": {
+      "base": "deartibusrusticis:block/food/meal/paynefondewe"
+    }
+  },
+  {
+    "file": "game:blocktypes/clay/fired/pot.json",
+    "side": "Server",
+    "op": "add",
+    "path": "/attributesByType/claypot-blue-cooked/textureMapping/paynefondewe",
+    "value": [
+      "vegetable", "paynefondewe"
+    ]
   }
 ]

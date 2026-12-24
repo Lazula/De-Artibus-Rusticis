@@ -376,14 +376,6 @@
        	    "endScaleY": 1.0,
 		      "resultCode": "deartibusrusticis:cookedvegetable-pickledlettuce-partbaked"
           },
-          "*-shreddedlettuce": {
-		        "temp": 100,
-		        "levelFrom": 0.0,
-		        "levelTo": 0.25,
-           "startScaleY": 1.0,
-       	    "endScaleY": 1.0,
-		      "resultCode": "deartibusrusticis:cookedvegetable-pickledshreddedlettuce-partbaked"
-          },
           "*-garlic": {
 		        "temp": 100,
 		        "levelFrom": 0.0,
@@ -432,14 +424,6 @@
         "smeltedRatio": 1,
         "smeltingType": "cook",
         "smeltedStack": { "type": "item", "code": "deartibusrusticis:cookedvegetable-lettuce-charred" },
-        "requiresContainer": false
-      },
-      "*-shreddedlettuce": {
-        "meltingPoint": 150,
-        "meltingDuration": 30,
-        "smeltedRatio": 1,
-        "smeltingType": "cook",
-        "smeltedStack": { "type": "item", "code": "deartibusrusticis:cookedvegetable-shreddedlettuce-charred" },
         "requiresContainer": false
       },
       "*-leek": {
@@ -497,14 +481,6 @@
         "smeltedRatio": 1,
         "smeltingType": "cook",
         "smeltedStack": { "type": "item", "code": "deartibusrusticis:cookedvegetable-pickledlettuce-charred" },
-        "requiresContainer": false
-      },
-      "*-shreddedlettuce": {
-        "meltingPoint": 150,
-        "meltingDuration": 30,
-        "smeltedRatio": 1,
-        "smeltingType": "cook",
-        "smeltedStack": { "type": "item", "code": "deartibusrusticis:cookedvegetable-pickledshreddedlettuce-charred" },
         "requiresContainer": false
       },
       "*-leek": {

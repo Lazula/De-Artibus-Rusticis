@@ -13,6 +13,10 @@
 			validStacks: [  
 				{ type: "item", code: "deartibusrusticis:vegetable-lettuce",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "poachedlettuce"] },
 				{ type: "item", code: "deartibusrusticis:pickledvegetable-lettuce",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "poachedlettuce"] },
+				{ type: "item", code: "deartibusrusticis:vegetable-goosefootleaf",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "goosefootleaf"] },
+				{ type: "item", code: "deartibusrusticis:vegetable-rampionleaf",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "rampionleaf"] },
+				{ type: "item", code: "deartibusrusticis:pickledvegetable-goosefootleaf",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "goosefootleaf"] },
+				{ type: "item", code: "deartibusrusticis:pickledvegetable-rampionleaf",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "rampionleaf"] },
 				{ type: "item", code: "deartibusrusticis:herb-anise",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "anise"] },
 				{ type: "item", code: "deartibusrusticis:herb-bearleek",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "bearleek"] },
 				{ type: "item", code: "deartibusrusticis:herb-chives",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "chives"] },
@@ -22,7 +26,19 @@
 				{ type: "item", code: "deartibusrusticis:herb-whitemustard",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "whitemustard"] },
 				{ type: "item", code: "deartibusrusticis:herb-eruca",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "eruca"] },
 				{ type: "item", code: "deartibusrusticis:herb-chervil",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "chervil"] },
-				{ type: "item", code: "deartibusrusticis:herb-estragon",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "estragon"] }
+				{ type: "item", code: "deartibusrusticis:herb-estragon",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "estragon"] },
+				{ type: "item", code: "deartibusrusticis:herb-lovage",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "lovage"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-anise",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "anise"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-bearleek",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "bearleek"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-chives",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "chives"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-garlic",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "garlicleaves"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-cress",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "cress"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-meum",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "meum"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-whitemustard",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "whitemustard"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-eruca",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "eruca"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-chervil",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "chervil"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-estragon",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "estragon"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-lovage",  shapeElement: "bowl/poachedlettuce/*", textureMapping: ["vegetable", "lovage"] }
 			],
 			minQuantity: 2,
 			maxQuantity: 3,
@@ -33,39 +49,17 @@
 			validStacks: [ 
 				{ type: "item", code: "game:ciderportion-*",  shapeElement: "bowl/alcohol" },
 				{ type: "item", code: "game:honeyportion",  shapeElement: "bowl/alcohol", cookedStack: { type: "item", code: "game:jamhoneyportion" } },
-				{ type: "item", code: "deartibusrusticis:herbbrothportion",  shapeElement: "bowl/alcohol" }
+				{ type: "item", code: "deartibusrusticis:ciderportion-*",  shapeElement: "bowl/sweetener", textureMapping: ["topping", "honey"] },
+				{ type: "item", code: "deartibusrusticis:herbbrothportion",  shapeElement: "bowl/alcohol" },
+      			{ "type": "item", "code": "deartibusrusticis:portable-stock-meat", "shapeElement": "bowl/water/*", "textureMapping": [ "water", "meat-stock" ] },
+      			{ "type": "item", "code": "deartibusrusticis:portable-stock-marrow", "shapeElement": "bowl/water/*", "textureMapping": [ "water", "marrow-stock" ] },
+				{ "type": "item", "code": "deartibusrusticis:strained-meatbrothportion", "shapeElement": "bowl/water/*", "textureMapping": [ "water", "meat-stock" ] },
+      			{ "type": "item", "code": "deartibusrusticis:strained-marrowbrothportion", "shapeElement": "bowl/water/*", "textureMapping": [ "water", "marrow-stock" ] }
 			],
 			minQuantity: 1,
 			maxQuantity: 1,
 			portionSizeLitres: 1.0,
 			typeName: "alcohol"
-		},
-        {
-			code: "dar-seasoning", 
-			validStacks: [ 
-				{ type: "item", code: "deartibusrusticis:herb-anise",  shapeElement: "bowl/dar-seasoning/*", textureMapping: ["dar-seasoning", "anise"] },
-				{ type: "item", code: "deartibusrusticis:herb-bearleek",  shapeElement: "bowl/dar-seasoning/*", textureMapping: ["dar-seasoning", "bearleek"] },
-				{ type: "item", code: "deartibusrusticis:herb-chives",  shapeElement: "bowl/dar-seasoning/*", textureMapping: ["dar-seasoning", "chives"] },
-				{ type: "item", code: "deartibusrusticis:herb-garlic",  shapeElement: "bowl/dar-seasoning/*", textureMapping: ["dar-seasoning", "garlic"] },
-				{ type: "item", code: "deartibusrusticis:herb-cress",  shapeElement: "bowl/dar-seasoning/*", textureMapping: ["dar-seasoning", "cress"] },
-				{ type: "item", code: "deartibusrusticis:herb-meum",  shapeElement: "bowl/dar-seasoning/*", textureMapping: ["dar-seasoning", "meum"] },
-				{ type: "item", code: "deartibusrusticis:herb-whitemustard",  shapeElement: "bowl/dar-seasoning/*", textureMapping: ["dar-seasoning", "whitemustard"] },
-				{ type: "item", code: "deartibusrusticis:herb-eruca",  shapeElement: "bowl/dar-seasoning/*", textureMapping: ["dar-seasoning", "eruca"] },
-				{ type: "item", code: "deartibusrusticis:herb-chervil",  shapeElement: "bowl/dar-seasoning/*", textureMapping: ["dar-seasoning", "chervil"] },
-				{ type: "item", code: "deartibusrusticis:herb-estragon",  shapeElement: "bowl/dar-seasoning/*", textureMapping: ["dar-seasoning", "estragon"] },
-				{ type: "item", code: "deartibusrusticis:spice-anise",  shapeElement: "bowl/dar-seasoning/*", textureMapping: ["dar-seasoning", "spice-anise"] },
-				{ type: "item", code: "deartibusrusticis:spice-bearleek",  shapeElement: "bowl/dar-seasoning/*", textureMapping: ["dar-seasoning", "spice-bearleek"] },
-				{ type: "item", code: "deartibusrusticis:spice-blackcumin",  shapeElement: "bowl/dar-seasoning/*", textureMapping: ["dar-seasoning", "spice-blackcumin"] },
-				{ type: "item", code: "deartibusrusticis:spice-cress",  shapeElement: "bowl/dar-seasoning/*", textureMapping: ["dar-seasoning", "spice-cress"] },
-				{ type: "item", code: "deartibusrusticis:spice-meum",  shapeElement: "bowl/dar-seasoning/*", textureMapping: ["dar-seasoning", "spice-meum"] },
-				{ type: "item", code: "deartibusrusticis:spice-whitemustard",  shapeElement: "bowl/dar-seasoning/*", textureMapping: ["dar-seasoning", "spice-whitemustard"] },
-				{ type: "item", code: "deartibusrusticis:spice-eruca",  shapeElement: "bowl/dar-seasoning/*", textureMapping: ["dar-seasoning", "spice-eruca"] },
-				{ type: "item", code: "deartibusrusticis:spice-chervil",  shapeElement: "bowl/dar-seasoning/*", textureMapping: ["dar-seasoning", "spice-chervil"] },
-				{ type: "item", code: "deartibusrusticis:blend-simple",  shapeElement: "bowl/dar-seasoning/*", textureMapping: ["dar-seasoning", "blend-simple"] },
-			],
-			minQuantity: 0,
-			maxQuantity: 1,
-			typeName: "seasoning"
 		},
 		{ 
 			code: "poachedpear", 
@@ -93,7 +87,8 @@
 				{ type: "item", code: "game:fish-raw",  shapeElement: "bowl/poachedfish/*", textureMapping: ["meat", "group4"] },
 				{ type: "item", code: "game:fish-cured",  shapeElement: "bowl/poachedfish/*", textureMapping: ["meat", "group4"] },
 				{ type: "item", code: "game:redmeat-raw",  shapeElement: "bowl/poachedredmeat/*", textureMapping: ["meat", "group6"] },
-				{ type: "item", code: "game:redmeat-cured",  shapeElement: "bowl/poachedredmeat/*", textureMapping: ["meat", "group6"] }
+				{ type: "item", code: "game:redmeat-cured",  shapeElement: "bowl/poachedredmeat/*", textureMapping: ["meat", "group6"] },
+				{ type: "item", code: "deartibusrusticis:figroast", shapeElement: "bowl/poachedredmeat/*", textureMapping: [ "meat", "figroast" ] }
 			],
 			minQuantity: 0,
 			maxQuantity: 1,
@@ -107,6 +102,22 @@
 			minQuantity: 0,
 			maxQuantity: 1,
 			typeName: "poachedegg"
+		},
+		{
+			code: "nuts", 
+			validStacks: [ 
+				{ type: "item", code: "game:legume-peanut",  shapeElement: "bowl/nuts/*", textureMapping: ["vegetable", "group12"] },
+				{ type: "item", code: "game:legume-soybean",  shapeElement: "bowl/nuts/*", textureMapping: ["vegetable", "group9"] },
+				{ type: "item", code: "game:pickledlegume-soybean",  shapeElement: "bowl/nuts/*", textureMapping: ["vegetable", "group9"] },
+				{ type: "item", code: "deartibusrusticis:legume-lentils",  shapeElement: "bowl/nuts/*", textureMapping: ["vegetable", "lentils"] },
+				{ type: "item", code: "deartibusrusticis:pickledlegume-lentils",  shapeElement: "bowl/nuts/*", textureMapping: ["vegetable", "lentils"] },
+				{ type: "item", code: "deartibusrusticis:nut-hazel",  shapeElement: "bowl/nuts/*", textureMapping: ["vegetable", "hazel"] },
+				{ type: "item", code: "deartibusrusticis:nut-chestnut",  shapeElement: "bowl/nuts/*", textureMapping: ["vegetable", "chestnut"] },
+				{ type: "item", code: "deartibusrusticis:nut-almond",  shapeElement: "bowl/nuts/*", textureMapping: ["vegetable", "almond"] }
+			],
+			minQuantity: 0,
+			maxQuantity: 1,
+			typeName: "topping"
 		},
 		{ 
 			code: "poachedvegetable", 
@@ -128,6 +139,17 @@
 				{ type: "item", code: "deartibusrusticis:vegetable-garlic",  shapeElement: "bowl/poachedvegetable/*", textureMapping: ["vegetable", "garlic"] },
 				{ type: "item", code: "deartibusrusticis:vegetable-beetroot",  shapeElement: "bowl/poachedvegetable/*", textureMapping: ["vegetable", "beetroot"] },
 				{ type: "item", code: "deartibusrusticis:vegetable-horseradish",  shapeElement: "bowl/poachedvegetable/*", textureMapping: ["vegetable", "horseradish"] },
+				{ type: "item", code: "deartibusrusticis:vegetable-rampion",  shapeElement: "bowl/poachedvegetable/*", textureMapping: ["vegetable", "rampion"] },
+				{ type: "item", code: "deartibusrusticis:vegetable-skirret",  shapeElement: "bowl/poachedvegetable/*", textureMapping: ["vegetable", "skirret"] },
+				{ type: "item", code: "deartibusrusticis:pickledvegetable-lovageroot",  shapeElement: "bowl/poachedvegetable/*", textureMapping: ["vegetable", "lovageroot"] },
+				{ type: "item", code: "deartibusrusticis:processed-pea",  shapeElement: "bowl/poachedvegetable/*", textureMapping: ["vegetable", "peas"] },
+				{ type: "item", code: "deartibusrusticis:processed-splitpea",  shapeElement: "bowl/poachedvegetable/*", textureMapping: ["vegetable", "peas"] },
+				{ type: "item", code: "deartibusrusticis:processed-lovageroot",  shapeElement: "bowl/poachedvegetable/*", textureMapping: ["vegetable", "lovageroot"] },
+				{ type: "item", code: "deartibusrusticis:processed-ginger",  shapeElement: "bowl/poachedvegetable/*", textureMapping: ["vegetable", "ginger"] },
+				{ type: "item", code: "deartibusrusticis:pickledvegetable-rampion",  shapeElement: "bowl/poachedvegetable/*", textureMapping: ["vegetable", "rampion"] },
+				{ type: "item", code: "deartibusrusticis:pickledvegetable-skirret",  shapeElement: "bowl/poachedvegetable/*", textureMapping: ["vegetable", "skirret"] },
+				{ type: "item", code: "deartibusrusticis:pickledprocessed-lovageroot",  shapeElement: "bowl/poachedvegetable/*", textureMapping: ["vegetable", "lovageroot"] },
+				{ type: "item", code: "deartibusrusticis:pickledprocessed-ginger",  shapeElement: "bowl/poachedvegetable/*", textureMapping: ["vegetable", "ginger"] },
 				{ type: "item", code: "deartibusrusticis:pickledlegume-peas",  shapeElement: "bowl/poachedvegetable/*", textureMapping: ["vegetable", "peas"] },
 				{ type: "item", code: "deartibusrusticis:pickledlegume-favabeans",  shapeElement: "bowl/poachedvegetable/*", textureMapping: ["vegetable", "favabeans"] },
 				{ type: "item", code: "deartibusrusticis:pickledvegetable-leek",  shapeElement: "bowl/poachedvegetable/*", textureMapping: ["vegetable", "leek"] },

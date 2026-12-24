@@ -1,0 +1,15 @@
+[
+	{
+		enabled: false,
+		ingredientPattern: "SHR",
+		ingredients: {
+            "S": { type: "item", code: "deartibusrusticis:spice-anise", quantity: 4 },
+			"H": { type: "item", code: "deartibusrusticis:processed-ginger", quantity: 2},
+			"R": { type: "item", code: "pemmican:sugar"}
+		},		
+		width: 3,
+		height: 1,
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:blend-douce", quantity: 8 }
+	}
+]

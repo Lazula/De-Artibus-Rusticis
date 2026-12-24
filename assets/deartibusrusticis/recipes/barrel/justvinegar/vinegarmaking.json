@@ -1,0 +1,62 @@
+[
+    {
+        "enabled": false,
+		"code": "winevinegar",
+		"sealHours": 168,
+		"ingredients": [
+			{ "type": "item", "code": "deartibusrusticis:ciderportion-{type}",  name: "type", "litres": 25},
+			{ "type": "item", "code": "game:pickledvegetable-*", "name": "pickledvegetable", "quantity": 1 }
+		],
+		"output": { "type": "item", "code": "game:vinegarportion", "litres": 25 }
+	},
+    {
+        "enabled": false,
+		"code": "winevinegar",
+		"sealHours": 168,
+		"ingredients": [
+			{ "type": "item", "code": "deartibusrusticis:ciderportion-{type}", "litres": 25},
+			{ "type": "item", "code": "deartibusrusticis:pickledvegetable-*", "quantity": 1 }
+		],
+		"output": { "type": "item", "code": "game:vinegarportion", "litres": 25 }
+	},
+	{
+        "enabled": false,
+		"code": "winevinegar",
+		"sealHours": 168,
+		"ingredients": [
+			{ "type": "item", "code": "game:ciderportion-*", "litres": 25},
+			{ "type": "item", "code": "deartibusrusticis:pickledvegetable-*", "quantity": 1 }
+		],
+		"output": { "type": "item", "code": "game:vinegarportion", "litres": 25 }
+	},
+	{
+        "enabled": false,
+		"code": "winevinegar",
+		"sealHours": 168,
+		"ingredients": [
+			{ "type": "item", "code": "deartibusrusticis:ciderportion-{type}",  name: "type", "litres": 25 },
+			{ "type": "item", "code": "game:pickledlegume-*", "quantity": 1 }
+		],
+		"output": { "type": "item", "code": "game:vinegarportion", "litres": 25 }
+	},
+    {
+        "enabled": false,
+		"code": "winevinegar",
+		"sealHours": 168,
+		"ingredients": [
+			{ "type": "item", "code": "deartibusrusticis:ciderportion-{type}",  name: "type", "litres": 25 },
+			{ "type": "item", "code": "deartibusrusticis:pickledlegume-*", "quantity": 1 }
+		],
+		"output": { "type": "item", "code": "game:vinegarportion", "litres": 25 }
+	},
+	{
+        "enabled": false,
+		"code": "winevinegar",
+		"sealHours": 168,
+		"ingredients": [
+			{ "type": "item", "code": "game:ciderportion-*", "litres": 25 },
+			{ "type": "item", "code": "deartibusrusticis:pickledlegume-*", "quantity": 1 }
+		],
+		"output": { "type": "item", "code": "game:vinegarportion", "litres": 25 }
+	}
+]

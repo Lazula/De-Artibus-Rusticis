@@ -8,7 +8,7 @@
 	    },
 	    width: 1,
 	    height: 2,
-	    output: { type: "item", code: "deartibusrusticis:vegetable-shreddedlettuce", quantity: 2  }
+	    output: { type: "item", code: "deartibusrusticis:processed-lettuce", quantity: 2  }
     },
     {
 	    ingredientPattern: "K,P",
@@ -19,7 +19,7 @@
 	    },
 	    width: 1,
 	    height: 2,
-	    output: { type: "item", code: "deartibusrusticis:vegetable-shreddedlettuce", quantity: 2  }
+	    output: { type: "item", code: "deartibusrusticis:processed-lettuce", quantity: 2  }
     },
     {
 	    ingredientPattern: "K,P",
@@ -30,7 +30,7 @@
 	    },
 	    width: 1,
 	    height: 2,
-	    output: { type: "item", code: "deartibusrusticis:pickledvegetable-shreddedlettuce", quantity: 2  }
+	    output: { type: "item", code: "deartibusrusticis:pickledprocessed-lettuce", quantity: 2  }
     },
     {
 	    ingredientPattern: "K,P",
@@ -41,6 +41,182 @@
 	    },
 	    width: 1,
 	    height: 2,
-	    output: { type: "item", code: "deartibusrusticis:pickledvegetable-shreddedlettuce", quantity: 2  }
+	    output: { type: "item", code: "deartibusrusticis:pickledprocessed-lettuce", quantity: 2  }
+    },
+	{
+	    ingredientPattern: "K,P",
+	    shapeless: true,
+	    ingredients: {
+		    "K": { type: "item", tags: ["tool-knife"], isTool: true },
+		    "P": { type: "item", code: "deartibusrusticis:vegetable-rampionleaf" }
+	    },
+	    width: 1,
+	    height: 2,
+	    output: { type: "item", code: "deartibusrusticis:processed-rampionleaf", quantity: 1  }
+    },
+    {
+	    ingredientPattern: "K,P",
+	    shapeless: true,
+	    ingredients: {
+		    "K": { type: "item", tags: ["tool-cleaver"], isTool: true },
+		    "P": { type: "item", code: "deartibusrusticis:vegetable-rampionleaf" }
+	    },
+	    width: 1,
+	    height: 2,
+	    output: { type: "item", code: "deartibusrusticis:processed-rampionleaf", quantity: 1  }
+    },
+	{
+	    ingredientPattern: "K,P",
+	    shapeless: true,
+	    ingredients: {
+		    "K": { type: "item", tags: ["tool-knife"], isTool: true },
+		    "P": { type: "item", code: "deartibusrusticis:vegetable-goosefootleaf" }
+	    },
+	    width: 1,
+	    height: 2,
+	    output: { type: "item", code: "deartibusrusticis:processed-goosefootleaf", quantity: 1  }
+    },
+    {
+	    ingredientPattern: "K,P",
+	    shapeless: true,
+	    ingredients: {
+		    "K": { type: "item", tags: ["tool-cleaver"], isTool: true },
+		    "P": { type: "item", code: "deartibusrusticis:vegetable-goosefootleaf" }
+	    },
+	    width: 1,
+	    height: 2,
+	    output: { type: "item", code: "deartibusrusticis:processed-goosefootleaf", quantity: 1  }
+    },
+	{
+	    ingredientPattern: "K,P",
+	    shapeless: true,
+	    ingredients: {
+		    "K": { type: "item", tags: ["tool-knife"], isTool: true },
+		    "P": { type: "item", code: "deartibusrusticis:vegetable-ginger" }
+	    },
+	    width: 1,
+	    height: 2,
+	    output: { type: "item", code: "deartibusrusticis:processed-ginger", quantity: 4  }
+    },
+    {
+	    ingredientPattern: "K,P",
+	    shapeless: true,
+	    ingredients: {
+		    "K": { type: "item", tags: ["tool-cleaver"], isTool: true },
+		    "P": { type: "item", code: "deartibusrusticis:vegetable-ginger" }
+	    },
+	    width: 1,
+	    height: 2,
+	    output: { type: "item", code: "deartibusrusticis:processed-ginger", quantity: 4  }
+    },
+	{
+	    ingredientPattern: "K,P",
+	    shapeless: true,
+	    ingredients: {
+		    "K": { type: "item", tags: ["tool-knife"], isTool: true },
+		    "P": { type: "item", code: "deartibusrusticis:pickledvegetable-ginger" }
+	    },
+	    width: 1,
+	    height: 2,
+	    output: { type: "item", code: "deartibusrusticis:pickledprocessed-ginger", quantity: 4  }
+    },
+    {
+	    ingredientPattern: "K,P",
+	    shapeless: true,
+	    ingredients: {
+		    "K": { type: "item", tags: ["tool-cleaver"], isTool: true },
+		    "P": { type: "item", code: "deartibusrusticis:pickledvegetable-ginger" }
+	    },
+	    width: 1,
+	    height: 2,
+	    output: { type: "item", code: "deartibusrusticis:pickledprocessed-ginger", quantity: 4  }
+    },
+	{
+	    ingredientPattern: "K,P",
+	    shapeless: true,
+	    ingredients: {
+		    "K": { type: "item", tags: ["tool-knife"], isTool: true },
+		    "P": { type: "item", code: "deartibusrusticis:vegetable-lovageroot" }
+	    },
+	    width: 1,
+	    height: 2,
+	    output: { type: "item", code: "deartibusrusticis:processed-lovageroot", quantity: 2  }
+    },
+    {
+	    ingredientPattern: "K,P",
+	    shapeless: true,
+	    ingredients: {
+		    "K": { type: "item", tags: ["tool-cleaver"], isTool: true },
+		    "P": { type: "item", code: "deartibusrusticis:vegetable-lovageroot" }
+	    },
+	    width: 1,
+	    height: 2,
+	    output: { type: "item", code: "deartibusrusticis:processed-lovageroot", quantity: 2  }
+    },
+	{
+	    ingredientPattern: "K,P",
+	    shapeless: true,
+	    ingredients: {
+		    "K": { type: "item", tags: ["tool-knife"], isTool: true },
+		    "P": { type: "item", code: "deartibusrusticis:pickledvegetable-lovageroot" }
+	    },
+	    width: 1,
+	    height: 2,
+	    output: { type: "item", code: "deartibusrusticis:pickledprocessed-lovageroot", quantity: 2  }
+    },
+    {
+	    ingredientPattern: "K,P",
+	    shapeless: true,
+	    ingredients: {
+		    "K": { type: "item", tags: ["tool-cleaver"], isTool: true },
+		    "P": { type: "item", code: "deartibusrusticis:pickledvegetable-lovageroot" }
+	    },
+	    width: 1,
+	    height: 2,
+	    output: { type: "item", code: "deartibusrusticis:pickledprocessed-lovageroot", quantity: 2  }
+    },
+	{
+	    ingredientPattern: "K,P",
+	    shapeless: true,
+	    ingredients: {
+		    "K": { type: "item", tags: ["tool-knife"], isTool: true },
+		    "P": { type: "item", code: "deartibusrusticis:root-meum" }
+	    },
+	    width: 1,
+	    height: 2,
+	    output: { type: "item", code: "deartibusrusticis:processed-meumroot", quantity: 2  }
+    },
+    {
+	    ingredientPattern: "K,P",
+	    shapeless: true,
+	    ingredients: {
+		    "K": { type: "item", tags: ["tool-cleaver"], isTool: true },
+		    "P": { type: "item", code: "deartibusrusticis:root-meum" }
+	    },
+	    width: 1,
+	    height: 2,
+	    output: { type: "item", code: "deartibusrusticis:processed-meumroot", quantity: 2  }
+    },
+	{
+	    ingredientPattern: "K,P",
+	    shapeless: true,
+	    ingredients: {
+		    "K": { type: "item", tags: ["tool-knife"], isTool: true },
+		    "P": { type: "item", code: "deartibusrusticis:vegetable-marshmallowroot" }
+	    },
+	    width: 1,
+	    height: 2,
+	    output: { type: "item", code: "deartibusrusticis:processed-marshmallowroot", quantity: 2  }
+    },
+    {
+	    ingredientPattern: "K,P",
+	    shapeless: true,
+	    ingredients: {
+		    "K": { type: "item", tags: ["tool-cleaver"], isTool: true },
+		    "P": { type: "item", code: "deartibusrusticis:vegetable-marshmallowroot" }
+	    },
+	    width: 1,
+	    height: 2,
+	    output: { type: "item", code: "deartibusrusticis:processed-marshmallowroot", quantity: 2  }
     }
 ]

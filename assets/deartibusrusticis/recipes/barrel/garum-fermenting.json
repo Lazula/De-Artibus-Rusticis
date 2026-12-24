@@ -1,0 +1,11 @@
+[
+	{
+		code: "garum",
+		sealHours: 1296,
+		ingredients: [
+			{ type: "item", code: "game:waterportion", litres: 2 },
+			{ type: "item", code: "deartibusrusticis:blend-garum", quantity: 1 }
+		],
+		output: { type: "item", code: "deartibusrusticis:sauceportion-garum", litres: 1 }
+	}
+]

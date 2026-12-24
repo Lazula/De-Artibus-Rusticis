@@ -1,0 +1,52 @@
+[
+  	{
+		enabled: false,
+		code: "hippocras",
+		sealHours: 12,
+		ingredients: [
+			{ type: "item", code: "floralzonescaribbeanregion:ciderportion-agavetequilana",  litres: 10 },
+			{ type: "item", code: "deartibusrusticis:blend-douce", quantity: 1 }
+		],
+		output: { type: "item", code: "deartibusrusticis:hippocrasportion-agavetequilana", litres: 10 }
+	},
+	{
+		enabled: false,
+		code: "hippocras",
+		sealHours: 12,
+		ingredients: [
+			{ type: "item", code: "floralzonescaribbeanregion:ciderportion-harrisiaportoricensis",  litres: 10 },
+			{ type: "item", code: "deartibusrusticis:blend-douce", quantity: 1 }
+		],
+		output: { type: "item", code: "deartibusrusticis:hippocrasportion-harrisiaportoricensis", litres: 10 }
+	},
+	{
+		enabled: false,
+		code: "hippocras",
+		sealHours: 12,
+		ingredients: [
+			{ type: "item", code: "floralzonescaribbeanregion:ciderportion-monsteradeliciosa",  litres: 10 },
+			{ type: "item", code: "deartibusrusticis:blend-douce", quantity: 1 }
+		],
+		output: { type: "item", code: "deartibusrusticis:hippocrasportion-monsteradeliciosa", litres: 10 }
+	},
+	{
+		enabled: false,
+		code: "hippocras",
+		sealHours: 12,
+		ingredients: [
+			{ type: "item", code: "floralzonescaribbeanregion:ciderportion-sabalpalmetto",  litres: 10 },
+			{ type: "item", code: "deartibusrusticis:blend-douce", quantity: 1 }
+		],
+		output: { type: "item", code: "deartibusrusticis:hippocrasportion-sabalpalmetto", litres: 10 }
+	},
+	{
+		enabled: false,
+		code: "hippocras",
+		sealHours: 12,
+		ingredients: [
+			{ type: "item", code: "floralzonescaribbeanregion:ciderportion-selenicereuscostaricensis",  litres: 10 },
+			{ type: "item", code: "deartibusrusticis:blend-douce", quantity: 1 }
+		],
+		output: { type: "item", code: "deartibusrusticis:hippocrasportion-selenicereuscostaricensis", litres: 10 }
+	}
+]

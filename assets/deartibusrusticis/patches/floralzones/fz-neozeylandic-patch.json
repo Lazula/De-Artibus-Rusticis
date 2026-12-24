@@ -28,7 +28,7 @@
 	{
 		"op": "addmerge",
 		"file": "deartibusrusticis:recipes/cooking/poach.json",
-		"path": "/ingredients/8/validStacks",
+		"path": "/ingredients/7/validStacks",
 		"value": [
 	        { "type": "item", "code": "floralzonesneozeylandicregion:vegetable-cordylinepumilio", "shapeElement": "bowl/vegetabletop/*", "textureMapping": [ "vegetable", "group11" ] },
             { "type": "item", "code": "floralzonesneozeylandicregion:vegetable-sonchuskirkii", "shapeElement": "bowl/vegetabletop/*", "textureMapping": [ "vegetable", "group10" ] }
@@ -55,13 +55,67 @@
       "side": "Server"
     },
 
-	//Meum Extract
-	{
-		"op": "replace", 
-        "file": "deartibusrusticis:recipes/barrel/meumextract.json",
-        "path": "/2/enabled",
+    //Berry Tart
+	  {
+        "op": "addmerge",
+        "file": "recipes/grid/floralzones/tarts.json",
+        "path": "/14/enabled",
         "value": true,
-		"side": "server",
-		"dependsOn": [ { "modid": "floralzonesneozeylandicregion"} ]
-    }
+        "dependsOn": [{"modid": "floralzonesneozeylandicregion"}],
+        "side": "Server"
+    },
+    {
+        "op": "addmerge",
+        "file": "recipes/grid/floralzones/tarts.json",
+        "path": "/15/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "floralzonesneozeylandicregion"}],
+        "side": "Server"
+    },
+
+    //Fruit to Marshmallow
+	{
+    	"op": "addmerge",
+    	"path": "/2/ingredients/3/validStacks",
+    	"value": [
+			{ type: "item", code: "floralzonesneozeylandicregion:fruit-*"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/marshmallow.json",
+		"dependsOn": [{"modid": "floralzonesneozeylandicregion"}],
+    	"side": "Server"
+  	},
+
+	//Fruit to Sobre
+	{
+    	"op": "addmerge",
+    	"path": "/3/ingredients/1/validStacks",
+    	"value": [
+			{ type: "item", code: "floralzonesneozeylandicregion:fruit-*"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "floralzonesneozeylandicregion"}],
+    	"side": "Server"
+  	},
+
+	//Cottage Cheese Meal
+	{
+		"op": "addmerge",
+		"file": "deartibusrusticis:recipes/cooking/cottagecheesemeal.json",
+		"path": "/ingredients/2/validStacks",
+		"value": [
+            { "type": "item", "code": "floralzonesneozeylandicregion:fruit-*", "shapeElement": "bowl/berries/*" }
+		],
+    "side": "server",
+	"dependsOn": [ { "modid": "floralzonesneozeylandicregion" } ]
+	},
+	{
+		"op": "addmerge",
+		"file": "deartibusrusticis:recipes/cooking/cottagecheesemeal.json",
+		"path": "/ingredients/3/validStacks",
+		"value": [
+            { "type": "item", "code": "floralzonesneozeylandicregion:fruit-*", "shapeElement": "bowl/fruit/*" }
+		],
+    "side": "server",
+	"dependsOn": [ { "modid": "floralzonesneozeylandicregion" } ]
+	}
 ]

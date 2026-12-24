@@ -6,7 +6,59 @@ code: "pickledvegetable",
 	"*-lettuce": [ { name: "GroundStorable", properties: { layout: 'Quadrants', collisionBox: { x1: 0, y1: 0, z1: 0, x2: 1, y2: 0.125, z2: 1 } } },
 					{ name: "GroundStoredProcessable", properties: {
 					processTime: 2, 
-					remainingItem: { type: "item", code: "deartibusrusticis:pickledvegetable-shreddedlettuce", quantity: 2 },
+					remainingItem: { type: "item", code: "deartibusrusticis:pickledprocessed-lettuce", quantity: 2 },
+					tool: "knife",
+					processingSound: "game:sounds/tool/groundcrafting/hidecut*",
+					processingAnimationCode: "game:knifescrape",
+					interactionHelpCode: "game:groundstoredaction-flay",
+					handbookProcessIntoTitle: "groundstoragecutlettuce-title",
+					handbookCreatedByTitle: "handbook-createdby-lettucecutting",
+					transferFreshness: true
+				}
+			} ],
+			"*-ginger": [ { name: "GroundStorable", properties: { layout: 'Quadrants', collisionBox: { x1: 0, y1: 0, z1: 0, x2: 1, y2: 0.125, z2: 1 } } },
+					{ name: "GroundStoredProcessable", properties: {
+					processTime: 2, 
+					remainingItem: { type: "item", code: "deartibusrusticis:pickledprocessed-ginger", quantity: 4 },
+					tool: "knife",
+					processingSound: "game:sounds/tool/groundcrafting/hidecut*",
+					processingAnimationCode: "game:knifescrape",
+					interactionHelpCode: "game:groundstoredaction-flay",
+					handbookProcessIntoTitle: "groundstoragecutlettuce-title",
+					handbookCreatedByTitle: "handbook-createdby-lettucecutting",
+					transferFreshness: true
+				}
+			} ],
+		"*-lovageroot": [ { name: "GroundStorable", properties: { layout: 'Quadrants', collisionBox: { x1: 0, y1: 0, z1: 0, x2: 1, y2: 0.125, z2: 1 } } },
+					{ name: "GroundStoredProcessable", properties: {
+					processTime: 2, 
+					remainingItem: { type: "item", code: "deartibusrusticis:pickledprocessed-lovageroot", quantity: 2 },
+					tool: "knife",
+					processingSound: "game:sounds/tool/groundcrafting/hidecut*",
+					processingAnimationCode: "game:knifescrape",
+					interactionHelpCode: "game:groundstoredaction-flay",
+					handbookProcessIntoTitle: "groundstoragecutlettuce-title",
+					handbookCreatedByTitle: "handbook-createdby-lettucecutting",
+					transferFreshness: true
+				}
+			} ],
+		"*-rampionleaf": [ { name: "GroundStorable", properties: { layout: 'Quadrants', collisionBox: { x1: 0, y1: 0, z1: 0, x2: 1, y2: 0.125, z2: 1 } } },
+					{ name: "GroundStoredProcessable", properties: {
+					processTime: 2, 
+					remainingItem: { type: "item", code: "deartibusrusticis:pickledprocessed-rampionleaf", quantity: 1 },
+					tool: "knife",
+					processingSound: "game:sounds/tool/groundcrafting/hidecut*",
+					processingAnimationCode: "game:knifescrape",
+					interactionHelpCode: "game:groundstoredaction-flay",
+					handbookProcessIntoTitle: "groundstoragecutlettuce-title",
+					handbookCreatedByTitle: "handbook-createdby-lettucecutting",
+					transferFreshness: true
+				}
+			} ],
+		"*-goosefootleaf": [ { name: "GroundStorable", properties: { layout: 'Quadrants', collisionBox: { x1: 0, y1: 0, z1: 0, x2: 1, y2: 0.125, z2: 1 } } },
+					{ name: "GroundStoredProcessable", properties: {
+					processTime: 2, 
+					remainingItem: { type: "item", code: "deartibusrusticis:pickledprocessed-goosefootleaf", quantity: 1 },
 					tool: "knife",
 					processingSound: "game:sounds/tool/groundcrafting/hidecut*",
 					processingAnimationCode: "game:knifescrape",
@@ -19,7 +71,7 @@ code: "pickledvegetable",
 	"*": [ { name: "GroundStorable", properties: { layout: 'Quadrants', collisionBox: { x1: 0, y1: 0, z1: 0, x2: 1, y2: 0.125, z2: 1 } } } ]
 	},
 	variantgroups: [
-		{ code: "type", states: ["garlic", "horseradish", "beetroot", "leek", "lettuce", "shreddedlettuce", "cucumber"]}
+		{ code: "type", states: ["garlic", "horseradish", "beetroot", "leek", "lettuce", "cucumber", "ginger", "rampion", "skirret", "lovageroot", "goosefootleaf", "rampionleaf", "marshmallowleaf"]}
 ],
 shapebytype: {
 	"*-garlic": { base: "item/food/pickledvegetable/pickled-garlic"},
@@ -27,8 +79,14 @@ shapebytype: {
 	"*-beetroot": { base: "game:item/food/pickledvegetable/turnip"},
 	"*-leek": { base: "item/food/pickledvegetable/pickled-leek"},
 	"*-lettuce": { base: "item/food/pickledvegetable/vegetable-lettuce"},
-	"*-shreddedlettuce": { base: "item/food/pickledvegetable/vegetable-shreddedlettuce"},
-	"*-cucumber": { base: "item/food/pickledvegetable/vegetable-cucumber"}
+	"*-cucumber": { base: "item/food/pickledvegetable/vegetable-cucumber"},
+	"*-ginger": { base: "item/food/pickledvegetable/vegetable-ginger"},
+	"*-rampion": { base: "item/food/pickledvegetable/vegetable-rampion"},
+	"*-skirret": { base: "item/food/pickledvegetable/vegetable-skirret"},
+	"*-lovageroot": { base: "item/food/pickledvegetable/vegetable-lovageroot"},
+	"*-marshmallowleaf": { base: "item/food/pickledvegetable/vegetable-marshmallowleaf"},
+	"*-goosefootleaf": { base: "item/food/pickledvegetable/vegetable-leafygoosefoot"},
+	"*-rampionleaf": { base: "item/food/pickledvegetable/vegetable-rampionleaf"}
 },
 textures: { 
 	"pickledgarlic": { base: "item/food/pickledvegetable/pickledgarlic" },
@@ -36,51 +94,60 @@ textures: {
 	"pickledleek": { base: "item/food/pickledvegetable/pickledleek" },
 	"turnip": { base: "item/food/pickledvegetable/pickledbeet" },
 	"pickledlettuce": { base: "item/food/pickledvegetable/pickledlettuce"},
-	"pickledshreddedlettuce": { base: "item/food/pickledvegetable/pickledlettuce"},
 	"pickledcucumber": { base: "item/food/pickledvegetable/pickledcucumber"}
-
 },
-attributes: {
-inContainerTexture: { base: "deartibusrusticis:block/wood/barrel/pickled-{type}" },
-shelvable: true,
-foodTags: ["{type}"],
-nutritionPropsWhenInMealByType: {
-"*-lettuce": { satiety: 240, foodcategory: "vegetable" },
-"*": { satiety: 120, foodcategory: "vegetable" },
-},
-inContainerTexture: { base: "deartibusrusticis:block/wood/barrel/{type}" },
+	attributes: {
+	inContainerTexture: { base: "deartibusrusticis:block/wood/barrel/pickled-{type}" },
+	shelvable: true,
+	foodTags: ["{type}"],
+	nutritionPropsWhenInMealByType: {
+	"*-lettuce": { satiety: 240, foodcategory: "vegetable" },
+		"*-marshmallowleaf": { satiety: 105, foodcategory: "Vegetable" },
+	"*": { satiety: 120, foodcategory: "vegetable" },
+	},
+	inContainerTexture: { base: "deartibusrusticis:block/wood/barrel/{type}" },
                 crockable: true,
                 inPiePropertiesByType: {
                     "*-garlic": { texture: "deartibusrusticis:block/food/pie/fill-{type}", partType: "Filling", mixingCodes: ["potpie"] },
 					"*-horseradish": { texture: "deartibusrusticis:block/food/pie/fill-{type}", partType: "Filling", mixingCodes: ["potpie"] },
 					"*-leek": { texture: "deartibusrusticis:block/food/pie/fill-{type}", partType: "Filling", mixingCodes: ["potpie"] },
 					"*-beetroot": { texture: "deartibusrusticis:block/food/pie/fill-{type}", partType: "Filling", mixingCodes: ["potpie"] },
+					"*-skirret": { texture: "deartibusrusticis:block/food/pie/fill-{type}", partType: "Filling", mixingCodes: ["potpie"] },
+					"*-rampion": { texture: "deartibusrusticis:block/food/pie/fill-{type}", partType: "Filling", mixingCodes: ["potpie"] }
 				},
-groundStorageTransformByType: {
+			groundStorageTransformByType: {
 					"*-garlic": { translation: { x: 0, y: -0.25, z: 0 }, scale: 0.5 },
 					"*-horseradish": { translation: { x: 0, y: -0.1, z: 0 }, rotation: { x: 0, y: 45, z: 0 }, scale: 0.75 },
 					"*-beetroot": { translation: { x: 0.1, y: -0.4, z: -0.1 }, rotation: { x: -90, y: 0, z: -45 }, scale: 0.75 },
 					"*-leek": { translation: { x: 0, y: -0.1, z: 0 }, rotation: { x: 0, y: 45, z: 0 }, scale: 0.75 },
 					"*-lettuce": { translation: { x: 0, y: -0.15, z: 0.02 }, rotation: { x: 0, y: 45, z: 0 }, scale: 0.65 },
-					"*-shreddedlettuce": { translation: { x: 0, y: -0.175, z: 0 }, scale: 0.55 },
-					"*-cucumber": { translation: { x: 0, y: -0.1, z: 0 }, rotation: { x: 0, y: -45, z: 0 }, scale: 0.75}
-      					},
+					"*-cucumber": { translation: { x: 0, y: -0.1, z: 0 }, rotation: { x: 0, y: -45, z: 0 }, scale: 0.75},
+					"*-rampion": {translation: { x: 0, y: -0.25, z: 0 }, rotation: { x: 0, y: -45, z: 0 }, scale: 0.45},
+					"*-skirret": {translation: { x: 0, y: -0.2, z: 0 }, rotation: { x: 0, y: -45, z: 0 }, scale: 0.5},
+					"*-ginger": {translation: { x: 0.1, y: -0.45, z: -0.1 }, rotation: { x: 0, y: 45, z: -90 }, scale: 0.4},
+					"*-lovageroot": {translation: { x: 0, y: -0.22, z: 0 }, rotation: { x: 1, y: -33, z: 7 }, scale: 0.5},
+					"*-marshmallowleaf": {translation: { x: 0.1, y: -0.45, z: -0.1 }, rotation: { x: 0, y: 45, z: -90 }, scale: 0.4},
+					"*-goosefootleaf": {translation: { x: 0, y: -0.25, z: 0 }, rotation: { x: 0, y: 135, z: 0 }, scale: 0.5},
+					"*-rampionleaf": {translation: { x: 0, y: -0.25, z: 0 }, rotation: { x: 0, y: 135, z: 0 }, scale: 0.5}
+      				},
 					onshelfTransformByType: {
 					"*-garlic": { translation: { x: 0, y: -0.3, z: 0 }, scale: 0.4 },
 					"*-horseradish": { translation: { x: 0, y: -0.12, z: 0 }, scale: 0.75 },
 					"*-beetroot": { translation: { x: 0.1, y: -0.4, z: -0 }, rotation: { x: -90, y: 0, z: -45 }, scale: 0.76 },
 					"*-leek": { translation: { x: 0, y: -0.12, z: 0 }, rotation: { x: 0, y: 45, z: 0 }, scale: 0.75 },
 					"*-lettuce": { translation: { x: 0, y: -0.2, z: 0 }, rotation: { x: 0, y: 45, z: 2 }, scale: 0.59 },
-					"*-shreddedlettuce": { translation: { x: 0, y: -0.25, z: 0 }, scale: 0.5 },
-					"*-cucumber": { translation: { x: 0, y: -0.15, z: 0 }, rotation: { x: 0, y: 45, z: 0 }, scale: 0.75 }
-						},
+					"*-cucumber": { translation: { x: 0, y: -0.15, z: 0 }, rotation: { x: 0, y: 45, z: 0 }, scale: 0.75 },
+					"*-rampion": {translation: { x: 0, y: -0.25, z: 0 }, rotation: { x: 0, y: -45, z: 0 }, scale: 0.45},
+					"*-skirret": {translation: { x: 0, y: -0.2, z: 0 }, rotation: { x: 0, y: -45, z: 0 }, scale: 0.5},
+					"*-ginger": {translation: { x: 0.1, y: -0.45, z: -0.1 }, rotation: { x: 0, y: 45, z: -90 }, scale: 0.4},
+					"*-lovageroot": {translation: { x: 0, y: -0.22, z: 0 }, rotation: { x: 1, y: -33, z: 7 }, scale: 0.5},
+					"*-marshmallowleaf": {translation: { x: 0.1, y: -0.45, z: -0.1 }, rotation: { x: 0, y: 45, z: -90 }, scale: 0.4},
+					"*-goosefootleaf": {translation: { x: 0, y: -0.25, z: 0 }, rotation: { x: 0, y: 135, z: 0 }, scale: 0.5},
+					"*-rampionleaf": {translation: { x: 0, y: -0.25, z: 0 }, rotation: { x: 0, y: 135, z: 0 }, scale: 0.5}
+					},
 					inTrapTransformByType: {
-					"*-garlic": { translation: { x: 0, y: -0.2, z: -0.03 }, scale: 0.3 },
-					"*-horseradish": { translation: { x: -0.15, y: -0.2, z: 0 }, rotation: { x: 0, y: 90, z: 0 }, scale: 0.5 },
 					"*-beetroot":  { translation: { x: -0.1, y: -0.35, z: 0.15 }, rotation: { x: 90, y: 0, z: 0 }, scale: 0.61 },
-					"*-leek": { translation: { x: -0.05, y: -0.05, z: 0 }, rotation: { x: 0, y: 90, z: 0 }, scale: 0.65 },
 					"*-lettuce": { translation: { x: -0.05, y: -0.125, z: 0.05 }, rotation: { x: 12, y: 90, z: 0 }, scale: 0.5 },
-					"*-shreddedlettuce": { translation: { x: 0, y: -0.15, z: -0.2 }, rotation: { x: -11, y: 0, z: 0 }, scale: 0.5 },
 					"*-cucumber": { translation: { x: -0.15, y: -0.15, z: 0 }, scale: 0.59 }
 					},
 					onDisplayTransformByType: {
@@ -90,11 +157,31 @@ groundStorageTransformByType: {
     	    		"*-lettuce": { translation: { x: 0, y: -0.275, z: 0 }, rotation: { x: 0, y: 45, z: 3 }, scale: 0.4 },
           			"*-cucumber": { translation: { x: 0, y: -0.225, z: -0.05 }, rotation: { x: 0, y: 135, z: 0 }, scale: 0.59 },
           			"*-horseradish": { translation: { x: 0, y: -0.3, z: 0 }, rotation: { x: 0, y: 45, z: 0 }, scale: 0.4 }
-        		}				
+        			},
+					herbrackableByType: {
+					"*-rampionleaf": true,
+					"*-marshmallowleaf": true,
+					"*-goosefootleaf": true
+					},
+					herbRackStackSize: 4,
+					herbRackBulkMoveCount: 4,
+					herbRackShapeLocByType: {
+						"*-rampionleaf": "deartibusrusticis:shapes/item/food/pickledvegetable/rack/vegetable-rampionleaf.json",
+						"*-marshmallowleaf": "deartibusrusticis:shapes/item/food/pickledvegetable/rack/vegetable-marshmallowleaf.json",
+						"*-goosefootleaf": "deartibusrusticis:shapes/item/food/pickledvegetable/rack/vegetable-leafygoosefoot.json"
+					},
+					herbRackTransformByType: {
+						"*": { translation: { x: -0.55, y: -0.23, z: -0.5 }, rotation: { x: 0, y: 0, z: 0 }, scale: 0.5 }
+					}				
 },
 creativeinventory: { "general": ["*"], "deartibusrusticis": [ "*" ] },
 nutritionPropsByType: {
 	"*-lettuce": { satiety: 160, foodcategory: "Vegetable" },
+	"*-lovageroot": { satiety: 120, foodcategory: "Vegetable" },
+	"*-rampion": { satiety: 65, foodcategory: "Vegetable" },
+	"*-rampionleaf": { satiety: 80, foodcategory: "Vegetable" },
+	"*-goosefootleaf": { satiety: 80, foodcategory: "Vegetable" },
+	"*-marshmallowleaf": { satiety: 70, foodcategory: "Vegetable" },
     "*": { satiety: 80, foodcategory: "Vegetable" }
 },
 transitionablePropsByType: {
@@ -138,15 +225,45 @@ transitionablePropsByType: {
     	origin: { x: 0.5, y: 0.5, z: 0.425 },
     	scale: 1.9
  		},
-		"*-shreddedlettuce": {
-    	rotation: { x: -43, y: 21, z: -2 },
-    	origin: { x: 0.45, y: -0.1, z: 0.45 },
-    	scale: 1.78
- 		},
 		"*-cucumber": {
     	rotation: { x: 90, y: 40, z: 0 },
     	scale: 2.5
- 		}
+ 		},
+		"*-ginger": {
+		rotation: { x: -55, y: 37, z: 82 },
+    	origin: { x: 0.5, y: 0.2, z: 0.5 },
+    	scale: 1.5
+		},
+		"*-lovageroot": {
+		rotation: { x: 0, y: -43, z: 41 },
+    	origin: { x: 0.2, y: 0.3, z: 0.2 },
+    	scale: 2.01
+		},
+		"*-skirret": {
+		rotation: { x: 16, y: -45, z: 45 },
+    	origin: { x: 0.55, y: 0, z: 0.5 },
+    	scale: 2.5
+		},
+		"*-marshmallowleaf": {
+		rotation: { x: -90, y: 90, z: 0 },
+    	origin: { x: 0.525, y: 0.5, z: 0.475 },
+    	scale: 2.01
+		},
+		"*-rampionleaf": {
+		rotation: { x: -90, y: 90, z: 0 },
+    	origin: { x: 0.525, y: 0.5, z: 0.475 },
+    	scale: 2.01
+		},
+		"*-goosefootleaf": {
+		rotation: { x: -90, y: 90, z: 0 },
+    	origin: { x: 0.525, y: 0.5, z: 0.475 },
+    	scale: 2.01
+		},
+		"*-rampion": {
+		rotation: { x: 0, y: -45, z: 33 },
+    	origin: { x: 0.45, y: 0.05, z: 0.55 },
+    	scale: 2.26
+		}
 
 	},
 	groundTransformByType: {
@@ -180,18 +297,54 @@ transitionablePropsByType: {
   	 	origin: { x: 0.5, y: 0.5, z: 0.5299 },
     	scale: 2.5
   		},
-		"*-shreddedlettuce": {
-    	translation: { x: 0, y: 0.22, z: 0 },
-    	rotation: { x: 0, y: 0, z: 0 },
-    	origin: { x: 0.5, y: 0.5, z: 0.5299 },
-    	scale: 3
-  		},
 		"*-cucumber": {
     	translation: { x: 0, y: 0.45, z: 0 },
     	rotation: { x: 0, y: 0, z: 0 },
     	origin: { x: 0.5, y: 0.5, z: 0.5299 },
     	scale: 3.5
-  		}
+  		},
+		"*-skirret": {
+		translation: { x: 0, y: 0.05, z: 0 },
+    	rotation: { x: 90, y: 0, z: 0 },
+    	origin: { x: 0.5, y: 0.5, z: 0.5299 },
+    	scale: 2.5
+		},
+		"*-rampion": {
+		translation: { x: 0, y: 0.05, z: 0 },
+    	rotation: { x: 90, y: 0, z: 0 },
+   		origin: { x: 0.5, y: 0.5, z: 0.5299 },
+    	scale: 2.01
+		},
+		"*-ginger": {
+		translation: { x: 0, y: 0.05, z: 0 },
+    	rotation: { x: 45, y: 0, z: -90 },
+    	origin: { x: 0.5, y: 0.5, z: 0.5299 },
+    	scale: 2.01
+		},
+		"*-rampionleaf": {
+		translation: { x: 0, y: 0.25, z: 0 },
+    	rotation: { x: 0, y: 0, z: 0 },
+    	origin: { x: 0.5, y: 0.5, z: 0.5299 },
+    	scale: 2.26
+		},
+		"*-goosefootleaf": {
+		translation: { x: 0, y: 0.25, z: 0 },
+    	rotation: { x: 0, y: 0, z: 0 },
+    	origin: { x: 0.5, y: 0.5, z: 0.5299 },
+    	scale: 2.26
+		},
+		"*-marshmallowleaf": {
+		translation: { x: 0, y: 0.25, z: 0 },
+    	rotation: { x: 0, y: 0, z: 0 },
+    	origin: { x: 0.5, y: 0.5, z: 0.5299 },
+    	scale: 2.26
+		},
+		"*-lovageroot": {
+		translation: { x: 0, y: 0.075, z: 0 },
+    	rotation: { x: 90, y: 0, z: 14 },
+    	origin: { x: 0.5, y: 0.5, z: 0.5299 },
+    	scale: 2.01
+		}
 	},
 	tpHandTransformByType: {
 		"*-garlic": {
@@ -229,7 +382,42 @@ transitionablePropsByType: {
     	translation: { x: -1, y: -0.2, z: -0.675 },
     	rotation: { x: 0, y: 90, z: 0 },
     	scale: 0.75
- 		}
+ 		},
+		"*-skirret": {
+		translation: { x: -0.9, y: -0.45, z: -0.85 },
+    	rotation: { x: 0, y: -180, z: 0 },
+    	scale: 0.52
+		},
+		"*-rampion": {
+		translation: { x: -1.2, y: -0.85, z: -1.1 },
+   		rotation: { x: 0, y: -180, z: 0 },
+    	scale: 0.42
+		},
+		"*-ginger": {
+		translation: { x: -2, y: -1.3, z: -1.6 },
+    	rotation: { x: 0, y: -82, z: 15 },
+    	scale: 0.3
+		},
+		"*-marshmallowleaf": {
+		translation: { x: -1.8, y: -0.7, z: -1.2 },
+    	rotation: { x: 0, y: 0, z: 0 },
+    	scale: 0.4
+		},
+		"*-rampionleaf": {
+		translation: { x: -1.8, y: -0.7, z: -1.2 },
+    	rotation: { x: 0, y: 0, z: 0 },
+    	scale: 0.4
+		},
+		"*-goosefootleaf": {
+		translation: { x: -1.8, y: -0.7, z: -1.2 },
+    	rotation: { x: 0, y: 0, z: 0 },
+    	scale: 0.4
+		},
+		"*-lovageroot": {
+		translation: { x: -1.3, y: -0.9, z: -1.1 },
+    	rotation: { x: 0, y: 180, z: 0 },
+    	scale: 0.4
+		}
 	},
 		heldRightReadyAnimationByType: {
 		"*-garlic": "holdbothhands",

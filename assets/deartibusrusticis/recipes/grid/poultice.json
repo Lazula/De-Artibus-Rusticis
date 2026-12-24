@@ -30,5 +30,69 @@
 		width: 1,
 		height: 2,
 		output: { type: "item", code: "deartibusrusticis:poultice-reed-blackcuminoil", quantity: 4  }
+	},
+
+	{
+		ingredientPattern: "M	F	L",
+		ingredients: {
+			"L": { type: "block", code: "game:linen-*" },
+			"M": { type: "item", code: "deartibusrusticis:spice-whitemustard" },
+			"F": { type: "item", code: "game:flour-*" },
+		},
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "deartibusrusticis:blackcuminoilportion" },
+				requiresLitres: 0.25
+			}
+		},		
+		width: 1,
+		height: 3,
+		output: { type: "item", code: "deartibusrusticis:poultice-linen-mustard", quantity: 4  }
+	},
+	{
+		ingredientPattern: "M	F	C",
+		ingredients: {
+			"C": { type: "item", code: "game:cattailtops", quantity: 2 },
+			"M": { type: "item", code: "deartibusrusticis:spice-whitemustard" },
+			"F": { type: "item", code: "game:flour-*" },
+		},
+		width: 1,
+		height: 3,
+		output: { type: "item", code: "deartibusrusticis:poultice-reed-mustard", quantity: 4  }
+	},
+
+	{
+		ingredientPattern: "M	W	L",
+		ingredients: {
+			"L": { type: "block", code: "game:linen-*" },
+			"W": { type: "block", code: "game:bowl-*-fired" },
+			"M": { type: "item", code: "deartibusrusticis:ground-marshmallowroot" }
+		},
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "game:waterportion" },
+				requiresLitres: 0.25
+			}
+		},		
+		width: 1,
+		height: 3,
+		output: { type: "item", code: "deartibusrusticis:poultice-linen-marshmallow", quantity: 4  }
+	},
+	{
+		ingredientPattern: "M	W	C",
+		ingredients: {
+			"C": { type: "item", code: "game:cattailtops", quantity: 2 },
+			"W": { type: "block", code: "game:bowl-*-fired" },
+			"M": { type: "item", code: "deartibusrusticis:ground-marshmallowroot" }
+		},
+		attributes: {
+			liquidContainerProps: {
+				requiresContent: { type: "item", code: "game:waterportion" },
+				requiresLitres: 0.25
+			}
+		},		
+		width: 1,
+		height: 3,
+		output: { type: "item", code: "deartibusrusticis:poultice-reed-marshmallow", quantity: 4  }
 	}
 ]

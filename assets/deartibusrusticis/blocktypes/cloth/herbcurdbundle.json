@@ -11,7 +11,7 @@
 	blockmaterial: "Cloth",
 	textures: {
 		"wood-generic": { base: "game:block/wood-generic" },
-		"rawsalted": { base: "game:block/food/dairy/rawsalted" },
+		"rawsalted": { base: "block/food/dairy/rawcheese-herb" },
 		"normal1": { base: "game:block/cloth/linen/normal1" }
 	},
 	creativeinventory: { "general": [""], "decorative": [""] },

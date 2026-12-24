@@ -1,0 +1,104 @@
+{
+	code: "springtimesoup",
+	perishableProps: {
+		freshHours: { avg: 36 },
+		transitionHours: { avg: 12 },
+		transitionRatio: 1,
+		transitionedStack: { type: "item", code: "game:rot" }
+	},
+	shape: { base: "deartibusrusticis:block/food/meal/springtimesoup" },
+	ingredients: [
+		{ 
+			code: "stock", 
+			validStacks: [  
+				{ "type": "item", "code": "game:waterportion", "shapeElement": "bowl/broth/*", "textureMapping": [ "water", "water" ] },
+				{ "type": "item", "code": "deartibusrusticis:herbbrothportion", "shapeElement": "bowl/broth/*", "textureMapping": [ "water", "herb-stock" ] },
+      			{ "type": "item", "code": "deartibusrusticis:portable-stock-meat", "shapeElement": "bowl/broth/*", "textureMapping": [ "water", "meat-stock" ] },
+      			{ "type": "item", "code": "deartibusrusticis:portable-stock-marrow", "shapeElement": "bowl/broth/*", "textureMapping": [ "water", "marrow-stock" ] },
+      			{ "type": "item", "code": "deartibusrusticis:strained-meatbrothportion", "shapeElement": "bowl/broth/*", "textureMapping": [ "water", "meat-stock" ] },
+      			{ "type": "item", "code": "deartibusrusticis:strained-marrowbrothportion", "shapeElement": "bowl/broth/*", "textureMapping": [ "water", "marrow-stock" ] }
+			],
+			minQuantity: 1,
+			maxQuantity: 1,
+			portionSizeLitres: 1.0,
+			typeName: "stock"
+		},
+		{ 
+			code: "grain", 
+			validStacks: [  
+				{ type: "item", code: "game:grain-*",  shapeElement: "bowl/grain/*"}
+			],
+			minQuantity: 1,
+			maxQuantity: 1,
+			typeName: "grain"
+		},
+		{ 
+			code: "herb1", 
+			validStacks: [  
+				{ type: "item", code: "deartibusrusticis:vegetable-goosefootleaf",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "goosefootleaf"] },
+				{ type: "item", code: "deartibusrusticis:vegetable-rampionleaf",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "rampionleaf"] },
+				{ type: "item", code: "deartibusrusticis:pickledvegetable-goosefootleaf",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "goosefootleaf"] },
+				{ type: "item", code: "deartibusrusticis:pickledvegetable-rampionleaf",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "rampionleaf"] },
+				{ type: "item", code: "deartibusrusticis:herb-anise",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "anise"] },
+				{ type: "item", code: "deartibusrusticis:herb-bearleek",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "bearleek"] },
+				{ type: "item", code: "deartibusrusticis:herb-chives",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "chives"] },
+				{ type: "item", code: "deartibusrusticis:herb-garlic",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "garlicleaves"] },
+				{ type: "item", code: "deartibusrusticis:herb-cress",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "cress"] },
+				{ type: "item", code: "deartibusrusticis:herb-meum",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "meum"] },
+				{ type: "item", code: "deartibusrusticis:herb-whitemustard",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "whitemustard"] },
+				{ type: "item", code: "deartibusrusticis:herb-eruca",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "eruca"] },
+				{ type: "item", code: "deartibusrusticis:herb-chervil",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "chervil"] },
+				{ type: "item", code: "deartibusrusticis:herb-estragon",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "estragon"] },
+				{ type: "item", code: "deartibusrusticis:herb-lovage",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "lovage"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-anise",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "anise"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-bearleek",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "bearleek"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-chives",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "chives"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-garlic",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "garlicleaves"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-cress",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "cress"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-meum",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "meum"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-whitemustard",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "whitemustard"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-eruca",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "eruca"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-chervil",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "chervil"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-estragon",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "estragon"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-lovage",  shapeElement: "bowl/herbbase1/*", textureMapping: ["vegetable", "lovage"] }
+			],
+			minQuantity: 1,
+			maxQuantity: 1,
+			typeName: "herb"
+		},
+		{ 
+			code: "herb2", 
+			validStacks: [  
+				{ type: "item", code: "deartibusrusticis:vegetable-goosefootleaf",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "goosefootleaf"] },
+				{ type: "item", code: "deartibusrusticis:vegetable-rampionleaf",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "rampionleaf"] },
+				{ type: "item", code: "deartibusrusticis:pickledvegetable-goosefootleaf",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "goosefootleaf"] },
+				{ type: "item", code: "deartibusrusticis:pickledvegetable-rampionleaf",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "rampionleaf"] },
+				{ type: "item", code: "deartibusrusticis:herb-anise",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "anise"] },
+				{ type: "item", code: "deartibusrusticis:herb-bearleek",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "bearleek"] },
+				{ type: "item", code: "deartibusrusticis:herb-chives",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "chives"] },
+				{ type: "item", code: "deartibusrusticis:herb-garlic",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "garlicleaves"] },
+				{ type: "item", code: "deartibusrusticis:herb-cress",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "cress"] },
+				{ type: "item", code: "deartibusrusticis:herb-meum",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "meum"] },
+				{ type: "item", code: "deartibusrusticis:herb-whitemustard",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "whitemustard"] },
+				{ type: "item", code: "deartibusrusticis:herb-eruca",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "eruca"] },
+				{ type: "item", code: "deartibusrusticis:herb-chervil",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "chervil"] },
+				{ type: "item", code: "deartibusrusticis:herb-estragon",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "estragon"] },
+				{ type: "item", code: "deartibusrusticis:herb-lovage",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "lovage"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-anise",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "anise"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-bearleek",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "bearleek"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-chives",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "chives"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-garlic",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "garlicleaves"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-cress",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "cress"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-meum",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "meum"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-whitemustard",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "whitemustard"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-eruca",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "eruca"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-chervil",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "chervil"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-estragon",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "estragon"] },
+				{ type: "item", code: "deartibusrusticis:driedherb-lovage",  shapeElement: "bowl/herbbase2/*", textureMapping: ["vegetable", "lovage"] }
+			],
+			minQuantity: 1,
+			maxQuantity: 1,
+			typeName: "herb"
+		}
+	]
+}

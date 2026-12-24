@@ -19,7 +19,7 @@
         "avg": 13.3,
         "var": 13.3
       },
-      "chance": 0.0125
+      "chance": 0.00675
     },
     "file": "game:worldgen/blockpatches/crop.json",
     "side": "Server"
@@ -44,7 +44,7 @@
         "avg": 13.3,
         "var": 13.3
       },
-      "chance": 0.01
+      "chance": 0.005
     },
     "file": "game:worldgen/blockpatches/crop.json",
     "side": "Server"
@@ -69,7 +69,7 @@
         "avg": 7,
         "var": 5
       },
-      "chance": 0.0075
+      "chance": 0.00375
     },
     "file": "game:worldgen/blockpatches/crop.json",
     "side": "Server"
@@ -94,7 +94,7 @@
         "avg": 7,
         "var": 5
       },
-      "chance": 0.025
+      "chance": 0.012
     },
     "file": "game:worldgen/blockpatches/crop.json",
     "side": "Server"
@@ -118,7 +118,7 @@
         "avg": 6,
         "var": 5
       },
-      "chance": 0.02
+      "chance": 0.01
     },
     "file": "game:worldgen/blockpatches/crop.json",
     "side": "Server"
@@ -143,7 +143,7 @@
         "avg": 6,
         "var": 5
       },
-      "chance": 0.015
+      "chance": 0.007
     },
     "file": "game:worldgen/blockpatches/crop.json",
     "side": "Server"
@@ -168,7 +168,7 @@
         "avg": 6,
         "var": 5
       },
-      "chance": 0.01
+      "chance": 0.005
     },
     "file": "game:worldgen/blockpatches/crop.json",
     "side": "Server"
@@ -192,7 +192,7 @@
         "avg": 6,
         "var": 5
       },
-      "chance": 0.0125
+      "chance": 0.00675
     },
     "file": "game:worldgen/blockpatches/crop.json",
     "side": "Server"
@@ -217,7 +217,7 @@
         "avg": 6,
         "var": 5
       },
-      "chance": 0.0125
+      "chance": 0.00675
     },
     "file": "game:worldgen/blockpatches/crop.json",
     "side": "Server"
@@ -243,7 +243,7 @@
         "avg": 5,
         "var": 3
       },
-      "chance": 0.01
+      "chance": 0.005
     },
     "file": "game:worldgen/blockpatches/crop.json",
     "side": "Server"
@@ -269,7 +269,7 @@
         "avg": 4,
         "var": 3
       },
-      "chance": 0.01
+      "chance": 0.005
     },
     "file": "game:worldgen/blockpatches/crop.json",
     "side": "Server"
@@ -295,7 +295,7 @@
         "avg": 3,
         "var": 5
       },
-      "chance": 0.025
+      "chance": 0.0125
     },
     "file": "game:worldgen/blockpatches/crop.json",
     "side": "Server"
@@ -320,7 +320,7 @@
         "avg": 6,
         "var": 5
       },
-      "chance": 0.0125
+      "chance": 0.00675
     },
     "file": "game:worldgen/blockpatches/crop.json",
     "side": "Server"
@@ -346,7 +346,7 @@
         "avg": 13.3,
         "var": 6
       },
-      "chance": 0.0125
+      "chance": 0.00675
     },
     "file": "game:worldgen/blockpatches/crop.json",
     "side": "Server"
@@ -371,7 +371,7 @@
         "avg": 5,
         "var": 3
       },
-      "chance": 0.0125
+      "chance": 0.00675
     },
     "file": "game:worldgen/blockpatches/crop.json",
     "side": "Server"
@@ -396,7 +396,7 @@
         "avg": 12,
         "var": 10
       },
-      "chance": 0.01
+      "chance": 0.005
     },
     "file": "game:worldgen/blockpatches/crop.json",
     "side": "Server"
@@ -421,7 +421,7 @@
         "avg": 10,
         "var": 7
       },
-      "chance": 0.0125
+      "chance": 0.00675
     },
     "file": "game:worldgen/blockpatches/crop.json",
     "side": "Server"
@@ -447,7 +447,7 @@
         "avg": 13,
         "var": 10
       },
-      "chance": 0.01
+      "chance": 0.005
     },
     "file": "game:worldgen/blockpatches/crop.json",
     "side": "Server"
@@ -473,7 +473,163 @@
         "avg": 10,
         "var": 8
       },
-      "chance": 0.01
+      "chance": 0.005
+    },
+    "file": "game:worldgen/blockpatches/crop.json",
+    "side": "Server"
+  },
+
+  {
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "blockCodes": [
+        "deartibusrusticis:crop-leafygoosefoot-3",
+        "deartibusrusticis:crop-leafygoosefoot-4",
+        "deartibusrusticis:crop-leafygoosefoot-5",
+        "deartibusrusticis:crop-leafygoosefoot-7",
+        "deartibusrusticis:crop-leafygoosefoot-9"
+      ],
+      "minTemp": -10,
+      "maxTemp": 32,
+      "minRain": 0.25,
+      "maxRain": 0.8,
+      "minForest": 0.0,
+      "maxForest": 0.6,
+      "quantity": {
+        "avg": 5,
+        "var": 3
+      },
+      "chance": 0.0075
+    },
+    "file": "game:worldgen/blockpatches/crop.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "blockCodes": [
+        "deartibusrusticis:crop-rampion-2",
+        "deartibusrusticis:crop-rampion-3",
+        "deartibusrusticis:crop-rampion-4",
+        "deartibusrusticis:crop-rampion-5",
+        "deartibusrusticis:crop-rampion-6"
+      ],
+      "minTemp": -10,
+      "maxTemp": 27,
+      "minRain": 0.15,
+      "maxRain": 0.75,
+      "minForest": 0.0,
+      "maxForest": 0.6,
+      "quantity": {
+        "avg": 4,
+        "var": 2
+      },
+      "chance": 0.0075
+    },
+    "file": "game:worldgen/blockpatches/crop.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "blockCodes": [
+        "deartibusrusticis:crop-skirret-3",
+        "deartibusrusticis:crop-skirret-5",
+        "deartibusrusticis:crop-skirret-7",
+        "deartibusrusticis:crop-skirret-9",
+        "deartibusrusticis:crop-skirret-11"
+      ],
+      "minTemp": -10,
+      "maxTemp": 32,
+      "minRain": 0.25,
+      "maxRain": 0.75,
+      "maxForest": 0.6,
+      "quantity": {
+        "avg": 5,
+        "var": 2
+      },
+      "chance": 0.0075
+    },
+    "file": "game:worldgen/blockpatches/crop.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "blockCodes": [
+        "deartibusrusticis:crop-ginger-2",
+        "deartibusrusticis:crop-ginger-4",
+        "deartibusrusticis:crop-ginger-5",
+        "deartibusrusticis:crop-ginger-7",
+        "deartibusrusticis:crop-ginger-9"
+      ],
+      "minTemp": 5,
+      "maxTemp": 40,
+      "minRain": 0.4,
+      "maxRain": 0.8,
+      "minForest": 0.2,
+      "maxForest": 0.75,
+      "quantity": {
+        "avg": 6,
+        "var": 3
+      },
+      "chance": 0.005
+    },
+    "file": "game:worldgen/blockpatches/crop.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "blockCodes": [
+        "deartibusrusticis:crop-marshmallow-3",
+        "deartibusrusticis:crop-marshmallow-5",
+        "deartibusrusticis:crop-marshmallow-6",
+        "deartibusrusticis:crop-marshmallow-8",
+        "deartibusrusticis:crop-marshmallow-11"
+      ],
+      "minTemp": -5,
+      "maxTemp": 32,
+      "minRain": 0.33,
+      "maxRain": 0.8,
+      "maxForest": 0.6,
+      "quantity": {
+        "avg": 6,
+        "var": 3
+      },
+      "chance": 0.005
+    },
+    "file": "game:worldgen/blockpatches/crop.json",
+    "side": "Server"
+  },
+  {
+    "op": "addmerge",
+    "path": "/-",
+    "value": {
+      "blockCodes": [
+        "deartibusrusticis:crop-lovage-3",
+        "deartibusrusticis:crop-lovage-4",
+        "deartibusrusticis:crop-lovage-5",
+        "deartibusrusticis:crop-lovage-7",
+        "deartibusrusticis:crop-lovage-8",
+        "deartibusrusticis:crop-lovage-10",
+        "deartibusrusticis:crop-lovage-12"
+      ],
+      "minTemp": -10,
+      "maxTemp": 27,
+      "minRain": 0.25,
+      "maxRain": 0.8,
+      "maxForest": 0.6,
+      "quantity": {
+        "avg": 3,
+        "var": 2
+      },
+      "chance": 0.005
     },
     "file": "game:worldgen/blockpatches/crop.json",
     "side": "Server"

@@ -4,7 +4,7 @@
   "variantGroups": [
     {
       "code": "herb",
-      "states": [ "anise", "blackcumin", "bearleek", "meum", "chervil", "estragon", "chives", "cress", "whitemustard", "garlic", "anise-honey", "blackcumin-honey", "bearleek-honey", "meum-honey", "chervil-honey", "estragon-honey", "chives-honey", "cress-honey", "whitemustard-honey", "garlic-honey" ]
+      "states": [ "anise", "blackcumin", "bearleek", "meum", "chervil", "estragon", "chives", "cress", "whitemustard", "ginger", "marshmallow", "lovage", "garlic", "anise-honey", "blackcumin-honey", "bearleek-honey", "meum-honey", "chervil-honey", "estragon-honey", "chives-honey", "cress-honey", "whitemustard-honey", "garlic-honey", "ginger-honey", "marshmallow-honey", "lovage-honey" ]
     }
   ],
   "class": "ItemLiquidPortion",
@@ -76,6 +76,24 @@
         },
         "*-garlic-honey": {
           "base": "deartibusrusticis:block/liquid/teas/garlic-honey-tea"
+        },
+        "*-lovage-honey": {
+          "base": "deartibusrusticis:block/liquid/teas/lovage-honey-tea"
+        },
+        "*-marshmallow-honey": {
+          "base": "deartibusrusticis:block/liquid/teas/marshmallow-honey-tea"
+        },
+        "*-ginger-honey": {
+          "base": "deartibusrusticis:block/liquid/teas/ginger-honey-tea"
+        },
+        "*-ginger": {
+          "base": "deartibusrusticis:block/liquid/teas/ginger-tea"
+        },
+        "*-lovage": {
+          "base": "deartibusrusticis:block/liquid/teas/lovage-tea"
+        },
+        "*-marshmallow": {
+          "base": "deartibusrusticis:block/liquid/teas/marshmallow-tea"
         }
       },
       "allowSpill": true,
@@ -137,6 +155,21 @@
           "satiety": 125,
           "health": 0.5
         },
+        "*-ginger": {
+          "foodCategory": "Vegetable",
+          "satiety": 125,
+          "health": 0.5
+        },
+        "*-marshmallow": {
+          "foodCategory": "Vegetable",
+          "satiety": 80,
+          "health": 2.0
+        },
+        "*-lovage": {
+          "foodCategory": "Vegetable",
+          "satiety": 125,
+          "health": 0.5
+        },
         "*-anise-honey": {
           "foodCategory": "Vegetable",
           "satiety": 125,
@@ -186,7 +219,22 @@
           "foodCategory": "Vegetable",
           "satiety": 175,
           "health": 1.5
-        }
+        },
+        "*-ginger-honey": {
+          "foodCategory": "Vegetable",
+          "satiety": 175,
+          "health": 1.5
+        },
+        "*-marshmallow-honey": {
+          "foodCategory": "Vegetable",
+          "satiety": 125,
+          "health": 4.0
+        },
+        "*-lovage-honey": {
+          "foodCategory": "Vegetable",
+          "satiety": 175,
+          "health": 1.5
+        },
       }
     }
   },
@@ -203,7 +251,7 @@
               {
                 "type": "item",
                 "code": "deartibusrusticis:teaportion-{herb}",
-                "states": [ "anise", "blackcumin", "bearleek", "meum", "chervil", "estragon", "chives", "cress", "whitemustard", "garlic", "anise-honey", "blackcumin-honey", "bearleek-honey", "meum-honey", "chervil-honey", "estragon-honey", "chives-honey", "cress-honey", "whitemustard-honey", "garlic-honey" ],
+                "states": [ "anise", "blackcumin", "bearleek", "meum", "chervil", "estragon", "chives", "cress", "whitemustard", "garlic", "ginger", "marshmallow", "lovage", "anise-honey", "blackcumin-honey", "bearleek-honey", "meum-honey", "chervil-honey", "estragon-honey", "chives-honey", "cress-honey", "whitemustard-honey", "garlic-honey", "ginger-honey", "marshmallow-honey", "lovage-honey"  ],
                 "makefull": true
               }
             ]
@@ -272,6 +320,24 @@
         },
         "*-garlic-honey": {
           "base": "deartibusrusticis:block/liquid/teas/garlic-honey-tea"
+        },
+        "*-lovage-honey": {
+          "base": "deartibusrusticis:block/liquid/teas/lovage-honey-tea"
+        },
+        "*-marshmallow-honey": {
+          "base": "deartibusrusticis:block/liquid/teas/marshmallow-honey-tea"
+        },
+        "*-ginger-honey": {
+          "base": "deartibusrusticis:block/liquid/teas/ginger-honey-tea"
+        },
+        "*-ginger": {
+          "base": "deartibusrusticis:block/liquid/teas/ginger-tea"
+        },
+        "*-lovage": {
+          "base": "deartibusrusticis:block/liquid/teas/lovage-tea"
+        },
+        "*-marshmallow": {
+          "base": "deartibusrusticis:block/liquid/teas/marshmallow-tea"
         }
     },
   "maxstacksize": 5000,

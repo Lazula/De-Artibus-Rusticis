@@ -1,0 +1,218 @@
+{
+	code: "fruittree",
+	class: "BlockDynamicTreeBranch",
+	entityClass: "DynamicTreeBranch",
+	maxStackSize: 16,
+	attributes: {
+		handbook: {
+			groupBy: ["fruittree-*"]
+		},
+		asphyxiating: false,
+		foliageBlock: "fruittree-foliage",
+		branchBlock: "fruittree-branch",
+		worldgen: [
+			{ type: "quince",  mintemp: -15, maxtemp: 35, minrain: 0.5, maxrain: 1 },
+			{ type: "fig", mintemp: -9, maxtemp: 42, minrain: 0.3, maxrain: 0.9 },
+			{ type: "hazel", mintemp: -12, maxtemp: 32, minrain: 0.6, maxrain: 1 },
+			{ type: "chestnut", mintemp: -15, maxtemp: 32, minrain: 0.6, maxrain: 1 },
+			{ type: "almond", mintemp: -9, maxtemp: 35, minrain: 0.6, maxrain: 1 }
+		],
+		shapes: {
+			"stem": { base: "game:block/plant/fruittree/branch-ver" },
+			
+			"cutting-ns": { base: "game:block/plant/fruittree/cutting-hor", rotateY: 90 },
+			"cutting-we": { base: "game:block/plant/fruittree/cutting-hor" },
+			"cutting-ud": { base: "game:block/plant/fruittree/cutting-ver" },
+			
+			"branch-n": { base: "game:block/plant/fruittree/branch-hor", rotateY: 90 },
+			"branch-e": { base: "game:block/plant/fruittree/branch-hor" },
+			"branch-s": { base: "game:block/plant/fruittree/branch-hor", rotateY: -90 },
+			"branch-w": { base: "game:block/plant/fruittree/branch-hor", rotateY: 180 },
+			
+			"branch-n-end": { base: "game:block/plant/fruittree/branch-hor-end", rotateY: 90 },
+			"branch-e-end": { base: "game:block/plant/fruittree/branch-hor-end" },
+			"branch-s-end": { base: "game:block/plant/fruittree/branch-hor-end", rotateY: -90 },
+			"branch-w-end": { base: "game:block/plant/fruittree/branch-hor-end", rotateY: 180 },
+			
+			"branch-ud": { base: "game:block/plant/fruittree/branch-ver" },
+			"branch-ud-end": { base: "game:block/plant/fruittree/branch-ver-end" },
+			
+			"foliage-ver": { base: "game:block/plant/fruittree/leaves-ver" },
+			"foliage-hor-n": { base: "game:block/plant/fruittree/leaves-hor", rotateY: 90 },
+			"foliage-hor-e": { base: "game:block/plant/fruittree/leaves-hor", rotateY: 0 },
+			"foliage-hor-s": { base: "game:block/plant/fruittree/leaves-hor", rotateY: 270 },
+			"foliage-hor-w": { base: "game:block/plant/fruittree/leaves-hor", rotateY: 180 },
+			
+			"fruit-quince": { base: "block/plant/fruittree/fruit-quince" },
+			"fruit-fig": { base: "block/plant/fruittree/fruit-fig" },
+			"fruit-hazel": { base: "block/plant/fruittree/fruit-hazel" },
+			"fruit-chestnut": { base: "block/plant/fruittree/fruit-chestnut" },
+			"fruit-almond": { base: "block/plant/fruittree/fruit-almond" }
+		},
+		treeFellingGroupCode: "fruittree",
+		treeFellingGroupSpreadIndexByType: {
+			"*-stem": 3,
+			"*-branch": 2,
+			"*-cutting": 2
+		},
+		fruittreeProperties: {
+			"quince": {
+				vernalizationHours: { avg: 300, var: 30 },
+				vernalizationTemp: { avg: 3, var: 0.5 },
+				floweringDays: { avg: 4.5, var: 1.5 },
+				fruitingDays: { dist: "strongerinvexp", avg: 18, var: 12 },
+				ripeDays: { dist: "strongerinvexp", avg: 9, var: 10 },
+				growthStepDays: { dist: "verynarrowgaussian", avg: 5, var: 1 },
+				fruitStacks: [
+					{ type: "item", code: "deartibusrusticis:fruit-quince", quantity: { dist: "strongerinvexp", avg: 4, var: 2 } }
+				],
+				enterDormancyTemp: { dist: "verynarrowgaussian", avg: -5, var: -2 },
+				leaveDormancyTemp: { dist: "verynarrowgaussian", avg: 15, var: 2 },
+				dieBelowTemp: { dist: "strongerinvexp", avg: -27, var: -10 },
+				cuttingRootingChance: 0.4,
+				cuttingGraftChance: 0.6
+			},
+			"fig": {
+				vernalizationHours: { avg: 150, var: 20 },
+				vernalizationTemp: { avg: 2, var: 0.5 },
+				floweringDays: { avg: 6, var: 1.5 },
+				fruitingDays: { dist: "strongerinvexp", avg: 24, var: 12 },
+				ripeDays: { dist: "strongerinvexp", avg: 12, var: 10 },
+				growthStepDays: { dist: "verynarrowgaussian", avg: 5, var: 1 },
+				fruitStacks: [
+					{ type: "item", code: "deartibusrusticis:fruit-fig", quantity: { dist: "strongerinvexp", avg: 7, var: 3 } }
+				],
+				enterDormancyTemp: { dist: "verynarrowgaussian", avg: -3, var: 2 },
+				leaveDormancyTemp: { dist: "verynarrowgaussian", avg: 22, var: 2 },
+				dieBelowTemp: { dist: "strongerinvexp", avg: -15, var: -2 },
+				cuttingRootingChance: 0.4,
+				cuttingGraftChance: 0.6
+			},
+			"hazel": {
+				vernalizationHours: { avg: 350, var: 50 },
+				vernalizationTemp: { avg: 4, var: 0.5 },
+				floweringDays: { avg: 6, var: 1.5 },
+				fruitingDays: { dist: "strongerinvexp", avg: 24, var: 12 },
+				ripeDays: { dist: "strongerinvexp", avg: 15, var: 2 },
+				growthStepDays: { dist: "verynarrowgaussian", avg: 5, var: 1 },
+				fruitStacks: [
+					{ type: "item", code: "deartibusrusticis:nut-hazel", quantity: { dist: "strongerinvexp", avg: 4, var: 2 } }
+				],
+				enterDormancyTemp: { dist: "verynarrowgaussian", avg: 3, var: 2 },
+				leaveDormancyTemp: { dist: "verynarrowgaussian", avg: 12, var: 2 },
+				dieBelowTemp: { dist: "strongerinvexp", avg: -29, var: -5 },
+				cuttingRootingChance: 0.4,
+				cuttingGraftChance: 0.6
+			},
+			"chestnut": {
+				vernalizationHours: { avg: 250, var: 30 },
+				vernalizationTemp: { avg: 5, var: 0.5 },
+				floweringDays: { avg: 9, var: 1.5 },
+				fruitingDays: { dist: "strongerinvexp", avg: 11, var: 4 },
+				ripeDays: { dist: "strongerinvexp", avg: 9, var: 10 },
+				growthStepDays: { dist: "verynarrowgaussian", avg: 5, var: 1 },
+				fruitStacks: [
+					{ type: "item", code: "deartibusrusticis:nut-chestnut", quantity: { dist: "strongerinvexp", avg: 7, var: 3 } }
+				],
+				enterDormancyTemp: { dist: "verynarrowgaussian", avg: 7, var: 4 },
+				leaveDormancyTemp: { dist: "verynarrowgaussian", avg: 15, var: 3 },
+				dieBelowTemp: { dist: "strongerinvexp", avg: -23, var: -5 },
+				cuttingRootingChance: 0.4,
+				cuttingGraftChance: 0.6
+			},
+			"almond": {
+				vernalizationHours: { avg: 250, var: 30 },
+				vernalizationTemp: { avg: 5, var: 0.5 },
+				floweringDays: { avg: 15, var: 1.5 },
+				fruitingDays: { dist: "strongerinvexp", avg: 23, var: 4 },
+				ripeDays: { dist: "strongerinvexp", avg: 9, var: 10 },
+				growthStepDays: { dist: "verynarrowgaussian", avg: 5, var: 1 },
+				fruitStacks: [
+					{ type: "item", code: "deartibusrusticis:nut-almond", quantity: { dist: "strongerinvexp", avg: 7, var: 3 } }
+				],
+				enterDormancyTemp: { dist: "verynarrowgaussian", avg: 7, var: 4 },
+				leaveDormancyTemp: { dist: "verynarrowgaussian", avg: 15, var: 3 },
+				dieBelowTemp: { dist: "strongerinvexp", avg: -12, var: -2 },
+				cuttingRootingChance: 0.4,
+				cuttingGraftChance: 0.6
+			}		
+		}
+	},
+	variantgroups: [
+		{ code: "type", states: ["stem", "branch", "cutting"] },
+	],
+	creativeinventory: { },
+	creativeinventoryStacksByType: {
+		"*-branch": [
+			{
+				tabs: [ "general", "deartibusrusticis" ],
+				stacks: [				
+					{ type: "block", code: "deartibusrusticis:fruittree-cutting", attributes: { type: "quince" } },
+					{ type: "block", code: "deartibusrusticis:fruittree-cutting", attributes: { type: "fig" } },
+					{ type: "block", code: "deartibusrusticis:fruittree-cutting", attributes: { type: "hazel" } },
+					{ type: "block", code: "deartibusrusticis:fruittree-cutting", attributes: { type: "chestnut" } },
+					{ type: "block", code: "deartibusrusticis:fruittree-cutting", attributes: { type: "almond" } }
+				]
+			}
+		],
+	},
+	shape: { 
+		base: "game:block/plant/fruittree/cutting-ver",
+	},
+	textures: {
+		"deadtree": { base: "game:block/wood/bark/aged" }
+	},
+	renderpass: "OpaqueNoCull",
+	faceCullMode: "Callback",
+	blockmaterial: "Wood",
+	requiredMiningTierByType: {
+		"*-cutting": 0,
+		"*": 1,
+	},
+	climateColorMap: "climatePlantTint",
+	seasonColorMap: "seasonalFoliage",
+	sideopaque: {
+		all: false
+	},
+	sidesolid: {
+		all: false
+	},
+	sideao: {
+		all: true
+	},
+	emitSideAo: {
+		all: false
+	},
+	snowCoverage: true,
+	replaceable: 4000,
+	lightAbsorption: 1,
+	resistance: 5,
+	collisionbox: null,
+	dropsByType: {
+		"*-stem": [ { type: "item", code: "game:firewood", quantity: { avg: 1 } } ],
+		"*-branch": [ { type: "block", code: "deartibusrusticis:fruittree-cutting", quantity: { avg: 1 } } ],
+		"*-cutting": [ { type: "block", code: "deartibusrusticis:fruittree-cutting", quantity: { avg: 1 } } ]
+	},
+	sounds: {
+		"place": "game:block/planks",
+		"walk": "game:walk/wood",
+		"hit": "game:block/planks",
+		"break": "game:block/planks",
+		byTool: {
+			"Axe": { hit: "game:block/chop", break: "game:block/planks" }
+		}
+	},
+	combustibleProps: {
+		burnTemperature: 600,
+		burnDuration: 10,
+	},
+	frostable: true,
+	materialDensity: 300,
+	collisionSelectionBox: { x1: 0.1875, y1: 0, z1: 0.1875, x2: 0.8125, y2: 1, z2: 0.8125 },
+	groundTransform: {
+		translation: { x: 0, y: 0, z: 0 },
+		rotation: { x: 90, y: 0, z: 0 },
+		origin: { x: 0.5, y: 0, z: 0.65 },
+		scale: 2.3
+	}
+}

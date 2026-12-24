@@ -10,10 +10,10 @@
 	blockmaterial: "Soil",
 	drawtype: "json",
 	textures: {
-		"waxedblue": { base: "game:block/food/dairy/waxedblue" },
-		"cheddarjackwaxed": { base: "game:block/food/dairy/waxedblue" },
-		"cheddarjack": { base: "game:block/food/dairy/cheddarjack" },
-		"rawsalted": { base: "game:block/food/dairy/rawsalted" },
+		"covered-herbcheese": { base: "block/food/dairy/covered-herbcheese"},
+		"herbcheese": { base: "block/food/dairy/herbcheese"},
+
+		"rawcheese-herb":  { base: "block/food/dairy/rawcheese-herb" },
 		
 		"rot": { base: "game:item/resource/rot/rot-solids" },
 		"base": { base: "game:item/resource/rot/rot-spill" }

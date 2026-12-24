@@ -1,0 +1,52 @@
+[
+    {
+		enabled: false,
+		ingredientPattern: "WFC",
+		ingredients: {
+			"W": { 
+				type: "item", 
+				code: "deartibusrusticis:pastry-shells"
+			},
+			"F": { 
+				type: "item", 
+				code: "bdcrop:vegetable-*",
+                quantity: 1 
+			},
+            "C": { 
+				type: "item", 
+				code: "game:cheese-*-1slice",
+                quantity: 1 
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "vegetabletart",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:tart-vegetable-dough", quantity: 2  }
+	},
+	{
+		enabled: false,
+		ingredientPattern: "WFC",
+		ingredients: {
+			"W": { 
+				type: "item", 
+				code: "deartibusrusticis:pastry-shells"
+			},
+			"F": { 
+				type: "item", 
+				code: "bdcrop:fruit-*",
+                quantity: 1 
+			},
+            "C": { 
+				type: "item", 
+				code: "deartibusrusticis:processed-ginger",
+                quantity: 2 
+			}
+		},
+		width: 3,
+		height: 1,
+		name: "fruittart",
+		shapeless: true,
+		output: { type: "item", code: "deartibusrusticis:tart-fruit-dough", quantity: 2  }
+	}
+]

@@ -141,5 +141,14 @@
 			{ type: "item", code: "deartibusrusticis:root-meum", quantity: 1 }
 		],
 		output: { type: "item", code: "deartibusrusticis:meumextractportion", litres: 10 }
+	},
+	{
+		code: "meumextract",
+		sealHours: 168,
+		ingredients: [
+			{ type: "item", code: "deartibusrusticis:spiritportion-{type}",  litres: 10 },
+			{ type: "item", code: "deartibusrusticis:root-meum", quantity: 1 }
+		],
+		output: { type: "item", code: "deartibusrusticis:meumextractportion", litres: 10 }
 	}
 ]

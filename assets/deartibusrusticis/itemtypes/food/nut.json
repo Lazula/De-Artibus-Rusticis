@@ -1,0 +1,193 @@
+{
+	code: "nut",
+	behaviors: [
+		{ name: "GroundStorable", properties: { layout: 'Quadrants', collisionBox: { x1: 0, y1: 0, z1: 0, x2: 1, y2: 0.125, z2: 1 } } }
+	],
+	variantgroups: [
+		{ code: "type", states: ["hazel", "chestnut", "almond"] }
+	],
+	shapebytype: {
+		"*": { base: "deartibusrusticis:item/food/nut/{type}" }
+	},
+	attributes: {
+		nutritionPropsWhenInMeal: {
+			satietyByType:  {
+				"*-hazel": 120,
+				"*-chestnut": 120,
+                "*-almond": 120
+			},
+			foodcategoryByType: {
+                "*-hazel": "Protein",
+				"*-chestnut": "vegetable",
+                "*-almond": "Protein"
+            }
+		},
+		inContainerTexture: { base: "deartibusrusticis:block/wood/barrel/{type}" },
+		inPiePropertiesByType: {
+			"*": { texture: "deartibusrusticis:block/food/pie/fill-{type}", partType: 'Filling' },
+		},
+		groundStorageTransformByType: {
+			"*-hazel": {
+				origin: { x: 0.5, y: 0, z: 0.5 },
+      			scale: 0.55
+			},
+			"*-chestnut": {
+				origin: { x: 0.5, y: 0, z: 0.5 },
+     			scale: 0.55
+			},
+			"*-almond": {
+				origin: { x: 0.5, y: 0, z: 0.5 },
+      			scale: 0.5
+			}
+		},
+		onShelfTransformByType: {
+			"*-hazel": {
+				origin: { x: 0.5, y: 0, z: 0.5 },
+      			scale: 0.55
+			},
+			"*-chestnut": {
+				origin: { x: 0.5, y: 0, z: 0.5 },
+     			scale: 0.55
+			},
+			"*-almond": {
+				origin: { x: 0.5, y: 0, z: 0.5 },
+      			scale: 0.5
+			}
+		},
+		inTrapTransformByType: {
+			"*": {
+				"small": {
+					translation: { x: 0, y: -0.075, z: -0.03 },
+					rotation: { x: 0, y: -17, z: 0 },
+					scale: 0.6
+				},
+				"large": {
+					translation: { x: -0.33, y: 0.44, z: 0.02 },
+					rotation: { x: 0, y: 31, z: 11 },
+					scale: 0.6
+				}
+			}
+		},
+		inMouthTransformByType: {
+			"*": {
+				translation: { x: -1.3899, y: -1.06, z: -0.98 },
+				rotation: { x: -27, y: 0, z: -90 },
+				scale: 0.56
+			}
+		},
+        displayable: {
+            shelf: {
+                size: { width: 4, height: 4, length: 4 }
+            }
+        }
+	},
+	combustiblePropsByType: {
+		"*-hazel": {
+   	     meltingPoint: 100,
+	     meltingDuration: 10,
+	     smeltedRatio: 1,
+	     smeltingType: "bake",
+	     smeltedStack: { type: "item", code: "deartibusrusticis:roasted-nut-hazel" },
+	     requiresContainer: false
+		},
+		"*-almond": {
+   	     meltingPoint: 100,
+	     meltingDuration: 10,
+	     smeltedRatio: 1,
+	     smeltingType: "bake",
+	     smeltedStack: { type: "item", code: "deartibusrusticis:roasted-nut-almond" },
+	     requiresContainer: false
+		},
+		"*-chestnut": {
+   	     meltingPoint: 100,
+	     meltingDuration: 10,
+	     smeltedRatio: 1,
+	     smeltingType: "bake",
+	     smeltedStack: { type: "item", code: "deartibusrusticis:roasted-nut-chestnut" },
+	     requiresContainer: false
+		}
+	},
+	creativeinventory: { "general": ["*"], "deartibusrusticis": ["*"] },
+	maxstacksize: 64,
+    materialDensity: 600,
+	nutritionPropsByType: {
+        "*-chestnut": { satiety: 80, foodcategory: "vegetable" },
+		"*": { satiety: 80, foodcategory: "Protein" }
+	},
+	storageFlags: 33,
+	grindingPropsByType: {
+		"*-almond": {groundStack: { type: "item", code: "ground-almond" } }
+	},
+	transitionablePropsByType: {
+		"*-chestnut": [{
+			type: "Perish",
+			freshHours: { avg: 120 },
+			transitionHours: { avg: 24 },
+			transitionedStack: { type: "item", code: "game:rot" },
+			transitionRatio: 0.25
+		}],
+		"*": [{
+			type: "Perish",
+			freshHours: { avg: 432 },
+			transitionHours: { avg: 12 },
+			transitionedStack: { type: "item", code: "game:rot" },
+			transitionRatio: 0.25
+		}]
+	},
+	guiTransformByType: {
+		"*-hazel": {
+			rotation: { x: 144, y: 68, z: 7 },
+    		origin: { x: 0.5, y: 0.15, z: 0.45 },
+    		scale: 3.5
+		},
+		"*-chestnut": {
+			rotation: { x: 149, y: -43, z: 12 },
+    		origin: { x: 0.48, y: 0.15, z: 0.5 },
+    		scale: 3
+		},
+        "*-almond": {
+			rotation: { x: 150, y: -136, z: -1 },
+    		origin: { x: 0.48, y: 0.15, z: 0.55 },
+    		scale: 2.5
+		}
+	},
+	tpHandTransformByType: {
+		"*-hazel": {
+			translation: { x: -1.55, y: -0.8, z: -0.7 },
+    		rotation: { x: -27, y: 16, z: -90 },
+    		scale: 0.56
+		},
+		"*-chestnut": {
+			translation: { x: -3.7, y: -0.9, z: -1.2 },
+    		rotation: { x: 0, y: 42, z: -90 },
+    		origin: { x: 1.4, y: 0, z: 0.5 },
+    		scale: 0.4
+		},
+        "*-almond": {
+			translation: { x: -3.7, y: -0.9, z: -1.2 },
+    		rotation: { x: 0, y: 22, z: -90 },
+    		origin: { x: 1.4, y: 0, z: 0.5 },
+    		scale: 0.4
+		}
+	},
+	groundTransformByType: {
+		"*-hazel": {
+			translation: { x: 0, y: 0, z: 0 },
+    		rotation: { x: 0, y: 0, z: 0 },
+    		origin: { x: 0.6, y: 0.2, z: 0.41 },
+    		scale: 3
+		},
+		"*-chestnut": {
+			translation: { x: 0, y: 0, z: 0 },
+    		rotation: { x: 2, y: 0, z: 0 },
+    		origin: { x: 0.5, y: 0, z: 0.5 },
+    		scale: 3
+		},
+        "*-almond": {
+			translation: { x: 0, y: 0, z: 0 },
+   			rotation: { x: 2, y: 0, z: 0 },
+    		origin: { x: 0.5, y: 0, z: 0.5 },
+    		scale: 2.5
+		}
+	}
+}

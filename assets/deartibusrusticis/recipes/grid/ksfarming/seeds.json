@@ -36,7 +36,7 @@
 			"V": { "type": "item", "code": "deartibusrusticis:seeds-{spice}", "quantity": 1 }
 		},
 		"allowedVariants": {
-			"spice": ["anise", "bearleek", "blackcumin", "chervil", "cress", "eruca", "meum", "whitemustard"]
+			"spice": ["anise", "bearleek", "blackcumin", "chervil", "cress", "eruca", "meum", "whitemustard", "lovage"]
 		},
 		"width": 1,
 		"height": 1,

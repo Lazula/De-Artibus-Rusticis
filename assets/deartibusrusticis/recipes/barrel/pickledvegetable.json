@@ -4,9 +4,18 @@
 	sealHours: 336,
 	ingredients: [
 		{ type: "item", code: "game:brineportion", litres: 1, consumeLitres: 1 },
-		{ type: "item", code: "deartibusrusticis:vegetable-*", name: "vegetable", quantity: 1, allowedVariants: ["cucumber", "garlic", "lettuce", "shreddedlettuce", "leek", "horseradish", "beetroot" ] }
+		{ type: "item", code: "deartibusrusticis:vegetable-*", name: "vegetable", quantity: 1, allowedVariants: ["cucumber", "garlic", "lettuce", "leek", "horseradish", "beetroot", "ginger", "rampion", "skirret", "lovageroot" ] }
 	],
 	output: { type: "item", code: "deartibusrusticis:pickledvegetable-{vegetable}", stackSize: 1 }
+  },
+  {
+	code: "pickledvegetable",
+	sealHours: 336,
+	ingredients: [
+		{ type: "item", code: "game:brineportion", litres: 1, consumeLitres: 1 },
+		{ type: "item", code: "deartibusrusticis:processed-*", name: "vegetable", quantity: 1, allowedVariants: ["lettuce", "ginger", "lovageroot" ] }
+	],
+	output: { type: "item", code: "deartibusrusticis:processed-{vegetable}", stackSize: 1 }
   },
   {
 	code: "pickledvegetable",

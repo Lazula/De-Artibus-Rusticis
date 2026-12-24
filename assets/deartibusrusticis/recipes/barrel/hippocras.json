@@ -1,0 +1,23 @@
+[
+  {
+		code: "hippocras",
+		sealHours: 12,
+		ingredients: [
+			{ type: "item", code: "deartibusrusticis:ciderportion-*",  name: "type",  litres: 10 },
+			{ type: "item", code: "deartibusrusticis:blend-douce", quantity: 1 }
+		],
+		output: { type: "item", code: "deartibusrusticis:hippocrasportion-{type}", litres: 10 }
+	},
+	{
+		code: "hippocras",
+		sealHours: 12,
+		ingredients: [
+			{ type: "item", code: "game:ciderportion-{fruit}",  name: "fruit",  litres: 10 },
+			{ type: "item", code: "deartibusrusticis:blend-douce", quantity: 1 }
+		],
+		allowedVariants: {
+			fruit: ["blueberry", "cranberry", "redcurrant", "whitecurrant", "blackcurrant", "saguaro", "pineapple", "beautyberry", "blackberry", "cloudberry", "raspberry", "strawberry", "mead", "apple", "cherry", "peach", "pear", "orange", "mango", "lychee", "pomegranate"]
+		},
+		output: { type: "item", code: "deartibusrusticis:hippocrasportion-{fruit}", litres: 10 }
+	}
+]

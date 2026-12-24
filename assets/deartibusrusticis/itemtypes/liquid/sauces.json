@@ -1,0 +1,115 @@
+{
+	code: "sauceportion",
+	variantGroups: [
+		{ code: "type", states: ["rusticmustard", "thickmustard", "verte", "sobre", "coldsage", "gauncile", "lumbardmustard", "kren", "cominee", "garum"]}
+	],
+	class: "ItemLiquidPortion",
+	matterState: "liquid",
+	attributes: {
+		handbook: {
+			ignoreCreativeInvStacks: true,
+			groupBy: ["sauceportion-*"]
+		},
+		waterTightContainerProps: {
+			nutritionPropsPerLitreByType: {
+				"*-rusticmustard": { satiety: 450, foodcategory: "Vegetable" },
+				"*-thickmustard": { satiety: 450, foodcategory: "Vegetable" },
+				"*-verte": { satiety: 650, foodcategory: "Vegetable" },
+				"*-sobre": { satiety: 750, foodcategory: "Fruit" },
+				"*-coldsage": { satiety: 750, foodcategory: "Vegetable" },
+				"*-gauncile": { satiety: 750, foodcategory: "Dairy" },
+				"*-lumbardmustard": { satiety: 450, foodcategory: "Fruit" },
+				"*-kren": { satiety: 750, foodcategory: "Vegetable" },
+				"*-cominee": { satiety: 700, foodcategory: "Protein" },
+				"*-garum": { satiety: 750, foodcategory: "Protein" }
+			},
+			nutritionPropsPerLitreWhenInMealByType: {
+				"*-rusticmustard": { satiety: 450, foodcategory: "Vegetable" },
+				"*-thickmustard": { satiety: 450, foodcategory: "Vegetable" },
+				"*-verte": { satiety: 650, foodcategory: "Vegetable" },
+				"*-sobre": { satiety: 750, foodcategory: "Fruit" },
+				"*-coldsage": { satiety: 750, foodcategory: "Vegetable" },
+				"*-gauncile": { satiety: 750, foodcategory: "Dairy" },
+				"*-lumbardmustard": { satiety: 450, foodcategory: "Fruit" },
+				"*-kren": { satiety: 750, foodcategory: "Vegetable" },
+				"*-cominee": { satiety: 700, foodcategory: "Protein" },
+				"*-garum": { satiety: 750, foodcategory: "Protein" }
+			},
+			containable: true,
+			itemsPerLitre: 100,
+			texturebytype: { 
+				"*-rusticmustard": {base: "block/liquid/sauce-rusticmustard"},
+                "*-thickmustard": {base: "block/liquid/sauce-thickmustard"}, 	
+                "*-verte": {base: "block/liquid/sauce-verte"}, 	
+                "*-sobre": {base: "block/liquid/sauce-sobre"}, 	
+                "*-coldsage": {base: "block/liquid/sauce-coldsage"}, 	
+                "*-gauncile": {base: "block/liquid/sauce-gauncile"}, 	
+                "*-lumbardmustard": {base: "block/liquid/sauce-lumbardmustard"},
+				"*-kren": {base: "block/liquid/sauce-kren"}, 	
+				"*-cominee": {base: "block/liquid/sauce-cominee"}, 	 	
+                "*-garum": {base: "block/liquid/sauce-fermentedgarum"} 	 		
+			},
+			allowSpill: true,
+			whenSpilled: { 
+				action: "DropContents",
+				stack: { type: "item", code: "deartibusrusticis:sauceportion-{type}" } 
+			}
+		},
+		seasoningProps: {
+			sound: "game:sounds/effect/water-fill2.ogg",
+			isLiquid: true,
+			portionSizeLitres: 0.1,
+			recipeCodeBlacklist: true,
+			recipeCodes: ["jam", "arbolettys", "cottagecheesemeal", "pynnonade", "paynefondewe"],
+			nutritionPropertiesByType: {
+				"*-rusticmustard": { satiety: 120, foodcategory: "vegetable" },
+				"*-thickmustard": { satiety: 120, foodcategory: "vegetable" },
+				"*-verte": { satiety: 135, foodcategory: "vegetable" },
+				"*-sobre": { satiety: 150, foodcategory: "fruit" },
+				"*-coldsage": { satiety: 150, foodcategory: "vegetable" },
+				"*-gauncile": { satiety: 150, foodcategory: "dairy" },
+				"*-lumbardmustard": { satiety: 135, foodcategory: "fruit" },
+				"*-kren": { satiety: 150, foodcategory: "vegetable" },
+				"*-cominee": { satiety: 150, foodcategory: "protein" },
+				"*-garum": { satiety: 150, foodcategory: "protein" },
+			}
+		}
+	},
+	shape: { base: "game:item/liquid" },
+	texturebytype: { 
+				"*-rusticmustard": {base: "block/liquid/sauce-rusticmustard"},
+                "*-thickmustard": {base: "block/liquid/sauce-thickmustard"}, 	
+                "*-verte": {base: "block/liquid/sauce-verte"}, 	
+                "*-sobre": {base: "block/liquid/sauce-sobre"}, 	
+                "*-coldsage": {base: "block/liquid/sauce-coldsage"}, 	
+                "*-gauncile": {base: "block/liquid/sauce-gauncile"}, 	
+                "*-lumbardmustard": {base: "block/liquid/sauce-lumbardmustard"}, 
+				"*-kren": {base: "block/liquid/sauce-kren"}, 	
+				"*-cominee": {base: "block/liquid/sauce-cominee"}, 	 			
+                "*-garum": {base: "block/liquid/sauce-fermentedgarum"} 	 	 		
+			},
+	creativeinventoryStacks: [ { tabs: ["deartibusrusticis"], stacks: [ { type: "block", code: "game:woodbucket", attributes: { ucontents: [ { type:"item", code: "deartibusrusticis:sauceportion-{type}", makefull: true } ] } } ] } ],
+	maxstacksize: 5000,
+	materialDensity: 200,
+	guiTransform: {
+		translation: { x: 0, y: 1, z: 0 },
+		rotation: { x: 123, y: -33, z: -13 },
+		origin: { x: 0.5, y: 0, z: 0.5 },
+		scale: 1.4
+	},
+	tpHandTransform: {
+		translation: { x: -1.5, y: -1, z: -1.4 }
+	},
+	transitionablePropsByType: {
+        "*-garum": [{ type: "Perish",
+		freshHours: { avg: 1296 },
+		transitionHours: { avg: 96 },
+		transitionedStack: { type: "item", code: "game:rot" },
+		transitionRatio: 0.005 }],
+        "*": [{ type: "Perish",
+		freshHours: { avg: 72 },
+		transitionHours: { avg: 12 },
+		transitionedStack: { type: "item", code: "game:rot" },
+		transitionRatio: 0.005 }],
+	}
+}

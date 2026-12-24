@@ -1,0 +1,12 @@
+[
+  {
+		enabled: false,
+		code: "hippocras",
+		sealHours: 12,
+		ingredients: [
+			{ type: "item", code: "floralzonescircumborealregion:ciderportion-cornuscanadensis",  litres: 10 },
+			{ type: "item", code: "deartibusrusticis:blend-douce", quantity: 1 }
+		],
+		output: { type: "item", code: "deartibusrusticis:hippocrasportion-cornuscanadensis", litres: 10 }
+	}
+]

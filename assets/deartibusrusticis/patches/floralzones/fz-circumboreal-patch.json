@@ -96,7 +96,7 @@
   {
 		"op": "addmerge",
 		"file": "deartibusrusticis:recipes/cooking/poach.json",
-		"path": "/ingredients/8/validStacks",
+		"path": "/ingredients/7/validStacks",
 		"value": [
 	        { "type": "item", "code": "floralzonescircumborealregion:vegetable-taraxacumofficinale", "shapeElement": "bowl/vegetable1/*", "textureMapping": [ "vegetable", "group6" ] },
           { "type": "item", "code": "floralzonescircumborealregion:grain-cetrariaislandica", "shapeElement": "bowl/vegetable1/*", "textureMapping": [ "vegetable", "group11" ] },
@@ -373,5 +373,245 @@
         "value": true,
 		"side": "server",
 		"dependsOn": [ { "modid": "floralzonescircumborealregion" } ]
+    },
+
+    //Berry Tart
+	  {
+        "op": "addmerge",
+        "file": "recipes/grid/floralzones/tarts.json",
+        "path": "/6/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "floralzonescircumborealregion"}],
+        "side": "Server"
+    },
+    {
+        "op": "addmerge",
+        "file": "recipes/grid/floralzones/tarts.json",
+        "path": "/7/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "floralzonescircumborealregion"}],
+        "side": "Server"
+    },
+
+    //Pastry Shells
+    {
+        "op": "addmerge",
+        "file": "recipes/grid/floralzones/pastry-shells.json",
+        "path": "/12/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "floralzonescircumborealregion"}],
+        "side": "Server"
+    },
+    {
+        "op": "addmerge",
+        "file": "recipes/grid/floralzones/pastry-shells.json",
+        "path": "/13/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "floralzonescircumborealregion"}],
+        "side": "Server"
+    },
+    {
+        "op": "addmerge",
+        "file": "recipes/grid/floralzones/pastry-shells.json",
+        "path": "/14/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "floralzonescircumborealregion"}],
+        "side": "Server"
+    },
+    {
+        "op": "addmerge",
+        "file": "recipes/grid/floralzones/pastry-shells.json",
+        "path": "/15/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "floralzonescircumborealregion"}],
+        "side": "Server"
+    },
+    {
+        "op": "addmerge",
+        "file": "recipes/grid/floralzones/pastry-shells.json",
+        "path": "/16/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "floralzonescircumborealregion"}],
+        "side": "Server"
+    },
+    {
+        "op": "addmerge",
+        "file": "recipes/grid/floralzones/pastry-shells.json",
+        "path": "/17/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "floralzonescircumborealregion"}],
+        "side": "Server"
+    },
+
+    //Fruit to Marshmallow
+	{
+    	"op": "addmerge",
+    	"path": "/2/ingredients/3/validStacks",
+    	"value": [
+			{ type: "item", code: "floralzonescircumborealregion:fruit-*"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/marshmallow.json",
+		"dependsOn": [{"modid": "floralzonescircumborealregion"}],
+    	"side": "Server"
+  	},
+
+	//Fruit to Sobre
+	{
+    	"op": "addmerge",
+    	"path": "/3/ingredients/1/validStacks",
+    	"value": [
+			{ type: "item", code: "floralzonescircumborealregion:fruit-*"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "floralzonescircumborealregion"}],
+    	"side": "Server"
+  	},
+
+    //Alcohol to Fig-Roast
+	{
+    	"op": "addmerge",
+    	"path": "/0/ingredients/2/validStacks",
+    	"value": [
+			{ "type": "item", "code": "floralzonescircumborealregion:ciderportion-*"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/fig-roast.json",
+		"dependsOn": [{"modid": "floralzonescircumborealregion"}],
+    	"side": "Server"
+  	},
+
+	//Alcohol to Sauces
+	{
+    	"op": "addmerge",
+    	"path": "/0/ingredients/3/validStacks",
+    	"value": [
+			{ "type": "item", "code": "floralzonescircumborealregion:ciderportion-*"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "floralzonescircumborealregion"}],
+    	"side": "Server"
+  	},
+	{
+    	"op": "addmerge",
+    	"path": "/1/ingredients/3/validStacks",
+    	"value": [
+			{ "type": "item", "code": "floralzonescircumborealregion:ciderportion-*"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "floralzonescircumborealregion"}],
+    	"side": "Server"
+  	},
+	{
+    	"op": "addmerge",
+    	"path": "/2/ingredients/3/validStacks",
+    	"value": [
+			{ "type": "item", "code": "floralzonescircumborealregion:ciderportion-*"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "floralzonescircumborealregion"}],
+    	"side": "Server"
+  	},
+	{
+    	"op": "addmerge",
+    	"path": "/3/ingredients/3/validStacks",
+    	"value": [
+			{ "type": "item", "code": "floralzonescircumborealregion:ciderportion-*"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "floralzonescircumborealregion"}],
+    	"side": "Server"
+  	},
+	{
+    	"op": "addmerge",
+    	"path": "/6/ingredients/2/validStacks",
+    	"value": [
+			{ "type": "item", "code": "floralzonescircumborealregion:ciderportion-*"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "floralzonescircumborealregion"}],
+    	"side": "Server"
+  	},
+	{
+    	"op": "addmerge",
+    	"path": "/8/ingredients/2/validStacks",
+    	"value": [
+			{ "type": "item", "code": "floralzonescircumborealregion:ciderportion-*"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/sauces.json",
+		"dependsOn": [{"modid": "floralzonescircumborealregion"}],
+    	"side": "Server"
+  	},
+
+	//Alcohol to Almond Butter
+	{
+    	"op": "addmerge",
+    	"path": "/1/ingredients/1/validStacks",
+    	"value": [
+			{ "type": "item", "code": "floralzonescircumborealregion:ciderportion-*"}
+		],
+    	"file": "deartibusrusticis:recipes/cooking/substitutes.json",
+		"dependsOn": [{"modid": "floralzonescircumborealregion"}],
+    	"side": "Server"
+  	},
+
+	//Cottage Cheese Meal
+	{
+		"op": "addmerge",
+		"file": "deartibusrusticis:recipes/cooking/cottagecheesemeal.json",
+		"path": "/ingredients/2/validStacks",
+		"value": [
+            { "type": "item", "code": "floralzonescircumborealregion:fruit-*", "shapeElement": "bowl/berries/*" }
+		],
+    "side": "server",
+	"dependsOn": [ { "modid": "floralzonescircumborealregion" } ]
+	},
+	{
+		"op": "addmerge",
+		"file": "deartibusrusticis:recipes/cooking/cottagecheesemeal.json",
+		"path": "/ingredients/3/validStacks",
+		"value": [
+            { "type": "item", "code": "floralzonescircumborealregion:fruit-*", "shapeElement": "bowl/fruit/*" }
+		],
+    "side": "server",
+	"dependsOn": [ { "modid": "floralzonescircumborealregion" } ]
+	},
+
+	//Alcohol to Payne Fondewe
+	{
+		"op": "addmerge",
+		"file": "deartibusrusticis:recipes/cooking/paynefondewe.json",
+		"path": "/ingredients/0/validStacks",
+		"value": [
+           { type: "item", code: "floralzonescircumborealregion:bread-*-perfect"}
+		],
+    "side": "server",
+	"dependsOn": [ { "modid": "floralzonescircumborealregion" } ]
+	},
+  {
+		"op": "addmerge",
+		"file": "deartibusrusticis:recipes/cooking/paynefondewe.json",
+		"path": "/ingredients/1/validStacks",
+		"value": [
+           { type: "item", code: "floralzonescircumborealregion:ciderportion-*"}
+		],
+    "side": "server",
+	"dependsOn": [ { "modid": "floralzonescircumborealregion" } ]
+	},
+
+  //Hippocras
+  {
+        "op": "addmerge",
+        "file": "itemtypes/liquid/moddedhippocras/hippocrasFZ-CirBor.json",
+        "path": "/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "floralzonescosmopolitanregion"}],
+        "side": "Server"
+  },
+	{
+        "op": "addmerge",
+        "file": "recipes/barrel/moddedhippocras/hippocrasCirBor.json",
+        "path": "/0/enabled",
+        "value": true,
+        "dependsOn": [{"modid": "floralzonescosmopolitanregion"}],
+        "side": "Server"
     }
 ]
